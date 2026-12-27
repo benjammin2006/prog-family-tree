@@ -1,0 +1,25 @@
+name: Report a mistake
+description: A wrong or missing musician, date, album or link
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Band or album
+      placeholder: "Gong, You (1974)"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link, or the liner notes of a specific release.
+    validations:
+      required: true

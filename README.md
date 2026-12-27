@@ -1,2 +1,59 @@
-# prog-family-tree
-Interactive progressive rock family tree
+# Prog rock family tree
+
+An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them.
+
+The map puts 178 bands on one timeline, from 1964 to now. Tap a band to see each lineup and its albums, tap an album to see who played on it, or pick two bands to find the shortest chain of musicians between them. Album guests and tour stand-ins count too.
+
+It covers British prog, the Canterbury scene, continental Europe, Italy, North America, neo-prog and modern prog. Bands get in by a rubric that asks how prog the music is, how connected the players are, and whether the band merits its own tree. The rubric is explained on the page.
+
+## How reliable is it?
+
+The data was drafted with AI (Claude), then checked with AI against published sources, mostly Wikipedia, and reviewed by two other AI models (ChatGPT and Gemini). **Expect mistakes.** As of 27 December 2026:
+
+| What | Checked against a published source | Total |
+|---|---|---|
+| Band lineups | 91 | 178 |
+| Performer credits | 56 albums | 449 albums that have credits |
+
+About 1,200 more albums are listed without performer credits. Each band and album page shows its own status. Dates are to the nearest few months.
+
+## Found a mistake?
+
+[Open an issue](https://github.com/benjammin2006/prog-family-tree/issues/new/choose) and include a source, such as liner notes, an official site or a published history.
+
+## Use the data
+
+`data/prog-family-tree.json` holds everything in a readable form: bands, dated lineups, albums, performers and tour guests. Dates are decimal years, so 1973.5 is mid-1973, and an `end` of `null` means ongoing.
+
+The text files in `data/` are the source. Edit those, not the JSON or `index.html`, which are both generated.
+
+| File | What it holds |
+|---|---|
+| `data/bands-*.txt` | Bands, lineups, album lists and tour guests |
+| `data/credits.txt` | Who played on each album, where it differs from the lineup |
+| `data/rubric-scores.txt` | Rubric scores for each band |
+| `data/left-out.txt` | Bands considered and left out, with reasons |
+| `src/page.html` | The page itself |
+| `src/build.py` | Turns the data into the page and the JSON |
+
+The file formats are described in [docs/data-format.md](docs/data-format.md).
+
+## Build and test
+
+Building needs only Python 3:
+
+```
+python3 src/build.py
+```
+
+The test opens every band, album and player page at desktop and phone sizes:
+
+```
+pip install playwright && playwright install chromium
+python3 tests/test_page.py
+```
+
+## License
+
+- **Code** (`src/`, `tools/`, `tests/`, and the code in `index.html`): [MIT](LICENSE)
+- **Data and written text** (`data/`, `docs/`, and the text and data in `index.html`): [CC BY 4.0](LICENSE-DATA.md). Credit "Ben Guerrero, Prog rock family tree" with a link to this repository.

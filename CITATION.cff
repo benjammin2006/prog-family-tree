@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this map or its data, please cite it as below."
+title: "Prog rock family tree"
+abstract: "An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them."
+type: dataset
+authors:
+  - family-names: Guerrero
+    given-names: Ben
+repository-code: "https://github.com/benjammin2006/prog-family-tree"
+license: CC-BY-4.0
+date-released: 2026-12-27
+version: "0.1.0"
+keywords:
+  - progressive rock
+  - music history
+  - family tree
+  - data visualization

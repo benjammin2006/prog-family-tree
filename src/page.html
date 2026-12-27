@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prog rock family tree</title>
+<meta name="description" content="An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them.">
+<meta property="og:title" content="Prog rock family tree">
+<meta property="og:description" content="An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them.">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="An interactive family tree and timeline of progressive rock, 1964 to now. Bands are ribbons on a zoomable map in seven colored layers, one per scene; each bead is a lineup and curved lines follow musicians from band to band. Tap a lineup for members, an album for who played on it, trace one player's career, find the shortest chain between two bands, or read the rubric for which bands qualify. Also: band genealogy, rock family trees, Canterbury scene, krautrock, neo-prog map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--sky:#f7b24d;--ink:#2b1220;--paper:#fff3dc;--line:#e3c79c;--rust:#a5301f;--soft:#6d4a4a;--disp:Caprasimo,"Cooper Black",Georgia,serif;--body:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--sky);color:var(--ink);font:16px/1.5 var(--body);display:grid;grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) auto}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;text-align:left}
+:focus-visible{outline:3px solid #1c4676;outline-offset:2px}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:10px 16px;position:relative;z-index:6}
+header svg{width:46px;height:46px;flex:none}
+header h1{font-size:clamp(21px,3.4vw,34px);flex:none}
+.find{position:relative;margin-left:auto;flex:0 1 380px}
+.find input{width:100%;height:44px;border:2px solid var(--ink);border-radius:22px;background:var(--paper);padding:0 18px}
+.find input::placeholder{color:#7a5a55}
+#hits{position:absolute;top:50px;right:0;width:max(100%,300px);max-height:62vh;overflow:auto;background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:6px}
+#hits p{margin:8px 10px 2px;font-size:13px;color:var(--soft);font-weight:600}
+#hits button{display:block;width:100%;padding:10px;border-radius:9px;line-height:1.25}
+#hits button:hover,#hits button:focus{background:#fbdc9f}
+#hits small{color:var(--soft);font-size:13px}
+@media(max-width:560px){header{padding:8px 12px;gap:9px}header svg{width:36px;height:36px}header h1{width:min-content;font-size:19px;flex:none}header h1 span{white-space:nowrap}}
+</style>
+<header>
+  <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#2b1220"/><g fill="none" stroke-width="3"><circle cx="50" cy="50" r="43" stroke="#a5301f"/><circle cx="50" cy="50" r="37" stroke="#e0632f"/><circle cx="50" cy="50" r="31" stroke="#f7b24d"/><circle cx="50" cy="50" r="25" stroke="#ffe7b0"/></g><circle cx="50" cy="50" r="17" fill="#a8466a"/><circle cx="50" cy="50" r="4" fill="#fff3dc"/></svg>
+  <h1><span>Prog rock</span> <span>family tree</span></h1>
+  <div class="find"><input id="q" type="search" placeholder="Band, player or album" aria-label="Search bands, players and albums" autocomplete="off"><div id="hits" hidden></div></div>
+</header>
+
+<style>
+nav{grid-column:1/-1;display:flex;gap:0;overflow-x:auto;scrollbar-width:none;z-index:4}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:1 0 auto;min-height:44px;padding:0 16px;color:#fff;font-weight:600;font-size:15px;white-space:nowrap;text-align:center}
+nav button:hover{filter:brightness(1.18)}
+</style>
+<nav id="scenes" aria-label="Jump to a scene"></nav>
+
+<style>
+#stage{position:relative;overflow:hidden;background:#8e2a2a}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:-4px}
+canvas.on{cursor:pointer}canvas.drag{cursor:grabbing}
+.zoom{position:absolute;right:12px;top:42px;display:grid;gap:8px}
+.zoom button{width:44px;height:44px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);display:grid;place-items:center}
+.zoom svg{width:20px;height:20px;stroke:var(--ink);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff3dc;border-radius:10px;padding:7px 11px;font-size:14px;line-height:1.3;max-width:270px;left:0;top:0}
+#tip b{display:block}
+</style>
+<main id="stage">
+  <canvas id="map" tabindex="0" aria-label="Zoomable timeline of progressive rock bands. Use arrow keys to pan and plus or minus to zoom. The list of all bands in the side panel gives the same information as text."></canvas>
+  <div class="zoom"><button id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button><button id="zfit" aria-label="Show the whole tree"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+  <div id="tip" hidden></div>
+</main>
+
+<style>
+aside{width:396px;background:var(--paper);display:flex;flex-direction:column;border-left:3px solid var(--ink);z-index:5}
+#bar{display:flex;align-items:center;gap:4px;padding:6px 10px 0;flex:none}
+#bar button{height:44px;padding:0 13px;border-radius:22px;font-weight:600;font-size:15px;color:var(--rust)}
+#bar button:hover{background:#fbdc9f}
+#bar #grab{display:none}
+#panel{overflow-y:auto;padding:4px 20px 40px;flex:1;overscroll-behavior:contain}
+#panel h2{font-size:32px;margin:4px 0 8px;overflow-wrap:break-word}
+#panel h3{font-size:20px;margin:26px 0 8px}
+#panel p{margin:0 0 12px}
+.meta{color:var(--soft);font-size:15px;font-weight:500}
+.row{display:flex;width:100%;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--line);line-height:1.3;min-height:44px}
+.row:hover .nm{text-decoration:underline}
+.nm{font-weight:600}.rl{color:var(--soft);font-size:15px}
+.row .end{margin-left:auto;flex:none;text-align:right;color:var(--soft);font-size:14px}
+.pill{flex:none;font-size:13px;font-weight:700;padding:2px 9px;border-radius:12px;color:#fff;align-self:center}
+.step{display:flex;align-items:center;gap:8px;background:var(--c);color:#fff;border-radius:14px;padding:6px 8px;margin-top:18px}
+.step div{flex:1;text-align:center;line-height:1.25}.step b{font:400 22px/1.1 var(--disp);display:block}.step small{font-size:14px}
+.step button{width:44px;height:44px;border-radius:50%;background:#fff3;display:grid;place-items:center}
+.step button:disabled{opacity:.3;cursor:default}.step svg{width:20px;stroke:#fff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.disc{display:grid;width:100%;grid-template-columns:46px 20px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;min-height:44px;line-height:1.3}.disc:hover span{text-decoration:underline}.disc em{font-style:normal;font-size:13px;color:var(--soft)}
+.disc time{font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
+.disc i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#fff3dc 0 1.5px,#8d7a75 2px 5px,#2b1220 5.5px)}
+.disc.in i{background:radial-gradient(circle,#fff3dc 0 1.5px,var(--c) 2px 5px,#2b1220 5.5px);box-shadow:0 0 0 3px var(--t)}
+.disc.in span{font-weight:700}.disc small{color:var(--soft)}
+.gantt{display:grid;grid-template-columns:minmax(0,38%) 1fr;gap:3px 10px;align-items:center;font-size:14px}
+.gantt button{line-height:1.2;padding:5px 0}.gantt button:hover{text-decoration:underline}
+.gantt div{position:relative;height:14px;background:#f6dfb6;border-radius:7px;overflow:hidden}
+.gantt div i{position:absolute;top:0;bottom:0;background:var(--c);min-width:3px}
+.gantt div i.g{opacity:.45}
+summary{cursor:pointer;font:400 20px/1.1 var(--disp);padding:10px 0;margin-top:14px}
+.act{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--rust);color:#fff;border-radius:22px;padding:0 20px;font-weight:600;margin:4px 8px 8px 0;text-decoration:none}
+.act:hover{background:#7d2015}
+select{width:100%;height:46px;border:2px solid var(--ink);border-radius:12px;background:#fff9ec;padding:0 10px;margin:4px 0 12px;font-size:16px}
+.chain{list-style:none;margin:12px 0;padding:0}
+.chain li{padding:3px 0}.chain .via{padding:6px 0 6px 18px;margin-left:16px;border-left:5px solid var(--sky)}
+.chain .bd{width:100%;border-radius:14px;padding:10px 16px;color:#fff;font:400 19px/1.2 var(--disp)}
+.tests{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:8px 0 12px}.tests span{font-size:13px;line-height:1.2;text-align:center;padding:8px 2px;border-radius:9px;background:#f3dcb1;color:#7b5d55}.tests .y{background:var(--c,#a5301f);color:#fff;font-weight:600}
+.note{background:#fbdc9f;border-radius:12px;padding:10px 14px;font-size:15px}
+.big{width:120px;height:120px;border-radius:50%;float:right;margin:4px 0 8px 14px;background:radial-gradient(circle,#fff3dc 0 4px,var(--c) 5px 24px,var(--t) 25px 27px,#2b1220 28px 34px,#45283a 35px 36px,#2b1220 37px 43px,#45283a 44px 45px,#2b1220 46px)}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;margin-bottom:6px;font-weight:500}.chk input{width:22px;height:22px;accent-color:var(--rust);flex:none}
+#panel ol.rub{padding-left:22px;margin:0 0 12px}.rub li{margin-bottom:10px}
+.src{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:14px;margin-top:26px!important}
+.src a{color:var(--rust)}
+@media(max-width:820px){
+ body{grid-template-columns:minmax(0,1fr)}
+ aside{position:fixed;left:0;right:0;bottom:0;width:auto;height:var(--sh,190px);border:0;border-top:3px solid var(--ink);border-radius:20px 20px 0 0;transition:height .25s;box-shadow:0 -6px 0 #2b122033}
+ #bar #grab{display:grid;place-items:center;margin-left:auto;width:52px;padding:0}#grab svg{width:22px;stroke:var(--rust);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+ aside.full #grab svg{transform:rotate(180deg)}
+ #panel{padding:0 18px 40px}#panel h2{font-size:27px}
+}
+</style>
+<aside id="side">
+  <div id="bar"><button id="home">Start</button><button id="linkb">Link</button><button id="allb">Bands</button><button id="rubb">Rubric</button><button id="grab" aria-label="Expand or shrink this panel"><svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg></button></div>
+  <div id="panel" aria-live="polite"></div>
+</aside>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const SC={america:['North America','#a8641a','#ffdf9e','#f7c873'],modern:['Modern prog','#0f4c55','#b5ebe1','#86d3c8'],neo:['Neo-prog','#58285a','#f6cdec','#e2a3d5'],british:['British prog','#8e2a2a','#ffd0b0','#f7a981'],canterbury:['Canterbury scene','#a8466a','#ffdbe5','#f9b4c8'],europe:['Continental Europe','#1c4676','#c6e0ff','#94bff0'],italy:['Italy','#2f5d3a','#d8efb4','#b0d485']};
+const ROLE={v:'vocals',g:'guitar',b:'bass',k:'keyboards',d:'drums',p:'percussion',s:'sax and woodwind',f:'flute',n:'violin',c:'cello',t:'brass',w:'lyrics',e:'electronics',x:'other'};
+const NOW=2027,Y0=1963,YW=64,RH=46,X=y=>(y-Y0)*YW,W=X(NOW)+60,SKY=330;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),slug=s=>fold(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const roles=r=>[...r].map(c=>ROLE[c]).join(', '),yr=t=>t>=NOW?'now':Math.floor(t),span=(a,z)=>{const p=Math.floor(a),q=yr(z);return p===q?''+p:q==='now'?p+' to now':p+'–'+q};
+const B=D.bands,BY={},P={};
+let y=SKY;const top={};
+for(const s in SC){top[s]=y;y+=(D.rows[s]+2.7)*RH}
+const H=y;
+for(const b of B){BY[b.id]=b;b.y=top[b.s]+(2.8+b.r)*RH;b.a=b.L[0].a;b.z=b.L[b.L.length-1].z;
+ b.L.forEach((l,i)=>{l.b=b;l.i=i;l.h=RH*(.27+.022*Math.min(l.m.length,9));for(const m of l.m)(P[m[0]]??={n:m[0],st:[]}).st.push({b,i,j:i,a:l.a,z:l.z,r:m[1],g:!!m[2]})})}
+// merge each player's back-to-back lineups into stints, then join the stints into a route
+const E=[];
+for(const n in P){const p=P[n],o=[];for(const s of p.st.sort((u,v)=>u.a-v.a)){const l=o.findLast(q=>q.b===s.b);if(l&&s.a-l.z<1.1){l.z=s.z;l.j=s.i;if(!s.g)l.g=false;if(s.r.length>l.r.length)l.r=s.r}else o.push(s)}
+ p.st=o;p.bs=[...new Set(o.map(s=>s.b))];
+ for(let i=1;i<o.length;i++){const u=o[i-1],v=o[i];if(u.b===v.b)continue;const tb=v.a,ta=Math.max(u.a+.05,Math.min(u.z,tb));E.push({p,u:u.b,v:v.b,ta,tb:tb+.12})}}
+for(const b of B){b.nb=new Map();b.ppl=[...new Set(b.L.flatMap(l=>l.m.map(m=>m[0])))];for(const n of b.ppl)for(const o of P[n].bs)if(o!==b){if(!b.nb.has(o))b.nb.set(o,[]);b.nb.get(o).push(n)}}
+const mk=e=>{const h=(b,t)=>{const l=b.L.find(l=>t>=l.a-.01&&t<=l.z+.13)||b.L[0];return l.h/2},x1=X(e.ta),x2=X(e.tb),d=e.v.y-e.u.y,s=Math.sign(d)||-1,y1=e.u.y+s*h(e.u,e.ta)*.8,y2=e.v.y-(d?s:1)*h(e.v,e.tb)*.8,q=new Path2D(),c=d?Math.max(26,Math.abs(y2-y1)*.52):60;
+ q.moveTo(x1,y1);const sw=d?(e.p.n.length%2?1:-1)*Math.min(70,10+Math.abs(y2-y1)*.075)*(Math.abs(x2-x1)<90?1:.2):0;q.bezierCurveTo(x1+sw,y1+s*c,x2+sw*.7,y2-(d?s*c:c),x2,y2);e.path=q;return e};E.forEach(mk);
+const hop=(p,u,v)=>{let m=null;for(const a of p.st)if(a.b===u)for(const c of p.st)if(c.b===v){const g=Math.max(0,c.a-a.z,a.a-c.z);if(!m||g<m.g)m={g,a,c}}const[a,c]=m.a.a<=m.c.a?[m.a,m.c]:[m.c,m.a];return mk({p,u:a.b,v:c.b,ta:Math.max(a.a+.05,Math.min(a.z,c.a)),tb:c.a+.12})};
+const EP={};for(const s in SC){EP[s]=new Path2D();E.filter(e=>e.u.s===s).forEach(e=>EP[s].addPath(e.path))}
+// guest spots on albums: a second, looser kind of link
+for(const b of B){b.g2=new Map([...b.nb].map(([o,n])=>[o,n.map(x=>({n:x}))]));b.A.forEach(a=>a.b=b)}
+for(const b of B)for(const a of b.A)if(a.length>3)for(const z of a[4]){const p=P[z[0]]??={n:z[0],st:[],bs:[]};(p.g??=[]).push({b,a,r:z[1]});for(const o of p.bs)if(o!==b)for(const[u,v]of[[b,o],[o,b]]){if(!u.g2.has(v))u.g2.set(v,[]);u.g2.get(v).push({n:p.n,a})}}
+for(const b of B)for(const t of b.T||[]){t.b=b;for(const z of t[2]){const p=P[z[0]]??={n:z[0],st:[],bs:[]};(p.t??=[]).push({b,t,r:z[1]});for(const o of p.bs)if(o!==b)for(const[u,v]of[[b,o],[o,b]]){if(!u.g2.has(v))u.g2.set(v,[]);u.g2.get(v).push({n:p.n,t})}}}
+const curve=(p,b,t,x1,y1)=>{if(!p.st.length||p.bs.includes(b))return null;const far=s=>Math.max(0,s.a-t,t-s.z),s=p.st.reduce((m,s)=>far(s)<far(m)?s:m),x=X(Math.max(s.a+.05,Math.min(s.z-.05,t))),y=s.b.y,c=(y1-y)*.5,q=new Path2D();q.moveTo(x,y);q.bezierCurveTo(x+14,y+c,x1-14,y1-c,x1,y1);return q},tpath=(p,t)=>curve(p,t.b,t[0],X(t[0]),t.b.y),lpath=x=>x.a?gpath(P[x.n],x.a):tpath(P[x.n],x.t);
+const albX=a=>discs(a.b).find(d=>d[3]===a),gpath=(p,a)=>{const d=albX(a);return curve(p,a.b,a[0]+.4,d[0],d[1])};
+const flood=k=>{const s=new Set(),w=[BY.crimson];while(w.length){const b=w.pop();if(s.has(b))continue;s.add(b);for(const o of b[k].keys())w.push(o)}return s};
+// how much of the map is one tree
+const seen=new Set(),walk=[BY.crimson];while(walk.length){const b=walk.pop();if(seen.has(b))continue;seen.add(b);for(const o of b.nb.keys())walk.push(o)}
+const stars=Object.values(P).filter(p=>p.bs.length>1).sort((a,b)=>b.bs.length-a.bs.length||a.n.localeCompare(b.n));
+
+/* ---------- painting ---------- */
+const wide=flood('g2'),gained=B.filter(b=>wide.has(b)&&!seen.has(b));
+const cv=$('map'),cx=cv.getContext('2d'),stage=$('stage'),V={x:0,y:0,k:1};let w=0,h=0,dpr=1,dirty=true,sel=null;
+const wave=(x,i)=>Math.sin(x/310+i*1.9)*13+Math.sin(x/127+i*3.1)*5+Math.sin(x/760+i)*17,FAR=5200;
+const STR=Object.keys(SC).map((s,i)=>{const line=(q,o,m)=>{for(let x=-FAR;x<=W+FAR;x+=34){const yy=top[s]+o+wave(x,i)*m;x===-FAR&&q.isNew!==0?(q.isNew=0,q.moveTo(x,yy)):q.lineTo(x,yy)}};
+ const f=new Path2D();line(f,0,1);f.lineTo(W+FAR,H+4000);f.lineTo(-FAR,H+4000);f.closePath();
+ const c=new Path2D();for(let j=1;j<5;j++){const t=new Path2D();line(t,j*9,1-j*.12);c.addPath(t)}
+ return{s,f,c}});
+const hills=[['#f0914a',95,.9,470],['#d9603a',55,1.3,330]].map(([c,o,m,l],i)=>{const p=new Path2D();p.moveTo(-FAR,SKY+90);for(let x=-FAR;x<=W+FAR;x+=40)p.lineTo(x,SKY-o-(Math.sin(x/l+i*2)+Math.sin(x/(l*.43)+i))*32*m);p.lineTo(W+FAR,SKY+90);p.closePath();return[c,p]});
+const inRoute=b=>!sel||sel.bands.has(b);
+function draw(){
+ dirty=false;const k=V.k;cx.setTransform(dpr,0,0,dpr,0,0);cx.fillStyle='#f7b24d';cx.fillRect(0,0,w,h);
+ const world=()=>cx.setTransform(dpr*k,0,0,dpr*k,dpr*V.x,dpr*V.y),screen=()=>cx.setTransform(dpr,0,0,dpr,0,0);
+ world();
+ const vx0=-V.x/k,vy0=-V.y/k,vx1=vx0+w/k,vy1=vy0+h/k;
+ if(vy0<SKY){const sx=X(1969),sy=SKY-120;['#2b1220','#a5301f','#2b1220','#e0632f','#2b1220','#ffe7b0','#2b1220','#a8466a','#fff3dc'].forEach((c,i)=>{cx.beginPath();cx.arc(sx,sy,[170,158,146,132,118,102,86,54,9][i],0,7);cx.fillStyle=c;cx.fill()});
+  for(const[c,p]of hills){cx.fillStyle=c;cx.fill(p)}}
+ STR.forEach(({s,f,c},i)=>{const nx=STR[i+1];if(top[s]-60>vy1||(nx&&top[nx.s]+60<vy0))return;cx.fillStyle=SC[s][1];cx.fill(f);cx.strokeStyle=SC[s][3];cx.globalAlpha=.3;cx.lineWidth=2.4;cx.stroke(c);cx.globalAlpha=1});
+ cx.lineWidth=1/k;for(let t=1965;t<2027;t+=5){cx.strokeStyle=t%10?'#ffffff18':'#ffffff3a';cx.beginPath();cx.moveTo(X(t),SKY-20);cx.lineTo(X(t),H+20);cx.stroke()}
+ cx.lineCap='round';cx.lineWidth=Math.max(1.1,Math.min(2.2,1.5*k))/k;
+ for(const s in EP){cx.strokeStyle=SC[s][3];cx.globalAlpha=sel?.1:.5;cx.stroke(EP[s])}
+ cx.globalAlpha=1;
+ if(sel){cx.lineWidth=Math.max(2.4,Math.min(4.5,3.4*k))/k;cx.strokeStyle='#fff27a';for(const e of sel.edges)cx.stroke(e.path);if(sel.g){cx.setLineDash([2/k,7/k]);cx.lineWidth=2.6/k;cx.strokeStyle='#fff8ea';for(const q of sel.g)cx.stroke(q);cx.setLineDash([])}}
+ const vis=B.filter(b=>b.y>vy0-RH&&b.y<vy1+RH&&X(b.a)<vx1&&X(b.z)>vx0-260/k);
+ for(const b of vis){const C=SC[b.s];cx.globalAlpha=inRoute(b)?1:.24;
+  if(b.L.length>1){cx.strokeStyle=C[2];cx.lineWidth=1.6;cx.setLineDash([3,6]);cx.beginPath();cx.moveTo(X(b.a),b.y);cx.lineTo(X(b.z),b.y);cx.stroke();cx.setLineDash([])}
+  for(const l of b.L){const x=X(l.a),ww=Math.max(7,X(l.z)-x-2),hh=l.h,on=sel&&(sel.lineup===l||sel.lines?.has(l));cx.beginPath();cx.roundRect(x,b.y-hh/2,ww,hh,Math.min(hh/2,ww/2,11));cx.fillStyle=on?'#fff27a':C[2+l.i%2];cx.fill();if(sel?.lineup===l){cx.lineWidth=Math.max(2,2/k);cx.strokeStyle='#2b1220';cx.stroke()}}
+  if(k>.42)for(const[ax,ay,r]of discs(b)){cx.fillStyle='#2b1220';cx.beginPath();cx.arc(ax,ay,r,0,7);cx.fill();cx.fillStyle=C[3];cx.beginPath();cx.arc(ax,ay,r*.38,0,7);cx.fill()}}
+ if(sel?.disc){const d=albX(sel.disc);cx.globalAlpha=1;cx.lineWidth=3/k;cx.strokeStyle='#fff27a';cx.fillStyle='#2b1220';cx.beginPath();cx.arc(d[0],d[1],Math.max(7,9/k),0,7);cx.fill();cx.stroke();cx.fillStyle='#fff27a';cx.beginPath();cx.arc(d[0],d[1],Math.max(2.4,3/k),0,7);cx.fill()}
+ cx.globalAlpha=1;screen();
+ // lineup surnames, once there is room for them
+ if(k>1.55){cx.textBaseline='middle';cx.textAlign='left';const fs=Math.min(14,5.4*k),lh=fs*1.12;cx.font=`600 ${fs}px Figtree,sans-serif`;
+  for(const b of vis){cx.globalAlpha=inRoute(b)?1:.24;for(const l of b.L){const x=X(l.a)*k+V.x,ww=(X(l.z)-X(l.a)-2)*k-12,hh=l.h*k,yy=b.y*k+V.y;if(ww<34||x>w||x+ww<0)continue;const L0=Math.max(x+7,8),aw=x+6+ww-L0;if(aw<34)continue;const mx=Math.max(1,Math.floor((hh-4)/lh)),ls=[''];for(const m of l.m){const s=sur(m[0]),t=ls[ls.length-1];if(!t)ls[ls.length-1]=s;else if(cx.measureText(t+', '+s).width<=aw)ls[ls.length-1]=t+', '+s;else ls.push(s)}
+   const o=ls.slice(0,mx);if(ls.length>mx)o[mx-1]+=' …';cx.fillStyle='#2b1220';cx.save();cx.beginPath();cx.rect(L0-2,yy-hh/2,aw+6,hh);cx.clip();o.forEach((t,i)=>cx.fillText(t,L0,yy+(i-(o.length-1)/2)*lh));cx.restore()}}}
+ // scene names stay in view at the left edge of their layer, and reserve their space
+ cx.textBaseline='alphabetic';cx.textAlign='left';const used=[];
+ Object.keys(SC).forEach((s,i,a)=>{const t0=top[s]*k+V.y,t1=(a[i+1]?top[a[i+1]]:H)*k+V.y;if(t1<70||t0>h)return;const f=Math.max(14,Math.min(34,30*k)),yy=t0+Math.max(f*1.02,RH*1.72*k);if(yy<30||yy>h+20)return;cx.font=`${f}px Caprasimo,Georgia,serif`;cx.fillStyle=SC[s][3];const x=Math.max(12,Math.min((X(1964)*k+V.x)-(k<.4&&w>700?cx.measureText(SC[s][0]).width+24:0),w*.5));cx.fillText(SC[s][0],x,yy);used.push([x-4,yy-f,x+cx.measureText(SC[s][0]).width+8,yy+5])});
+ // band names, most connected first, dropped where they would collide
+ const fs=Math.max(12,Math.min(20,15.5*k));cx.textBaseline='alphabetic';cx.textAlign='left';cx.font=`${fs}px Caprasimo,Georgia,serif`;LB.length=0;
+ const pri=[...vis].sort((a,b)=>(sel?inRoute(b)-inRoute(a):0)||b.w-a.w);
+ for(const b of pri){const tw=cx.measureText(b.n).width,bx=X(b.a)*k+V.x,ex=X(b.z)*k+V.x,x=Math.max(bx,Math.min(8,ex-tw)),yy=b.y*k+V.y-b.L[0].h*k/2-Math.max(2,4*k),r=[x-3,yy-fs,x+tw+3,yy+2];if(x>w||yy<24||yy>h+fs)continue;if(used.some(u=>u[0]<r[2]&&u[2]>r[0]&&u[1]<r[3]&&u[3]>r[1]))continue;used.push(r);LB.push([r,b]);cx.globalAlpha=inRoute(b)?1:.3;cx.lineJoin='round';cx.lineWidth=4;cx.strokeStyle=SC[b.s][1];cx.strokeText(b.n,x,yy);cx.fillStyle='#fff8ea';cx.fillText(b.n,x,yy)}
+ cx.globalAlpha=1;
+ // years
+ cx.fillStyle='#2b1220';cx.fillRect(0,0,w,30);cx.textAlign='center';cx.textBaseline='middle';const st=k*YW>58?1:k*YW>13?5:k*YW>4.8?10:20;for(let t=1965;t<=2026;t+=1){if(t%st)continue;const x=X(t)*k+V.x;if(x<-20||x>w+20)continue;cx.font=(t%10?'500 13px':'700 14px')+' Figtree,sans-serif';cx.fillStyle=t%10?'#e9c9a0':'#ffd98a';cx.fillText(t,x,16)}
+}
+const LB=[],sur=n=>{n=n.replace(/ \(.*/,'');const p=n.split(' ');return p.length<2?n:/^(van|de|di|von)$/i.test(p[p.length-2])||/^(van|de|di)$/i.test(p[1])?p.slice(1).join(' '):/^(Jr\.|III)$/.test(p[p.length-1])?p[p.length-2]:p[p.length-1]};
+for(const b of B)b.w=b.nb.size*3+(b.z-b.a)*.25+b.A.length*.2;
+function discs(b){return b.D??=(()=>{const n={},c={};for(const a of b.A)n[a[0]]=(n[a[0]]||0)+1;return b.A.map(a=>{const i=c[a[0]]=(c[a[0]]||0)+1,t=a[0]+i/(n[a[0]]+1),l=b.L.find(l=>t>=l.a&&t<=l.z);return[X(t),b.y+(l?l.h/2:5)+2.5,5,a]})})()}
+const paint=()=>{if(!dirty){dirty=true;requestAnimationFrame(draw)}};
+function size(){const r=stage.getBoundingClientRect();w=r.width;h=r.height;dpr=Math.min(2,devicePixelRatio||1);cv.width=w*dpr;cv.height=h*dpr;clamp();draw()}
+const mob=()=>innerWidth<=820,room=()=>mob()?Math.max(120,h-parseFloat(getComputedStyle($('side')).getPropertyValue('--sh')||190)):h;
+const kmin=()=>Math.min(w/(W+80),(room()-34)/(H+40));
+function clamp(){V.k=Math.max(kmin(),Math.min(5,V.k));const m=90,k=V.k;V.x=Math.max(w-(W+160)*k-m,Math.min(m,V.x));V.y=Math.max(room()-(H+60)*k,Math.min(30,V.y));if(W*k<w)V.x=(w-W*k)/2}
+let an=0;
+function go(x,y,k,quick){cancelAnimationFrame(an);k=Math.max(kmin(),Math.min(5,k));const cx0=w/2,cy0=30+(room()-30)/2,to={x:cx0-x*k,y:cy0-y*k,k},fr={...V},t0=performance.now(),dur=quick||matchMedia('(prefers-reduced-motion:reduce)').matches?0:520;
+ const f=t=>{const u=dur?Math.min(1,(t-t0)/dur):1,e=u<.5?4*u**3:1-(2-2*u)**3/2;V.k=fr.k*(to.k/fr.k)**e;const wx=q=>(cx0-q.x)/q.k,wy=q=>(cy0-q.y)/q.k,X1=wx(fr)+(wx(to)-wx(fr))*e,Y1=wy(fr)+(wy(to)-wy(fr))*e;V.x=cx0-X1*V.k;V.y=cy0-Y1*V.k;clamp();paint();if(u<1)an=requestAnimationFrame(f)};f(dur?t0:t0+1)}
+function fit(bs,ls){let a=1e9,b=-1e9,c=1e9,d=-1e9;for(const q of bs){const L=ls?.filter(l=>l.b===q);a=Math.min(a,X(L?.length?L[0].a:q.a));b=Math.max(b,X(L?.length?L[L.length-1].z:q.z));c=Math.min(c,q.y);d=Math.max(d,q.y)}
+ go((a+b)/2,(c+d)/2,Math.min(1.5,(w-50)/(b-a+90),(room()-70)/(d-c+110)))}
+function zoom(f,px=w/2,py=room()/2){cancelAnimationFrame(an);const k=Math.max(kmin(),Math.min(5,V.k*f));f=k/V.k;V.x=px-(px-V.x)*f;V.y=py-(py-V.y)*f;V.k=k;clamp();paint()}
+
+/* ---------- touch, mouse, keys ---------- */
+function hit(px,py,pad=5){const x=(px-V.x)/V.k,y=(py-V.y)/V.k,q=pad/V.k;if(py<30)return null;
+ if(V.k>.42)for(const b of B)if(Math.abs(b.y-y)<RH/2+q)for(const d of discs(b))if(Math.hypot(d[0]-x,d[1]-y)<d[2]+q*(V.k>1?.7:.35))return{b,al:d[3],l:near(b,d[3][0]+.5)};
+ let best=null,bd=1e9;for(const b of B){if(Math.abs(b.y-y)>RH/2+q)continue;for(const l of b.L){const dx=Math.max(X(l.a)-x,0,x-X(l.z)),dy=Math.max(0,Math.abs(y-b.y)-l.h/2),d=Math.hypot(dx,dy);if(d<=q&&d<bd){bd=d;best={b,l}}}}
+ if(best)return best;const t=LB.find(([r])=>px>r[0]&&px<r[2]&&py>r[1]&&py<r[3]);return t?{b:t[1],l:t[1].L[0]}:null}
+const near=(b,t)=>b.L.reduce((m,l)=>{const d=l=>Math.max(l.a-t,0,t-l.z);return d(l)<d(m)?l:m});
+const pts=new Map();let moved=0,pd=0,last=0;
+const at=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener('pointerdown',e=>{cancelAnimationFrame(an);cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,at(e));if(pts.size===1)moved=0;else{moved=99;const[a,b]=[...pts.values()];pd=Math.hypot(a[0]-b[0],a[1]-b[1])}$('hits').hidden=true;$('tip').hidden=true});
+cv.addEventListener('pointermove',e=>{const p=at(e),o=pts.get(e.pointerId);if(!o){if(e.pointerType==='mouse')tip(p);return}
+ if(pts.size===1){const dx=p[0]-o[0],dy=p[1]-o[1];moved+=Math.hypot(dx,dy);if(moved>6){V.x+=dx;V.y+=dy;clamp();paint();cv.classList.add('drag')}pts.set(e.pointerId,p)}
+ else{const old=[...pts.values()],mo=[(old[0][0]+old[1][0])/2,(old[0][1]+old[1][1])/2];pts.set(e.pointerId,p);const[a,b]=[...pts.values()],m=[(a[0]+b[0])/2,(a[1]+b[1])/2],d=Math.hypot(a[0]-b[0],a[1]-b[1]);V.x+=m[0]-mo[0];V.y+=m[1]-mo[1];zoom(d/(pd||d),m[0],m[1]);pd=d}});
+const up=e=>{const p=pts.get(e.pointerId);pts.delete(e.pointerId);cv.classList.remove('drag');if(!p||e.type==='pointercancel'||moved>6)return;const g=hit(p[0],p[1],e.pointerType==='mouse'?4:12);
+ if(g?.al)album(g.al,true);else if(g)band(g.b,g.l.i,true);else if(e.timeStamp-last<320)zoom(1.9,...p);last=e.timeStamp};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);cv.addEventListener('pointerleave',()=>$('tip').hidden=true);
+cv.addEventListener('wheel',e=>{e.preventDefault();const p=at(e);$('tip').hidden=true;if(e.ctrlKey||!e.shiftKey&&Math.abs(e.deltaX)<1&&Math.abs(e.deltaY)>=40)zoom(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0016)),...p);else{cancelAnimationFrame(an);V.x-=e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX;V.y-=e.shiftKey?0:e.deltaY;clamp();paint()}},{passive:false});
+cv.addEventListener('keydown',e=>{const s=70,m={ArrowLeft:[s,0],ArrowRight:[-s,0],ArrowUp:[0,s],ArrowDown:[0,-s]}[e.key];if(m){V.x+=m[0];V.y+=m[1];clamp();paint();e.preventDefault()}else if(e.key==='+'||e.key==='=')zoom(1.35);else if(e.key==='-')zoom(1/1.35)});
+function tip(p){const g=hit(...p,3),t=$('tip');cv.classList.toggle('on',!!g);if(!g){t.hidden=true;return}
+ t.innerHTML=g.al?`<b>${esc(g.al[1])}</b>${esc(g.b.n)}, ${g.al[0]}`:`<b>${esc(g.b.n)}, ${span(g.l.a,g.l.z)}</b>${g.l.m.map(m=>esc(m[0])).join(', ')}`;t.hidden=false;const r=t.getBoundingClientRect();t.style.transform=`translate(${Math.min(p[0]+14,w-r.width-8)}px,${p[1]+r.height+20>h?p[1]-r.height-12:p[1]+16}px)`}
+$('zin').onclick=()=>zoom(1.6);$('zout').onclick=()=>zoom(1/1.6);$('zfit').onclick=()=>go(W/2,H/2,kmin());
+
+/* ---------- panel ---------- */
+const pan=$('panel'),side=$('side');let sh='peek';
+function sheet(s){sh=s;if(!mob())return;side.classList.toggle('full',s==='full');side.style.setProperty('--sh',Math.round({peek:212,half:innerHeight*.5,full:innerHeight-120}[s])+'px')}
+$('grab').onclick=()=>{sheet(sh==='full'?'peek':sh==='half'?'full':'half');clamp();paint()};
+const put=h=>{pan.innerHTML=h;pan.scrollTop=0},hash=x=>{if(location.hash.slice(1)!==x)history.replaceState(null,'',x?'#'+x:location.pathname+location.search)};
+const pill=b=>`<span class="pill" style="background:${SC[b.s][1]}">${SC[b.s][0]}</span>`;
+const also=(n,b)=>{const c=P[n].bs.length-1;return c?`<span class="pill" style="background:${SC[b.s][1]}">+${c} band${c>1?'s':''}</span>`:''};
+const KEY={F:'Form',H:'Harmony & metre',G:'Fusion',C:'Concept',T:'Timbre'},OWN={B:'three or more prog albums',L:'a landmark album',R:'major chart or concert reach',I:'clear influence on later bands'},WHY={branch:'A branch',connector:'A connector',tree:'Its own tree',root:'A root',cult:'A cult landmark'};
+const tests=f=>`<div class="tests">${Object.keys(KEY).map(k=>`<span class="${f.includes(k)?'y':''}">${KEY[k]}<span hidden>${f.includes(k)?': yes':': no'}</span></span>`).join('')}</div>`,list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const blink=b=>`<button data-b="${b.id}" style="text-decoration:underline;font-weight:600">${esc(b.n)}</button>`;
+function home(){sel=null;hash('');const n=B.length,m=n-seen.size,alone=B.filter(b=>!wide.has(b));
+ put(`<h2>${seen.size} of these ${n} bands are one tree</h2><p>Follow the musicians and nearly all of prog joins up. Tap any bead to see who was in the band, or a record to see who played on it.</p>
+ <button class="act" data-link>Link two bands</button>
+ <h3>Guests join ${gained.length} more</h3><p>Count album guests and tour stand-ins and ${list(gained.map(blink))} come in too. Rush get in twice: Alex Lifeson's solo on a Porcupine Tree album, and a 1990 benefit where Rush and Kansas borrowed each other's players.</p>
+ <h3>The great connectors</h3><p class="meta">Players who were in the most bands. Tap one to light up their route.</p>${stars.slice(0,14).map(p=>`<button class="row" data-p="${esc(p.n)}"><span class="nm">${esc(p.n)}</span><span class="end">${p.bs.length} bands</span></button>`).join('')}
+ <h3>Still standing apart</h3><p>${alone.length} bands have no route to the main tree, not even through a guest or a tour: ${list(alone.map(blink))}.</p>
+ <h3>Reading the map</h3><p>Each ribbon is a band, and each bead along it is one lineup: thicker beads mean more members. Small records mark albums by year. Curved lines are musicians moving on, and dotted white lines are album guests and tour stand-ins. Dashed stretches are breaks.</p>
+ <p class="src">Dates are to the nearest few months. ${B.filter(b=>b.ok===1||b.ok===5).length} of the ${n} band histories have had their lineups checked against published sources, mostly Wikipedia (December 2026). The other ${B.filter(b=>b.ok!==1&&b.ok!==5).length} were reviewed by a second AI model or could only be partly confirmed. Each band page shows its status. Which bands are here follows <button data-rub style="text-decoration:underline;font-weight:600;color:var(--rust)">a rubric</button>.</p><p class="src">By Ben Guerrero. The data was drafted with AI and is still being checked, so expect some mistakes. <a href="https://github.com/benjammin2006/prog-family-tree/issues" target="_blank" rel="noopener">Report one</a> or <a href="https://github.com/benjammin2006/prog-family-tree" target="_blank" rel="noopener">reuse the data</a>, free under CC BY 4.0.</p>`);paint()}
+function rubric(){sel=null;hash('rubric');const c=k=>B.filter(b=>b.why===k),near=c('connector').slice().sort((a,b)=>b.nsh-a.nsh);
+ put(`<h2>What gets on the map</h2><p>Three questions decide it: is the music prog, who does the band share players with, and could it stand alone?</p>
+ <h3>1. Is it prog?</h3><p>One point for each trait that runs through the band's work, not just one song.</p><ol class="rub"><li><b>Form:</b> long, multi-part or through-composed pieces.</li><li><b>Harmony and metre:</b> odd or shifting time signatures, or harmony well beyond rock convention.</li><li><b>Fusion:</b> classical, jazz, folk or avant-garde practice built into the writing.</li><li><b>Concept:</b> albums designed as wholes, through story, theme or linked music.</li><li><b>Timbre:</b> instruments and the studio used to find new sounds.</li></ol>
+ <h3>2. How connected is it?</h3><p>The number of its musicians who also belonged to another band on the map. Album guests and one-off tour spots don't count here.</p>
+ <h3>3. Could it stand alone?</h3><p>One point each for ${list(Object.values(OWN))}.</p>
+ <h3>The five ways in</h3>
+ <p><b>Branch (${c('branch').length}):</b> three or more prog points and at least one shared player.</p>
+ <p><b>Connector (${c('connector').length}):</b> only two prog points, but at least two shared players. ${list(near.slice(0,3).map(blink))} share the most.</p>
+ <p><b>Own tree (${c('tree').length}):</b> three or more prog points, few or no shared players, and at least two stand-alone points. ${blink(BY.rush)} scores four of four. Small clusters that only link to each other are judged this way too.</p>
+ <p><b>Cult landmark (${c('cult').length}):</b> four or more prog points and one landmark album, even with nobody shared and a short career. ${list(c('cult').map(blink))} are here on those terms.</p>
+ <p><b>Root (${c('root').length}):</b> hardly prog at all, but four or more members went on to other bands here. Only ${list(c('root').map(blink))} qualifies.</p>
+ <h3>Considered and left out</h3>${D.left.map(l=>`<details><summary style="font-size:18px;margin-top:0">${esc(l[0])}</summary>${tests(l[1])}<p>${esc(l[4])}</p></details>`).join('')}
+ <p class="src">The scores are editorial judgements, not measurements. Shared players are counted from the map itself.</p>`);sheet(sh==='peek'?'half':sh);paint()}
+function band(b,i=0,fromMap){const l=b.L[i],C=SC[b.s];const gin=b.A.flatMap(a=>(a[4]||[]).filter(z=>!P[z[0]].bs.includes(b)).map(z=>({p:P[z[0]],a}))),gout=b.ppl.flatMap(n=>(P[n].g||[]).filter(g=>g.b!==b&&!P[n].bs.includes(g.b)).map(g=>({p:P[n],a:g.a})));const tin=b.T||[],tout=b.ppl.flatMap(n=>(P[n].t||[]).filter(g=>g.b!==b).map(g=>({p:P[n],t:g.t})));sel={bands:new Set([b,...b.nb.keys()]),edges:E.filter(e=>e.u===b||e.v===b),g:[...gin.map(g=>gpath(g.p,g.a)),...tin.flatMap(t=>t[2].map(z=>tpath(P[z[0]],t)))].filter(Boolean),lineup:l};hash('band-'+b.id);
+ const inn=a=>a[0]>=Math.floor(l.a)&&a[0]<=Math.floor(Math.min(l.z,2026.9)),T=b.z-b.a,kin=[...b.nb].sort((u,v)=>v[1].length-u[1].length||u[0].a-v[0].a);
+ put(`<div style="--c:${C[1]};--t:${C[2]}"><p class="meta" style="margin:6px 0 0">${pill(b)} ${esc(b.c)}, ${span(b.a,b.z)}</p><h2>${esc(b.n)}</h2><p>${esc(b.b)}</p>
+ <div class="step"><button data-i="${i-1}" aria-label="Earlier lineup" ${i?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div><b>${span(l.a,l.z)}</b><small>Lineup ${i+1} of ${b.L.length}</small></div><button data-i="${i+1}" aria-label="Later lineup" ${i<b.L.length-1?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ ${l.m.map((m,j)=>`<button class="row" data-p="${esc(m[0])}" ${j?'':'style="border:0"'}><span><span class="nm">${esc(m[0])}</span> <span class="rl">${roles(m[1])}${m[2]?' (touring or session)':''}</span></span><span class="end">${also(m[0],b)}</span></button>`).join('')}
+ <h3>Albums</h3><p class="meta">${b.A.some(inn)?'Tap a record for who played on it. Highlighted ones came out during the years shown above.':'Tap a record for who played on it. None came out during the years shown above.'}</p>${b.A.map(a=>`<button class="disc ${inn(a)?'in':''}" data-al="${b.id}:${b.A.indexOf(a)}"><time>${a[0]}</time><i></i><span>${esc(a[1])}${a[2]?` <small>${a[2]>1?'archival':'live'}</small>`:''}</span><em>${a.length>3?'credits':''}</em></button>`).join('')}
+ <h3>${kin.length?'Branches':'No branches yet'}</h3>${kin.length?kin.map(([o,n])=>`<button class="row" data-b="${o.id}"><span><span class="nm">${esc(o.n)}</span><br><span class="rl">via ${esc(n.join(', '))}</span></span><span class="end"><span class="pill" style="background:${SC[o.s][1]}">${span(o.a,o.z)}</span></span></button>`).join(''):'<p>None of its listed members appear in another band on this map.</p>'}
+ ${tin.length?`<h3>On tour only</h3><p class="meta">Stand-ins, tour guests and one-off concerts, beyond the lineups above.</p>${tin.map(t=>`<div class="row" style="display:block"><div class="rl">${span(t[0],t[1])}: ${esc(t[3])}</div>${t[2].map(z=>`<button data-p="${esc(z[0])}" class="nm" style="text-decoration:underline;min-height:32px">${esc(z[0])}</button> <span class="rl">${roles(z[1])}</span>`).join('<br>')}</div>`).join('')}`:''}
+ ${gin.length?`<h3>Guests on its records</h3>${[...new Set(gin.map(g=>g.p))].map(p=>`<button class="row" data-p="${esc(p.n)}"><span><span class="nm">${esc(p.n)}</span> <span class="rl">${p.bs.length?'of '+esc(main(p).n)+', ':''}on ${esc(list(gin.filter(g=>g.p===p).map(g=>g.a[1])))}</span></span></button>`).join('')}`:''}
+ ${gout.length?`<h3>Its members as guests</h3>${gout.map(g=>`<button class="row" data-al="${g.a.b.id}:${g.a.b.A.indexOf(g.a)}"><span><span class="nm">${esc(g.p.n)}</span> <span class="rl">on ${esc(g.a[1])} by ${esc(g.a.b.n)}, ${g.a[0]}</span></span></button>`).join('')}`:''}
+ ${tout.length?`<h3>Its members touring elsewhere</h3>${tout.map(g=>`<button class="row" data-b="${g.t.b.id}"><span><span class="nm">${esc(g.p.n)}</span> <span class="rl">with ${esc(g.t.b.n)}. ${esc(g.t[3])}</span></span><span class="end">${span(g.t[0],g.t[1])}</span></button>`).join('')}`:''}
+ <details ${b.ppl.length<16?'open':''}><summary>Who played when</summary><div class="gantt">${b.ppl.map(n=>`<button data-p="${esc(n)}">${esc(n)}</button><div>${P[n].st.filter(s=>s.b===b).map(s=>`<i class="${s.g?'g':''}" style="left:${(s.a-b.a)/T*100}%;width:${(s.z-s.a)/T*100}%"></i>`).join('')}</div>`).join('')}</div></details>
+ <h3>Why it's here</h3><p><b>${WHY[b.why]}:</b> ${b.F.length} of 5 prog traits, ${b.nsh} shared player${b.nsh===1?'':'s'}${b.S&&(b.why==='tree'||b.why==='cult')?`, and ${list([...b.S].map(k=>OWN[k]))}`:''}.</p>${tests(b.F)}<button data-rub style="text-decoration:underline;font-weight:600;color:var(--rust);min-height:44px">See the rubric</button>
+ <p class="src">${b.ok===1?'Lineups and albums checked against published sources, December 2026.':b.ok===5?'Lineups checked against published sources, December 2026. The album list was reviewed by a second AI model (ChatGPT) but not checked by hand.':b.ok===4?'Reviewed by a second AI model (ChatGPT) in December 2026, which cited a source for each correction. Those corrections are merged here, but no one has confirmed them by hand and exact months are approximate.':b.ok===3?'Reviewed by a second AI model (Google Gemini) in December 2026 and corrected where it found problems. Exact months are still approximate, and no one has confirmed it by hand.':b.ok===2?'Albums checked against Wikipedia, December 2026. Full dated lineups could not be confirmed in a published source.':'Not yet cross-checked against a published source.'} <a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(b.n+' band progressive rock')}" target="_blank" rel="noopener">Look it up on Wikipedia</a></p></div>`);
+ pan.querySelectorAll('[data-i]').forEach(q=>q.onclick=()=>{const s=pan.scrollTop,j=+q.dataset.i,d=q.ariaLabel;band(b,j,true);pan.scrollTop=s;const f=pan.querySelector(`[aria-label="${d}"]`);if(!f.disabled)f.focus();show(b.L[j])});
+ if(sh==='peek')sheet('half');if(fromMap)show(l);else go(X((l.a+Math.min(l.z,l.a+8))/2),b.y,Math.max(1,Math.min(V.k,2)));paint()}
+function show(l){const x=X((l.a+Math.min(l.z,l.a+6))/2)*V.k+V.x,y=l.b.y*V.k+V.y;if(x<40||x>w-60||y<80||y>room()-50)go(X((l.a+Math.min(l.z,l.a+6))/2),l.b.y,V.k)}
+function album(a,fromMap){const b=a.b,C=SC[b.s],i=b.A.indexOf(a),y=a[0],known=a.length>3;let L=[],G=[],note;
+ if(known){const l=a[3]<0?null:b.L[a[3]],rem=new Set(a[5]);L=l?l.m.filter(m=>!rem.has(m[0])).map(m=>[m[0],m[1],m[2]]):[];for(const z of a[4])(b.ppl.includes(z[0])?L:G).push([...z,0]);note=a[6]?'Performers checked against published credits, December 2026.':'Main performers, compiled for this map and not yet cross-checked. Smaller parts may be missing.'}
+ else{const w=b.L.filter(l=>l.a<y+.95&&l.z>y-.45),use=w.length?w:[near(b,y+.5)],m=new Map();for(const l of use)for(const q of l.m)if(!m.has(q[0]))m.set(q[0],q);L=[...m.values()];note=!w.length?'The band had no active lineup on this map that year. These are the members from the nearest one, so treat this as a rough guide.':w.length>1?'The lineup changed around this record. Everyone here was in the band at some point close to its release, but not all of them necessarily play on it.':'This is the lineup at the time of release, not the printed credits. Guests are not listed yet.'}
+ const all=[...L,...G].map(m=>P[m[0]]);sel={bands:new Set([b,...G.flatMap(m=>P[m[0]].bs)]),edges:[],g:G.map(m=>gpath(P[m[0]],a)).filter(Boolean),disc:a};hash('album-'+b.id+'-'+y+'-'+(slug(a[1])||i));
+ const row=(m,j)=>{const p=P[m[0]],o=p.bs.filter(x=>x!==b);return`<button class="row" data-p="${esc(m[0])}" ${j?'':'style="border:0"'}><span><span class="nm">${esc(m[0])}</span> <span class="rl">${roles(m[1])}</span>${o.length?`<br><span class="rl">also ${esc(list(o.slice(0,3).map(x=>x.n)))}${o.length>3?' and more':''}</span>`:''}</span></button>`};
+ put(`<div style="--c:${C[1]};--t:${C[2]}"><div class="big" aria-hidden="true"></div><p class="meta" style="margin:6px 0 0">${y}${a[2]?a[2]>1?', archival':', live':''}</p><h2>${esc(a[1])}</h2><p>by ${blink(b)}</p><div style="clear:both"></div>
+ <div class="step"><button data-al="${b.id}:${i-1}" aria-label="Earlier album" ${i?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div><b>${known?'Who played on it':'Who was in the band'}</b><small>Album ${i+1} of ${b.A.length}</small></div><button data-al="${b.id}:${i+1}" aria-label="Later album" ${i<b.A.length-1?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ ${known?'':`<p class="note" style="margin-top:12px">${note}</p>`}${L.map(row).join('')}${G.length?`<h3>${L.length?'Guests':'Players'}</h3>${G.map(row).join('')}`:''}
+ <p class="src">${known?note:''} <a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(a[1]+' '+b.n+' album')}" target="_blank" rel="noopener">Look it up on Wikipedia</a></p></div>`);
+ if(sh==='peek')sheet('half');const d=albX(a),sx=d[0]*V.k+V.x,sy=d[1]*V.k+V.y;if(!fromMap||sx<40||sx>w-60||sy<80||sy>room()-40)go(d[0],d[1],Math.max(.9,Math.min(V.k,2)));paint()}
+function person(p){const ls=p.st.flatMap(s=>s.b.L.slice(s.i,s.j+1));sel={bands:new Set([...p.bs,...(p.g||[]).map(g=>g.b),...(p.t||[]).map(g=>g.b)]),edges:E.filter(e=>e.p===p),g:[...(p.g||[]).map(g=>gpath(p,g.a)),...(p.t||[]).map(g=>tpath(p,g.t))].filter(Boolean),lines:new Set(ls.filter(l=>l.m.some(m=>m[0]===p.n)))};hash('player-'+slug(p.n));
+ put(`<h2 style="margin-top:8px">${esc(p.n)}</h2><p>${p.bs.length>1?`In ${p.bs.length} bands on this map. The yellow line follows the route in order.`:p.bs.length?'In one band on this map.':'Not a member of any band on this map, but a guest on record or on tour.'}${(p.g||p.t)&&p.bs.length?' Dotted lines lead to guest spots and tours.':''}</p>${p.st.map((s,i)=>`<button class="row" data-b="${s.b.id}" data-l="${s.i}" ${i?'':'style="border:0"'}><span><span class="nm">${esc(s.b.n)}</span><br><span class="rl">${roles(s.r)}${s.g?' (touring or session)':''}</span></span><span class="end">${span(s.a,s.z)}</span></button>`).join('')}
+ ${p.t?`<h3>On tour only</h3>${p.t.map(g=>`<button class="row" data-b="${g.b.id}"><span><span class="nm">${esc(g.b.n)}</span> <span class="rl">${roles(g.r)}<br>${esc(g.t[3])}</span></span><span class="end">${span(g.t[0],g.t[1])}</span></button>`).join('')}`:''}
+ ${p.g?.length?`<h3>${p.bs.length?'Other album credits':'Album credits'}</h3>${p.g.slice().sort((a,b)=>a.a[0]-b.a[0]).map(g=>`<button class="row" data-al="${g.b.id}:${g.b.A.indexOf(g.a)}"><span><span class="nm">${esc(g.a[1])}</span><br><span class="rl">${esc(g.b.n)}, ${roles(g.r)}</span></span><span class="end">${g.a[0]}</span></button>`).join('')}`:''}
+ <p class="src"><a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(p.n.replace(/ \(.*/,'')+' musician '+(p.bs[0]||(p.g||p.t)[0].b).n)}" target="_blank" rel="noopener">Look up ${esc(p.n.replace(/ \(.*/,''))} on Wikipedia</a></p>`);
+ if(sh!=='half')sheet('half');p.bs.length?fit(p.bs,ls):fit((p.g||p.t).map(g=>g.b));paint()}
+let la='rush',lz='gong',lg=true;
+function chain(a,z){const pr=new Map([[a,null]]),q=[a];while(q.length){const b=q.shift();if(b===z)break;for(const[o,n]of lg?b.g2:b.nb)if(!pr.has(o)){pr.set(o,[b,n]);q.push(o)}}if(!pr.has(z))return null;const r=[];for(let b=z;b;b=pr.get(b)?.[0])r.unshift([b,pr.get(b)?.[1]]);return r}
+const main=p=>p.bs.map(b=>[b,p.st.reduce((t,s)=>t+(s.b===b?s.z-s.a:0),0)]).sort((a,b)=>b[1]-a[1])[0][0];
+const best=n=>{const m=n.map(x=>x.n?x:{n:x}),k=m.filter(x=>!x.a&&!x.t);return[...new Map((k.length?k:m).map(x=>[x.n,x])).values()]};
+function link(){const op=v=>Object.keys(SC).map(s=>`<optgroup label="${SC[s][0]}">${B.filter(b=>b.s===s).sort((a,b)=>a.n.localeCompare(b.n)).map(b=>`<option value="${b.id}" ${b.id===v?'selected':''}>${esc(b.n)}</option>`).join('')}</optgroup>`).join(''),c=chain(BY[la],BY[lz]);hash('');
+ put(`<h2>Link two bands</h2><label for="la">From</label><select id="la">${op(la)}</select><label for="lz">To</label><select id="lz">${op(lz)}</select><label class="chk" for="lg"><input type="checkbox" id="lg" ${lg?'checked':''}>Count album guests and tours</label>
+ ${la===lz?'<p>Pick two different bands.</p>':c?`<p><b>${c.length-1} step${c.length>2?'s':''} apart.</b> This is one of the shortest chains.</p><ol class="chain">${c.map(([b,n])=>`${n?`<li class="via">${(m=>m.slice(0,4).map(x=>`<button data-p="${esc(x.n)}" class="nm" style="text-decoration:underline">${esc(x.n)}</button>${x.a?` <span class="rl">(guest on ${esc(x.a[1])})</span>`:x.t?` <span class="rl">(on tour with ${esc(x.t.b.n)}, ${span(x.t[0],x.t[1])})</span>`:''}`).join(' or '))(best(n))}</li>`:''}<li><button class="bd" data-b="${b.id}" style="background:${SC[b.s][1]}">${esc(b.n)}</button></li>`).join('')}</ol>`:`<p>No shared musician joins these two on this map.${lg?'':' Try counting album guests and tours.'}</p>`}`);
+ $('lg').onchange=e=>{lg=e.target.checked;link();$('lg').focus()};$('la').onchange=e=>{la=e.target.value;link();$('la').focus()};$('lz').onchange=e=>{lz=e.target.value;link();$('lz').focus()};
+ if(c){const bs=c.map(x=>x[0]),on=new Set(bs);sel={bands:on,edges:c.flatMap(([b,n],i)=>i?best(n).slice(0,4).filter(x=>!x.a&&!x.t).map(x=>hop(P[x.n],bs[i-1],b)):[]),g:c.flatMap(([b,n],i)=>i?best(n).slice(0,4).filter(x=>x.a||x.t).map(lpath):[]).filter(Boolean)};if(sh!=='half')sheet('half');fit(bs)}else sel=null;paint()}
+function all(){sel=null;hash('');put(`<h2>All ${B.length} bands</h2>${Object.keys(SC).map(s=>`<h3>${SC[s][0]}</h3>${B.filter(b=>b.s===s).sort((a,b)=>a.n.replace(/^The /,'').localeCompare(b.n.replace(/^The /,''))).map(b=>`<button class="row" data-b="${b.id}"><span class="nm">${esc(b.n)}</span><span class="end">${span(b.a,b.z)}</span></button>`).join('')}`).join('')}`);sheet('full');paint()}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-b],[data-p],[data-link],[data-al],[data-rub]');if(!t)return;if(t.closest('#hits'))$('q').value='';$('hits').hidden=true;if('link'in t.dataset)link();else if('rub'in t.dataset)rubric();else if(t.dataset.al){if(t.disabled)return;const[i,j]=t.dataset.al.split(':'),st=t.closest('.step')&&t.ariaLabel;if(mob()&&sh==='full')sheet('half');album(BY[i].A[j]);if(st){const f=pan.querySelector(`[aria-label="${st}"]`);if(f&&!f.disabled)f.focus()}}else if(t.dataset.p)person(P[t.dataset.p]);else{if(mob()&&sh==='full')sheet('half');band(BY[t.dataset.b],+(t.dataset.l||0))}});
+$('home').onclick=()=>{home();sheet('peek')};$('linkb').onclick=link;$('allb').onclick=all;$('rubb').onclick=rubric;
+$('scenes').innerHTML=Object.keys(SC).map(s=>`<button data-s="${s}" style="background:${SC[s][1]}">${SC[s][0]}</button>`).join('');
+$('scenes').onclick=e=>{const s=e.target.dataset.s;if(!s)return;const bs=B.filter(b=>b.s===s),x0=Math.min(...bs.map(b=>b.a)),k=Math.max(.5,Math.min(1,V.k));go(X(x0)+(w/2-20)/k,top[s]+((room()-30)/2-6)/k,k)};
+/* ---------- search ---------- */
+const q=$('q'),box=$('hits'),IX=[...B.map(b=>({t:b.n,k:0,b,w:b.w})),...Object.values(P).map(p=>({t:p.n,k:1,p,w:p.bs.length})),...B.flatMap(b=>b.A.map(a=>({t:a[1],k:2,b,a,w:b.w/9})))].map(o=>(o.f=fold(o.t),o));
+q.addEventListener('input',()=>{const s=fold(q.value.trim());if(s.length<2){box.hidden=true;return}const r=IX.filter(o=>o.f.includes(s)).sort((a,b)=>(b.f.startsWith(s)-a.f.startsWith(s))||b.w-a.w),g=[0,1,2].map(k=>r.filter(o=>o.k===k).slice(0,6));
+ box.innerHTML=g.map((L,k)=>L.length?`<p>${['Bands','Players','Albums'][k]}</p>`+L.map(o=>k===1?`<button data-p="${esc(o.p.n)}">${esc(o.t)}<br><small>${o.p.bs.length?o.p.bs.slice(0,3).map(b=>esc(b.n)).join(', ')+(o.p.bs.length>3?' and more':''):'guest with '+esc((o.p.g||o.p.t)[0].b.n)}</small></button>`:`<button ${k?`data-al="${o.b.id}:${o.b.A.indexOf(o.a)}"`:`data-b="${o.b.id}"`}>${esc(o.t)}<br><small>${k?esc(o.b.n)+', '+o.a[0]:span(o.b.a,o.b.z)}</small></button>`).join(''):'').join('')||'<p>Nothing by that name on this map yet.</p>';box.hidden=false});
+q.addEventListener('keydown',e=>{if(e.key==='Enter')box.querySelector('button')?.click();if(e.key==='Escape')box.hidden=true;if(e.key==='ArrowDown'){box.querySelector('button')?.focus();e.preventDefault()}});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.find'))box.hidden=true});
+/* ---------- start ---------- */
+function route(){const s=decodeURIComponent(location.hash.slice(1));if(s.startsWith('band-')&&BY[s.slice(5)])band(BY[s.slice(5)]);else if(s==='rubric')rubric();else if(s.startsWith('album-')){const a=B.flatMap(b=>b.A).find((a)=>'album-'+a.b.id+'-'+a[0]+'-'+(slug(a[1])||a.b.A.indexOf(a))===s);a?album(a):home()}else if(s.startsWith('player-')){const p=Object.values(P).find(p=>slug(p.n)===s.slice(7));p?person(p):home()}else home()}
+sheet('peek');size();const c0=BY.crimson;go(X(mob()?1971.4:1974.6),c0.y+(mob()?95:300),mob()?.72:.9,true);route();
+const ro=new ResizeObserver(()=>{sheet(sh);size()});ro.observe(stage);addEventListener('hashchange',route);
+document.fonts?.load('16px Caprasimo').then(()=>document.fonts.load('600 14px Figtree')).then(paint).catch(()=>{});
+window.__t={V,B,P,E,band,person,link,hit,BY,album,rubric};
+}
+</script>
+</body>
+</html>

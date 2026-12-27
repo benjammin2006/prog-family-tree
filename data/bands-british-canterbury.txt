@@ -1,0 +1,707 @@
+# Format
+# ## id | Name | scene | country | checked(1/0) | blurb
+# from-to : Name/roles, Name/roles      full lineup ("now" = still going, * after roles = guest or touring)
+# from-to ~ -Name +Name/roles           change from the previous lineup
+# A year Title ; year Title             albums, (live) marks a live record
+# roles: v voice g guitar b bass k keys d drums p percussion s sax/woodwind f flute n violin c cello t trumpet/brass w words e electronics x other
+
+## ggf | Giles, Giles and Fripp | british | England | 4 | A whimsical Bournemouth trio that sold almost nothing, then added Ian McDonald and turned into King Crimson.
+1967.65-1968.45 : Michael Giles/dv, Peter Giles/bv, Robert Fripp/gk
+1968.45-1968.55 ~ +Ian McDonald/sfgv +Judy Dyble/v
+1968.55-1968.9 ~ -Judy Dyble
+A 1968 The Cheerful Insanity of Giles, Giles and Fripp
+
+## crimson | King Crimson | british | England | 1 | The trunk of the whole tree. Robert Fripp kept dissolving and rebuilding it, and its former members turn up all over this map.
+1968.9-1970.0 : Robert Fripp/g, Michael Giles/d, Greg Lake/bv, Ian McDonald/skf, Peter Sinfield/w
+1970.0-1970.3 : Robert Fripp/gk, Michael Giles/d, Greg Lake/v, Peter Sinfield/w, Mel Collins/sf, Peter Giles/b
+1970.6-1970.9 : Robert Fripp/gk, Peter Sinfield/w, Mel Collins/sf, Gordon Haskell/bv, Andy McCulloch/d
+1971.1-1972.3 : Robert Fripp/gk, Peter Sinfield/w, Mel Collins/sf, Boz Burrell/bv, Ian Wallace/d
+1972.5-1973.1 : Robert Fripp/gk, Bill Bruford/d, David Cross/nk, Jamie Muir/p, John Wetton/bv, Richard Palmer-James/w*
+1973.1-1974.5 ~ -Jamie Muir
+1974.5-1974.75 ~ -David Cross
+1981.3-1984.6 : Robert Fripp/g, Bill Bruford/d, Adrian Belew/gv, Tony Levin/b
+1994.3-1999.2 : Robert Fripp/g, Bill Bruford/d, Adrian Belew/gv, Tony Levin/b, Trey Gunn/b, Pat Mastelotto/d
+1999.2-2003.9 ~ -Bill Bruford -Tony Levin
+2003.9-2007.4 ~ -Trey Gunn +Tony Levin/b
+2007.4-2008.6 ~ +Gavin Harrison/d
+2013.7-2016.2 : Robert Fripp/g, Pat Mastelotto/d, Tony Levin/b, Gavin Harrison/d, Mel Collins/sf, Jakko Jakszyk/gv, Bill Rieflin/dk
+2016.2-2017.0 ~ -Bill Rieflin +Jeremy Stacey/dk
+2017.0-2019.3 ~ +Bill Rieflin/k
+2019.3-2021.95 ~ -Bill Rieflin
+A 1969 In the Court of the Crimson King ; 1970 In the Wake of Poseidon ; 1970 Lizard ; 1971 Islands ; 1973 Larks' Tongues in Aspic ; 1974 Starless and Bible Black ; 1974 Red ; 1981 Discipline ; 1982 Beat ; 1984 Three of a Perfect Pair ; 1995 Thrak ; 2000 The Construkction of Light ; 2003 The Power to Believe
+
+## mcgiles | McDonald and Giles | british | England | 1 | Two founders walked out of Crimson after the first American tour and made one gentle, pastoral album.
+1970.0-1970.9 : Ian McDonald/skgv, Michael Giles/dv, Peter Giles/b
+A 1970 McDonald and Giles
+
+## schizoid | 21st Century Schizoid Band | british | England | 4 | Crimson alumni touring the 1969–74 songbook. Its singer, Jakko Jakszyk, later fronted King Crimson itself.
+2002.4-2003.2 : Mel Collins/sfkv, Ian McDonald/skfv, Michael Giles/dv, Peter Giles/bv, Jakko Jakszyk/gvf
+2003.2-2004.9 ~ -Michael Giles +Ian Wallace/dv
+A 2002 Official Bootleg Volume One (live) ; 2003 Live in Japan (live) ; 2003 Live in Italy (live) ; 2006 Pictures of a City (live) ; 2024 Live in Barcelona (live)
+
+## nice | The Nice | british | England | 1 | Keith Emerson's first great band: classical themes, a burning flag, and knives in a Hammond organ.
+1967.35-1967.6 : Keith Emerson/k, Lee Jackson/bv, David O'List/gv, Ian Hague/d
+1967.6-1968.8 ~ -Ian Hague +Brian Davison/d
+1968.8-1970.25 ~ -David O'List
+2002.7-2003.9 ~ +Dave Kilminster/g*
+A 1968 The Thoughts of Emerlist Davjack ; 1968 Ars Longa Vita Brevis ; 1969 Nice ; 1970 Five Bridges ; 1971 Elegy
+
+## elp | Emerson, Lake & Palmer | british | England | 3 | The Nice, King Crimson and Atomic Rooster each gave up a member to make the first prog supergroup. The 1985–86 lineup traded as Emerson, Lake & Powell, and the 2010 reunion was a single concert.
+1970.4-1979.0 : Keith Emerson/k, Greg Lake/bvg, Carl Palmer/d
+1985.3-1986.9 : Keith Emerson/k, Greg Lake/bvg, Cozy Powell/d
+1991.2-1998.9 : Keith Emerson/k, Greg Lake/bvg, Carl Palmer/d
+2010.55-2010.6 : Keith Emerson/k, Greg Lake/bvg, Carl Palmer/d
+A 1970 Emerson, Lake & Palmer ; 1971 Tarkus ; 1971 Pictures at an Exhibition (live) ; 1972 Trilogy ; 1973 Brain Salad Surgery ; 1977 Works Volume 1 ; 1977 Works Volume 2 ; 1978 Love Beach ; 1986 Emerson, Lake & Powell ; 1992 Black Moon ; 1994 In the Hot Seat
+
+## three | 3 | british | England / US | 4 | Emerson and Palmer regrouped without Lake for one glossy late-eighties album.
+1987.6-1989.0 : Keith Emerson/k, Carl Palmer/d, Robert Berry/vgb
+A 1988 To the Power of Three
+T 1988.3-1988.8 | Paul Keller/g, Debra Parks/v, Jennifer Steele/v | Added for 1988 concerts | v
+
+## arthurbrown | The Crazy World of Arthur Brown | british | England | 1 | The man in the flaming helmet. His organist and second drummer left together to form Atomic Rooster, and later players went to Khan and Procol Harum. Brown has led new versions since 2000; only the current lineup is documented in full.
+1967.5-1968.5 : Arthur Brown/v, Vincent Crane/k, Drachen Theaker/d, Nick Greenwood/b
+1968.5-1969.4 ~ -Drachen Theaker +Carl Palmer/d
+1969.4-1969.7 : Arthur Brown/v, Nick Greenwood/b, Dick Heninghem/k, Jeff Cutler/d
+1969.7-1970.4 ~ -Dick Heninghem +Pete Solley/k
+2000.0-2019.0 : Arthur Brown/v
+2019.0-now : Arthur Brown/v, Jim Mortimore/bg, Samuel Walker/d, Dan Smith/kge
+A 1968 The Crazy World of Arthur Brown ; 1988 Strangelands (archival) ; 1993 Order from Chaos (live) ; 2000 Tantric Lover ; 2003 Vampire Suite ; 2013 Zim Zam Zim ; 2019 Gypsy Voodoo ; 2026 Nature
+
+## rooster | Atomic Rooster | british | England | 1 | Heavy organ rock under Vincent Crane, with a revolving door that touched ELP, Colosseum and Brand X. Two alumni revived the name in 2016, and guitarist Steve Bolton still leads it.
+1969.6-1970.2 : Vincent Crane/k, Carl Palmer/d, Nick Graham/bvf
+1970.2-1970.45 ~ -Nick Graham +John Du Cann/gv
+1970.45-1970.65 ~ -Carl Palmer +Ric Parnell/d
+1970.65-1971.3 ~ -Ric Parnell +Paul Hammond/d
+1971.3-1971.5 ~ +Pete French/v
+1971.5-1971.95 : Vincent Crane/k, Pete French/v, Steve Bolton/g, Ric Parnell/d
+1972.1-1972.9 ~ -Pete French +Chris Farlowe/v
+1972.9-1974.0 ~ -Steve Bolton +John Goodsall/g
+1980.2-1981.9 : Vincent Crane/k, John Du Cann/gv, Preston Heyman/d, Paul Hammond/d
+1982.9-1983.9 : Vincent Crane/kv, Paul Hammond/d, Bernie Tormé/g*
+2016.5-2020.5 : Steve Bolton/g, Pete French/v, Adrian Gautrey/k, Shug Millidge/b, Bo Walsh/d
+2020.5-2023.5 ~ -Bo Walsh +Paul Everett/d
+2023.5-now ~ -Pete French
+A 1970 Atomic Roooster ; 1970 Death Walks Behind You ; 1971 In Hearing of Atomic Rooster ; 1972 Made in England ; 1973 Nice 'n' Greasy ; 1980 Atomic Rooster ; 1983 Headline News ; 2025 Circle the Sun
+
+## asia | Asia | british | England | 1 | Crimson, Yes, ELP and the Buggles compressed into four-minute singles. The debut was the best-selling album of 1982 in America.
+1981.1-1983.8 : John Wetton/bv, Steve Howe/g, Geoff Downes/k, Carl Palmer/d
+1983.8-1984.2 ~ -John Wetton +Greg Lake/bv
+1984.3-1986.3 : John Wetton/bv, Mandy Meyer/g, Geoff Downes/k, Carl Palmer/d
+1989.5-1989.95 : John Wetton/bv, Carl Palmer/d, John Young/k, Holger Larisch/g
+1990.0-1991.3 : John Wetton/bv, Geoff Downes/k, Carl Palmer/d, Pat Thrall/g
+1991.4-1995.0 : John Payne/vb, Geoff Downes/k, Al Pitrelli/g, Michael Sturgis/d, Steve Howe/g*, Keith More/g*
+1995.0-1999.5 : John Payne/vb, Geoff Downes/k, Aziz Ibrahim/g, Michael Sturgis/d
+1999.8-2005.5 : John Payne/vb, Geoff Downes/k, Guthrie Govan/g, Chris Slade/d
+2005.5-2006.3 ~ -Chris Slade +Jay Schellen/d
+2006.4-2013.0 : John Wetton/bv, Steve Howe/g, Geoff Downes/k, Carl Palmer/d
+2013.0-2017.0 ~ -Steve Howe +Sam Coulson/g
+2017.1-2018.9 ~ -John Wetton +Billy Sherwood/bv
+2019.0-2019.9 ~ -Sam Coulson +Ron Thal/gv
+2024.3-now : Geoff Downes/k, John Mitchell/g, Harry Whitley/bv, Virgil Donati/d
+A 1982 Asia ; 1983 Alpha ; 1985 Astra ; 1992 Aqua ; 1994 Aria ; 1996 Arena ; 1999 Rare ; 2001 Aura ; 2004 Silent Nation ; 2008 Phoenix ; 2010 Omega ; 2012 XXX ; 2014 Gravitas ; 2026 Indigo
+
+## uk | U.K. | british | England | 1 | Crimson's rhythm section meets Roxy's violinist and Soft Machine's guitarist. It lasted one album before splitting into two bands.
+1977.5-1978.9 : John Wetton/bv, Eddie Jobson/kn, Bill Bruford/d, Allan Holdsworth/g
+1978.9-1980.0 : John Wetton/bv, Eddie Jobson/kn, Terry Bozzio/d
+2011.25-2011.5 : John Wetton/bv, Eddie Jobson/kn, Alex Machacek/g, Marco Minnemann/d*
+2012.35-2012.5 : John Wetton/bv, Eddie Jobson/kn, Alex Machacek/g*, Terry Bozzio/d*, Gary Husband/d*
+2013.15-2014.3 : John Wetton/bv, Eddie Jobson/kn, Alex Machacek/g*, Virgil Donati/d*, Terry Bozzio/d*
+2015.1-2015.3 : John Wetton/bv, Eddie Jobson/kn, Alex Machacek/g*, Virgil Donati/d*, Mike Mangini/d*
+A 1978 U.K. ; 1979 Danger Money ; 1979 Night After Night (live)
+T 2009.6 | Greg Howe/g, Marco Minnemann/d, Tony Levin/b | The U-Z project, a trial run for the reunion | v
+T 2013.85 | Marco Minnemann/d | One concert in Kawasaki, Japan | v
+
+## mabel | Mabel Greer's Toyshop | british | England | 1 | The Soho club band that renamed itself Yes in the summer of 1968. Two founders revived the name decades later.
+1966.6-1967.8 : Clive Bayley/gv, Bob Hagger/d, Paul Rutledge/b
+1967.8-1968.35 ~ -Paul Rutledge +Chris Squire/bv +Peter Banks/g
+1968.35-1968.5 : Clive Bayley/gv, Chris Squire/bv, Peter Banks/g, Jon Anderson/v, Bill Bruford/d, Tony Kaye/k
+2014.0-2014.95 : Clive Bayley/gv, Bob Hagger/d, Tony Kaye/k, Billy Sherwood/bg
+2015.0-now : Clive Bayley/gv, Bob Hagger/d, Hugo Barré/b, Max Hunt/k
+A 2015 New Way of Life ; 2017 The Secret
+
+## syn | The Syn | british | England | 1 | A mod band with Chris Squire and Peter Banks before Yes. The 2000s revival pulled in players tied to It Bites, Kansas and King Crimson.
+1965.5-1966.5 : Steve Nardelli/v, John Painter/g, Chris Squire/b, Andrew Jackman/k, Martyn Adelman/d
+1966.5-1967.8 : Steve Nardelli/v, Peter Banks/g, Chris Squire/b, Andrew Jackman/k, Gunnar Hákonarson/d
+2004.8-2006.4 : Steve Nardelli/v, Chris Squire/bv, Paul Stacey/g, Jeremy Stacey/d, Gerard Johnson/k
+2008.3-2009.35 : Steve Nardelli/v, Francis Dunnery/g, Tom Brislin/k, Brett Kull/g, Paul Ramsey/d, Dorie Jackson/v, Jamie Bishop/b*
+A 2005 Syndestructible ; 2009 Big Sky ; 2016 Trustworks
+T 2005.9 | Gary Husband/d | London debut of the reunited band, late 2005 | v
+T 2006.1-2006.4 | Alan White/d, Shane Theriot/g | 2006 live dates | v
+
+## yes | Yes | british | England | 1 | Sixteen-minute suites, three-part harmony and a lineup that never sat still. Its last founder, Chris Squire, died in 2015; Steve Howe leads it now.
+1968.6-1970.3 : Jon Anderson/v, Chris Squire/bv, Bill Bruford/d, Peter Banks/g, Tony Kaye/k
+1970.3-1971.6 ~ -Peter Banks +Steve Howe/g
+1971.6-1972.5 ~ -Tony Kaye +Rick Wakeman/k
+1972.5-1974.4 ~ -Bill Bruford +Alan White/d
+1974.6-1976.9 ~ -Rick Wakeman +Patrick Moraz/k
+1976.9-1980.1 ~ -Patrick Moraz +Rick Wakeman/k
+1980.1-1981.2 : Chris Squire/bv, Steve Howe/g, Alan White/d, Trevor Horn/v, Geoff Downes/k
+1983.3-1988.8 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Trevor Rabin/gkv, Tony Kaye/k
+1990.4-1992.2 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Trevor Rabin/gkv, Tony Kaye/k, Bill Bruford/d, Steve Howe/g, Rick Wakeman/k
+1993.5-1995.8 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Trevor Rabin/gkv, Tony Kaye/k, Billy Sherwood/g*
+1995.8-1997.4 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Steve Howe/g, Rick Wakeman/k
+1997.4-2000.6 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Steve Howe/g, Billy Sherwood/gk, Igor Khoroshev/k
+2000.6-2001.95 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Steve Howe/g, Tom Brislin/k*
+2002.3-2004.7 : Jon Anderson/v, Chris Squire/bv, Alan White/d, Steve Howe/g, Rick Wakeman/k
+2008.8-2011.2 : Benoît David/v, Chris Squire/bv, Alan White/d, Steve Howe/g, Oliver Wakeman/k
+2011.2-2012.1 ~ -Oliver Wakeman +Geoff Downes/k
+2012.1-2015.4 ~ -Benoît David +Jon Davison/v
+2015.4-2022.4 ~ -Chris Squire +Billy Sherwood/b +Jay Schellen/d*
+2022.4-now ~ -Alan White -Jay Schellen +Jay Schellen/d
+A 1969 Yes ; 1970 Time and a Word ; 1971 The Yes Album ; 1971 Fragile ; 1972 Close to the Edge ; 1973 Tales from Topographic Oceans ; 1974 Relayer ; 1977 Going for the One ; 1978 Tormato ; 1980 Drama ; 1983 90125 ; 1987 Big Generator ; 1991 Union ; 1994 Talk ; 1996 Keys to Ascension ; 1997 Keys to Ascension 2 ; 1997 Open Your Eyes ; 1999 The Ladder ; 2001 Magnification ; 2011 Fly from Here ; 2014 Heaven & Earth ; 2021 The Quest ; 2023 Mirror to the Sky ; 2026 Aurora
+T 1983.4 | Eddie Jobson/k | Briefly in the lineup, mid-1983 | v
+T 2018.55 | Tony Kaye/k, Patrick Moraz/k | Guests at the fiftieth anniversary shows in Philadelphia, July 2018 | v
+
+## flash | Flash | british | England | 1 | Peter Banks after Yes, with Tony Kaye guesting on the first album.
+1971.6-1973.9 : Peter Banks/g, Colin Carter/v, Ray Bennett/bk, Mike Hough/d, Tony Kaye/k*
+2010.65-2013.9 : Colin Carter/v, Ray Bennett/gv, Wayne Carver/bv, Mark Pardy/d, Rick Daugherty/k
+A 1972 Flash ; 1972 In the Can ; 1973 Out of Our Hands ; 2013 Flash Featuring Ray Bennett & Colin Carter
+
+## badger | Badger | british | England | 3 | Tony Kaye's band. Its debut was recorded live while opening for Yes, the group he had just left.
+1972.6-1973.8 : Tony Kaye/k, David Foster/bv, Roy Dyke/d, Brian Parrish/gv
+1973.9-1974.45 : Tony Kaye/k, Roy Dyke/d, Jackie Lomax/vg, Paul Pilnick/g, Kim Gardner/b
+A 1973 One Live Badger (live) ; 1974 White Lady
+
+## refugee | Refugee | british | England | 1 | The Nice's rhythm section with a Swiss keyboard prodigy. One album, then Yes called for Patrick Moraz.
+1973.6-1974.62 : Patrick Moraz/kv, Lee Jackson/bvg, Brian Davison/d
+A 1974 Refugee ; 2007 Live in Concert Newcastle City Hall 1974 (archival)
+
+## abwh | Anderson Bruford Wakeman Howe | british | England | 1 | Four-fifths of the Fragile lineup, with a lawsuit over who owned the word Yes.
+1988.7-1990.4 : Jon Anderson/v, Bill Bruford/d, Rick Wakeman/k, Steve Howe/g, Tony Levin/b*
+A 1989 Anderson Bruford Wakeman Howe ; 1993 An Evening of Yes Music Plus (live)
+T 1989.6-1990.2 | Julian Colbeck/k, Milton McDonald/g | World tour | v
+T 1989.68 | Jeff Berlin/bv | Filled in for an ill Tony Levin, 4–10 September 1989 | v
+
+## arw | Yes featuring ARW | british | England / US | 4 | A rival Yes that brought Trevor Rabin and Rick Wakeman onto one stage.
+2016.0-2018.95 : Jon Anderson/vgp, Trevor Rabin/gv, Rick Wakeman/k, Lee Pomeroy/bv*, Louis Molino III/dv*
+A 2018 Live at the Apollo (live)
+T 2017.3-2018.6 | Iain Hornal/bv | Covered for Lee Pomeroy in Japan (2017) and Europe (2018) | v
+
+## circa | Circa | british | US | 1 | A Los Angeles branch of the Yes family built around Billy Sherwood and Tony Kaye.
+2006.6-2008.5 : Billy Sherwood/bv, Tony Kaye/k, Alan White/dv, Jimmy Haun/g
+2008.5-2010.2 ~ -Alan White +Jay Schellen/d
+2010.2-2010.5 ~ -Jay Schellen +Scott Connor/dv
+2010.5-2011.0 ~ -Jimmy Haun +Johnny Bruhns/g
+2011.0-2011.6 ~ -Scott Connor +Ronnie Ciago/d
+2011.6-2012.2 ~ -Ronnie Ciago +Scott Connor/dv
+2012.2-now : Billy Sherwood/vg, Tony Kaye/k, Scott Connor/dv, Rick Tierney/bv
+A 2007 Circa 2007 ; 2009 Circa HQ ; 2011 And So On ; 2016 Valley of the Windmill
+T 2009.15 | Bobby Kimball/v | Italian tour, February 2009 | v
+
+## jonvangelis | Jon and Vangelis | british | England / Greece | 1 | The voice of Yes and the keyboard player from Aphrodite's Child, who had nearly joined Yes in 1974.
+1979.2-1983.9 : Jon Anderson/v, Vangelis/k
+1991.0-1991.9 : Jon Anderson/v, Vangelis/k
+A 1980 Short Stories ; 1981 The Friends of Mr Cairo ; 1983 Private Collection ; 1991 Page of Life
+
+## genesis | Genesis | british | England | 1 | Public-school songwriters who became theatrical storytellers, then arena pop stars, losing a guitarist and a singer on the way.
+1967.1-1968.65 : Peter Gabriel/v, Tony Banks/k, Mike Rutherford/bg, Anthony Phillips/g, Chris Stewart/d
+1968.65-1969.65 ~ -Chris Stewart +John Silver/d
+1969.65-1970.55 ~ -John Silver +John Mayhew/d
+1970.6-1970.85 : Peter Gabriel/vf, Tony Banks/k, Mike Rutherford/bg, Phil Collins/dv
+1970.85-1971.05 ~ +Mick Barnard/g
+1971.05-1975.4 ~ -Mick Barnard +Steve Hackett/g
+1975.4-1976.2 : Phil Collins/dv, Tony Banks/k, Mike Rutherford/bg, Steve Hackett/g
+1976.2-1976.6 ~ +Bill Bruford/d*
+1976.6-1976.95 ~ -Bill Bruford
+1976.95-1977.8 ~ +Chester Thompson/d*
+1977.8-1996.2 : Phil Collins/dv, Tony Banks/k, Mike Rutherford/bg, Daryl Stuermer/g*, Chester Thompson/d*
+1996.5-1998.4 : Tony Banks/k, Mike Rutherford/bg, Ray Wilson/v, Nir Zidkyahu/d*, Nick D'Virgilio/d*
+2006.8-2007.8 : Phil Collins/dv, Tony Banks/k, Mike Rutherford/bg, Daryl Stuermer/g*, Chester Thompson/d*
+2021.2-2022.25 : Phil Collins/v, Tony Banks/k, Mike Rutherford/bg, Daryl Stuermer/g*, Nic Collins/d*
+A 1969 From Genesis to Revelation ; 1970 Trespass ; 1971 Nursery Cryme ; 1972 Foxtrot ; 1973 Selling England by the Pound ; 1974 The Lamb Lies Down on Broadway ; 1976 A Trick of the Tail ; 1976 Wind & Wuthering ; 1978 ...And Then There Were Three... ; 1980 Duke ; 1981 Abacab ; 1983 Genesis ; 1986 Invisible Touch ; 1991 We Can't Dance ; 1997 Calling All Stations
+T 1982.75 | Peter Gabriel/v, Steve Hackett/g | Six of the Best reunion concert, October 1982
+
+## brandx | Brand X | british | England | 1 | Jazz fusion with Phil Collins on drums between Genesis tours, and Percy Jones's fretless bass out front.
+1975.0-1975.95 : John Goodsall/g, Percy Jones/b, Robin Lumley/k, Phil Collins/d
+1975.95-1976.6 ~ +Geoff Seopardi/p
+1976.6-1977.35 ~ -Geoff Seopardi +Morris Pert/p
+1977.35-1977.95 ~ +Kenwood Dennard/d*
+1978.0-1978.95 : John Goodsall/g, Percy Jones/b, J. Peter Robinson/k, Chuck Burgi/d, Morris Pert/kp, Mike Miller/g*
+1979.0-1980.0 : John Goodsall/g, Percy Jones/b, John Giblin/b, Robin Lumley/k, J. Peter Robinson/k, Phil Collins/d, Mike Clark/d
+1980.0-1981.5 ~ -Phil Collins -John Giblin
+1992.0-1999.0 : John Goodsall/g, Percy Jones/b, Frank Katz/d, Pierre Moerlen/d*
+2016.5-2020.2 : John Goodsall/g, Percy Jones/b, Kenwood Dennard/d, Chris Clark/k, Scott Weinberger/p
+A 1976 Unorthodox Behaviour ; 1977 Moroccan Roll ; 1977 Livestock (live) ; 1978 Masques ; 1979 Product ; 1980 Do They Hurt? ; 1982 Is There Anything About? ; 1992 X-Communication ; 1997 Manifest Destiny
+
+## hackett | Steve Hackett band | british | England | 1 | His first solo record came out while he was still in Genesis. The touring band has since drawn on Strawbs, Marillion, Pendragon and several past and present Flower Kings.
+1978.6-1980.9 : Steve Hackett/g, Nick Magnus/k, John Hackett/f, Dik Cadbury/b, John Shearer/d, Pete Hicks/v
+1981.4-1983.6 : Steve Hackett/gv, Nick Magnus/k, John Hackett/f, Chas Cronk/b, Ian Mosley/d
+1990.0-1992.9 : Steve Hackett/gv, John Hackett/fg, Julian Colbeck/k, Ian Ellis/bv, Fudge Smith/d
+1993.0-1993.5 : Steve Hackett/gv, Julian Colbeck/k, Dave Ball (bass)/b, Hugo Degenhardt/d
+1993.5-1993.95 ~ -Dave Ball (bass) +Doug Sinclair/bv
+2000.3-2001.4 : Steve Hackett/gv, Roger King/k, Gary O'Toole/d, Phil Mulford/b, Ben Castle/s
+2001.4-2004.9 : Steve Hackett/gv, Roger King/k, Gary O'Toole/d, Rob Townsend (sax)/s, Terry Gregory/b
+2005.0-2006.4 : Steve Hackett/g, Roger King/k, John Hackett/f
+2006.5-2009.2 : Steve Hackett/gv, Roger King/k, Gary O'Toole/d, Rob Townsend (sax)/s
+2009.2-2012.0 ~ +Nick Beggs/b +Amanda Lehmann/gv
+2012.0-2012.8 ~ -Nick Beggs +Lee Pomeroy/b
+2012.8-2014.5 ~ -Amanda Lehmann +Nad Sylvan/v
+2014.5-2015.5 ~ -Lee Pomeroy +Nick Beggs/b
+2015.5-2016.95 ~ -Nick Beggs +Roine Stolt/bg
+2017.0-2018.3 ~ -Roine Stolt +Nick Beggs/b
+2018.3-2018.7 ~ -Nick Beggs +Jonas Reingold/b
+2018.7-2026.0 ~ -Gary O'Toole +Craig Blundell/d
+2026.0-now ~ -Roger King -Craig Blundell +Lalle Larsson/k +Felix Lehrmann/d
+A 1975 Voyage of the Acolyte ; 1978 Please Don't Touch ; 1979 Spectral Mornings ; 1980 Defector ; 1981 Cured ; 1983 Highly Strung ; 1983 Bay of Kings ; 1984 Till We Have Faces ; 1988 Momentum ; 1993 Guitar Noir ; 1994 Blues with a Feeling ; 1996 Genesis Revisited ; 1997 A Midsummer Night's Dream ; 1999 Darktown ; 2000 Feedback 86 ; 2000 Sketches of Satie ; 2003 To Watch the Storms ; 2006 Wild Orchids ; 2008 Tribute ; 2009 Out of the Tunnel's Mouth ; 2011 Beyond the Shrouded Horizon ; 2012 Genesis Revisited II ; 2015 Wolflight ; 2017 The Night Siren ; 2019 At the Edge of Light ; 2021 Under a Mediterranean Sky ; 2021 Surrender of Silence ; 2024 The Circus and the Nightwhale
+T 1996.95 | John Wetton/bgv, Ian McDonald/sfk, Chester Thompson/d, Julian Colbeck/k | The Tokyo Tapes concerts, December 1996 | v
+T 2022.4 | Nick D'Virgilio/dv | Covered for Craig Blundell | v
+T 2025.8 | Nick D'Virgilio/dv | North American tour, autumn 2025 | v
+
+## gtr | GTR | british | England | 1 | Two Steves: Howe from Yes and Asia, Hackett from Genesis. One hit and one album. Howe tried again in 1987 with Robert Berry, who then joined Emerson and Palmer in 3.
+1985.1-1987.0 : Steve Howe/g, Steve Hackett/g, Max Bacon/v, Phil Spalding/b, Jonathan Mover/d, Matt Clifford/k*
+1987.0-1987.9 : Steve Howe/g, Max Bacon/v, Phil Spalding/b, Robert Berry/gv, Nigel Glockler/d, Matt Clifford/k
+A 1986 GTR
+
+## roxy | Roxy Music | british | England | 1 | Art-school glamour with a surprising number of prog players passing through the bass chair and the violin spot.
+1970.95-1971.6 : Bryan Ferry/vk, Andy Mackay/s, Brian Eno/e, Graham Simpson/b, Roger Bunn/g, Dexter Lloyd/d
+1971.6-1972.1 : Bryan Ferry/vk, Andy Mackay/s, Brian Eno/e, Paul Thompson/d, Graham Simpson/b, David O'List/g
+1972.1-1972.4 ~ -David O'List +Phil Manzanera/g
+1972.4-1973.5 ~ -Graham Simpson +Rik Kenton/b* +John Porter/b*
+1973.5-1974.8 : Bryan Ferry/vk, Andy Mackay/s, Phil Manzanera/g, Paul Thompson/d, Eddie Jobson/nk, John Gustafson/b*, Sal Maida/b*
+1974.8-1976.5 ~ -Sal Maida +John Wetton/b* +Rick Wills/b*
+1978.6-1980.0 : Bryan Ferry/vk, Andy Mackay/s, Phil Manzanera/g, Paul Thompson/d, Paul Carrack/k*, Gary Tibbs/b*, Dave Skinner/k*
+1980.0-1983.4 : Bryan Ferry/vk, Andy Mackay/s, Phil Manzanera/g, Andy Newmark/d*, Neil Hubbard/g*, Alan Spenner/b*
+2001.4-2011.2 : Bryan Ferry/vk, Andy Mackay/s, Phil Manzanera/g, Paul Thompson/d
+2022.7-2022.85 : Bryan Ferry/vk, Andy Mackay/s, Phil Manzanera/g, Paul Thompson/d
+A 1972 Roxy Music ; 1973 For Your Pleasure ; 1973 Stranded ; 1974 Country Life ; 1975 Siren ; 1979 Manifesto ; 1980 Flesh + Blood ; 1982 Avalon
+
+## e801 | 801 | british | England | 1 | Phil Manzanera's part-time supergroup: Roxy, Curved Air and Quiet Sun on one stage for three concerts.
+1976.6-1976.75 : Phil Manzanera/g, Brian Eno/kegv, Bill MacCormick/bv, Francis Monkman/k, Simon Phillips/d, Lloyd Watson/gv
+1977.75-1977.95 : Phil Manzanera/g, Bill MacCormick/bv, Paul Thompson/d, Simon Ainley/vg, Dave Skinner/kv
+A 1976 801 Live (live) ; 1977 Listen Now ; 1997 801 Manchester (archival)
+
+## curvedair | Curved Air | british | England | 1 | Amplified violin and Sonja Kristina's voice. A finishing school for Eddie Jobson and Stewart Copeland.
+1970.0-1971.9 : Sonja Kristina/v, Darryl Way/nk, Francis Monkman/kg, Florian Pilkington-Miksa/d, Ian Eyre/b
+1971.9-1972.8 ~ -Ian Eyre +Mike Wedgwood/bv
+1972.8-1973.5 : Sonja Kristina/v, Mike Wedgwood/bv, Eddie Jobson/kn, Jim Russell/d, Kirby Gregory/g
+1974.7-1974.95 : Sonja Kristina/v, Darryl Way/nk, Francis Monkman/kg, Florian Pilkington-Miksa/d, Phil Kohn/b
+1975.0-1976.9 : Sonja Kristina/v, Darryl Way/n, Mick Jacques/g, Stewart Copeland/d, Tony Reeves/bk
+2008.1-2009.8 : Sonja Kristina/v, Darryl Way/n, Florian Pilkington-Miksa/d, Kit Morgan/g, Chris Harris/b
+2009.8-2017.8 : Sonja Kristina/v, Florian Pilkington-Miksa/d, Chris Harris/b, Paul Sax/n, Robert Norton/k, Kirby Gregory/g
+2017.9-2019.7 : Sonja Kristina/v, Andy Tween/d, Chris Harris/b, George Hudson/g, Paul Sax/n, Robert Norton/k
+2019.8-now : Sonja Kristina/v, Andy Tween/d, Chris Harris/b, Kirby Gregory/g, Robert Norton/k, Grzegorz Gadziomski/n
+A 1970 Air Conditioning ; 1971 Second Album ; 1972 Phantasmagoria ; 1973 Air Cut ; 1975 Midnight Wire ; 1976 Airborne ; 2014 North Star
+T 2009.6 | Eddie Jobson/kn | Stood in for Darryl Way, August 2009 | v
+
+## wolf | Darryl Way's Wolf | british | England | 1 | A small band with a long shadow: its guitarist went to Soft Machine, its bassist to Caravan and its drummer to Marillion.
+1972.8-1974.0 : Darryl Way/nk, John Etheridge/g, Dek Messecar/bv, Ian Mosley/d
+1974.0-1974.9 ~ +John Hodkinson/v
+A 1973 Canis Lupus ; 1973 Saturation Point ; 1974 Night Music
+
+## family | Family | british | England | 1 | Leicester's fiercest live act. John Wetton was its bassist when King Crimson came calling.
+1966.9-1967.8 : Roger Chapman/v, Charlie Whitney/g, Ric Grech/bn, Jim King/s, Harry Ovenall/d
+1967.8-1969.3 ~ -Harry Ovenall +Rob Townsend/d
+1969.3-1969.9 ~ -Ric Grech +John Weider/bgn
+1969.9-1971.45 ~ -Jim King +Poli Palmer/kfp
+1971.45-1972.5 ~ -John Weider +John Wetton/bgv
+1972.5-1972.95 ~ -John Wetton +Jim Cregan/bg
+1972.95-1973.8 ~ -Poli Palmer +Tony Ashton/k
+2012.9-2016.95 : Roger Chapman/v, Poli Palmer/k, Rob Townsend/d, Jim Cregan/g
+A 1968 Music in a Doll's House ; 1969 Family Entertainment ; 1970 A Song for Me ; 1970 Anyway ; 1971 Fearless ; 1972 Bandstand ; 1973 It's Only a Movie
+
+## tull | Jethro Tull | british | England | 1 | Ian Anderson, one flute, and more than two dozen bandmates over six decades. Black Sabbath's Tony Iommi lasted a few weeks in 1968.
+1967.95-1968.95 : Ian Anderson/vfg, Mick Abrahams/g, Glenn Cornick/b, Clive Bunker/d
+1968.95-1970.3 : Ian Anderson/vfg, Martin Barre/g, Glenn Cornick/b, Clive Bunker/d
+1970.3-1970.95 ~ +John Evan/k
+1970.95-1971.4 ~ -Glenn Cornick +Jeffrey Hammond/b
+1971.4-1975.95 ~ -Clive Bunker +Barriemore Barlow/d
+1975.95-1976.7 ~ -Jeffrey Hammond +John Glascock/b
+1976.7-1979.7 ~ +Dee Palmer/k
+1979.7-1980.4 ~ -John Glascock +Dave Pegg/b
+1980.5-1981.1 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Eddie Jobson/kn*, Mark Craney/d
+1981.2-1982.5 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Gerry Conway/d, Peter-John Vettese/k
+1982.5-1984.5 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Peter-John Vettese/k, Paul Burgess/d*
+1984.5-1987.5 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Peter-John Vettese/k, Doane Perry/d
+1987.7-1987.95 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Doane Perry/d, Don Airey/k*
+1988.0-1991.9 : Ian Anderson/vfg, Martin Barre/g, Dave Pegg/b, Doane Perry/d, Maartin Allcock/k
+1991.9-1995.4 ~ -Maartin Allcock +Andrew Giddings/k
+1995.5-2006.6 ~ -Dave Pegg +Jonathan Noyce/b
+2007.0-2011.9 : Ian Anderson/vfg, Martin Barre/g, Doane Perry/d, John O'Hara/k, David Goodier/b
+2017.6-2019.9 : Ian Anderson/vfg, Florian Opahle/g, John O'Hara/k, David Goodier/b, Scott Hammond/d
+2020.0-2024.1 ~ -Florian Opahle +Joe Parrish/g
+2024.1-now ~ -Joe Parrish +Jack Clark/g
+A 1968 This Was ; 1969 Stand Up ; 1970 Benefit ; 1971 Aqualung ; 1972 Thick as a Brick ; 1973 A Passion Play ; 1974 War Child ; 1975 Minstrel in the Gallery ; 1976 Too Old to Rock 'n' Roll: Too Young to Die! ; 1977 Songs from the Wood ; 1978 Heavy Horses ; 1979 Stormwatch ; 1980 A ; 1982 The Broadsword and the Beast ; 1984 Under Wraps ; 1987 Crest of a Knave ; 1989 Rock Island ; 1991 Catfish Rising ; 1995 Roots to Branches ; 1999 J-Tull Dot Com ; 2003 The Jethro Tull Christmas Album ; 2022 The Zealot Gene ; 2023 RökFlöte ; 2025 Curious Ruminant
+T 1968.92 | David O'List/g | Brief stand-in, December 1968 | v
+T 1968.95 | Tony Iommi/g | A few weeks in December 1968, between Abrahams and Barre | v
+T 1982.53 | Phil Collins/d | Temporary drummer, July 1982 | v
+T 1992.3-1992.9 | Dave Mattacks/dk | Semi-acoustic tour | v
+
+## giant | Gentle Giant | british | England | 1 | Three brothers and a Royal Academy composer playing counterpoint as if it were rock and roll. Almost nobody left, and almost nobody joined.
+1970.1-1971.6 : Derek Shulman/vs, Ray Shulman/bn, Phil Shulman/stv, Kerry Minnear/kv, Gary Green/g, Martin Smith/d
+1971.6-1972.2 ~ -Martin Smith +Malcolm Mortimore/d
+1972.2-1973.0 ~ -Malcolm Mortimore +John Weathers/d
+1973.0-1980.5 ~ -Phil Shulman
+A 1970 Gentle Giant ; 1971 Acquiring the Taste ; 1972 Three Friends ; 1972 Octopus ; 1973 In a Glass House ; 1974 The Power and the Glory ; 1975 Free Hand ; 1976 Interview ; 1977 The Missing Piece ; 1978 Giant for a Day! ; 1980 Civilian
+
+## vdgg | Van der Graaf Generator | british | England | 1 | Peter Hammill's existential dread over organ and two saxophones at once, with hardly any guitar.
+1967.9-1968.6 : Peter Hammill/vg, Chris Judge Smith/dsv, Nick Pearne/k
+1968.6-1969.5 : Peter Hammill/vg, Chris Judge Smith/vd, Hugh Banton/kb, Keith Ellis/b, Guy Evans/d
+1969.6-1970.6 : Peter Hammill/vg, Hugh Banton/k, Guy Evans/d, Nic Potter/b, David Jackson/sf
+1970.6-1972.6 ~ -Nic Potter
+1975.0-1976.95 : Peter Hammill/vgk, Hugh Banton/kb, Guy Evans/d, David Jackson/sf
+1977.0-1977.6 : Peter Hammill/vgk, Guy Evans/d, Nic Potter/b, Graham Smith/n
+1977.6-1978.5 ~ +Charles Dickie/ck
+2005.0-2005.9 : Peter Hammill/vgk, Hugh Banton/kb, Guy Evans/d, David Jackson/sf
+2006.0-now ~ -David Jackson
+A 1969 The Aerosol Grey Machine ; 1970 The Least We Can Do Is Wave to Each Other ; 1970 H to He, Who Am the Only One ; 1971 Pawn Hearts ; 1975 Godbluff ; 1976 Still Life ; 1976 World Record ; 1977 The Quiet Zone/The Pleasure Dome ; 2005 Present ; 2008 Trisector ; 2011 A Grounding in Numbers ; 2012 ALT ; 2016 Do Not Disturb
+
+## renaissance | Renaissance | british | England | 1 | Started by two ex-Yardbirds and handed whole to a completely different group. Gavin Harrison drummed here twenty years before King Crimson.
+1969.1-1970.6 : Keith Relf/vg, Jim McCarty/dv, Louis Cennamo/b, John Hawken/k, Jane Relf/v
+1970.7-1971.9 : Michael Dunford/g, Terry Crowe/v, Neil Korner/b, Terry Slade/d, John Tout/k, Annie Haslam/v
+1972.2-1973.2 : Annie Haslam/v, Jon Camp/bv, John Tout/k, Terry Sullivan/d, Rob Hendry/g
+1973.3-1980.3 ~ -Rob Hendry +Michael Dunford/g
+1981.0-1982.9 : Annie Haslam/v, Michael Dunford/g, Jon Camp/bv, Peter Gosling/k, Peter Barron/d
+1983.0-1984.9 : Annie Haslam/v, Michael Dunford/g, Jon Camp/bv, Mike Taylor/k, Gavin Harrison/d
+1985.2-1987.6 : Annie Haslam/v, Michael Dunford/g, Raphael Rudd/k, Mark Lambert/gb
+1998.5-2002.0 : Annie Haslam/v, Michael Dunford/g, Terry Sullivan/d, John Tout/k, Mickey Simmonds/k, Roy Wood/b*, Rave Tesar/k
+2009.5-2012.9 : Annie Haslam/v, Michael Dunford/g, Rave Tesar/k, Frank Pagano/d
+2012.9-now ~ -Michael Dunford +Mark Lambert/g +John Galgano/b +Geoffrey Langley/k
+A 1969 Renaissance ; 1971 Illusion ; 1972 Prologue ; 1973 Ashes Are Burning ; 1974 Turn of the Cards ; 1975 Scheherazade and Other Stories ; 1977 Novella ; 1978 A Song for All Seasons ; 1979 Azure d'Or ; 1981 Camera Camera ; 1983 Time-Line ; 2001 Tuscany ; 2013 Grandine il Vento
+
+## illusion | Illusion | british | England | 1 | The original Renaissance, reunited after Keith Relf's death, with someone else now owning their old name.
+1977.0-1979.2 : Jim McCarty/vg, Jane Relf/v, Louis Cennamo/b, John Hawken/k, John Knightsbridge/g, Eddie McNeill/d
+A 1977 Out of the Mist ; 1978 Illusion ; 1990 Enchanted Caress (archival)
+
+## strawbs | Strawbs | british | England | 1 | From bluegrass duo to Mellotron drama. Sandy Denny and Rick Wakeman both passed through on their way to bigger things.
+1964.0-1967.4 : Dave Cousins/vg, Tony Hooper/vg
+1967.4-1967.9 : Dave Cousins/vg, Tony Hooper/vg, Ron Chesterman/b, Sandy Denny/v
+1967.9-1970.3 ~ -Sandy Denny
+1970.3-1971.5 : Dave Cousins/vg, Tony Hooper/vg, Rick Wakeman/k, Richard Hudson/dv, John Ford/bv
+1971.5-1972.6 ~ -Rick Wakeman +Blue Weaver/k
+1972.6-1973.5 ~ -Tony Hooper +Dave Lambert/gv
+1973.6-1975.3 : Dave Cousins/vg, Dave Lambert/gv, John Hawken/k, Rod Coombes/d, Chas Cronk/b
+1975.3-1978.0 ~ -John Hawken +Robert Kirby/k +John Mealing/k
+1978.0-1980.5 : Dave Cousins/vg, Brian Willoughby/g, Chas Cronk/b, Tony Fernandez/d, Andy Richards/k*
+1983.6-1998.9 : Dave Cousins/vg, Brian Willoughby/g, Richard Hudson/d, Rod Demick/b, Chris Parren/k
+2004.0-2015.0 : Dave Cousins/vg, Dave Lambert/gv, Chas Cronk/b, Rod Coombes/d, John Hawken/k, Tony Fernandez/d, Oliver Wakeman/k
+2015.0-2021.3 : Dave Cousins/vg, Dave Lambert/gv, Chas Cronk/b, Tony Fernandez/d, Dave Bainbridge/kg
+2021.9-2023.6 : Dave Cousins/vg, Blue Weaver/k, John Ford/bv, Dave Bainbridge/kg*
+A 1969 Strawbs ; 1970 Dragonfly ; 1970 Just a Collection of Antiques and Curios ; 1971 From the Witchwood ; 1972 Grave New World ; 1973 Bursting at the Seams ; 1973 All Our Own Work ; 1974 Hero and Heroine ; 1975 Ghosts ; 1975 Nomadness ; 1976 Deep Cuts ; 1977 Burning for You ; 1978 Deadlines ; 1987 Don't Say Goodbye ; 1991 Ringing Down the Years ; 1995 Heartbreak Hill ; 2001 Baroque & Roll ; 2003 Blue Angel ; 2004 Déjà Fou ; 2008 The Broken Hearted Bride ; 2009 Dancing to the Devil's Beat ; 2014 Prognostic ; 2017 The Ferryman's Curse ; 2021 Settlement ; 2023 The Magic of It All
+T 2009.0-2014.0 | John Young/k, Adam Wakeman/k | Keyboards on electric tours at various times | v
+
+## floyd | Pink Floyd | british | England | 1 | The biggest tree in the forest, and one of the most solitary. No member ever joined another band here; its links are all stand-ins and guests.
+1965.5-1968.0 : Syd Barrett/vg, Roger Waters/bv, Richard Wright/kv, Nick Mason/d
+1968.0-1968.25 ~ +David Gilmour/gv
+1968.25-1981.45 ~ -Syd Barrett
+1981.5-1985.95 ~ -Richard Wright
+1986.0-1987.65 : David Gilmour/gbkv, Nick Mason/d, Richard Wright/kv*
+1987.65-1994.9 : David Gilmour/gv, Nick Mason/d, Richard Wright/kv
+2005.5-2005.55 : David Gilmour/gv, Nick Mason/d, Richard Wright/kv, Roger Waters/bv
+2007.35-2007.4 : David Gilmour/gv, Nick Mason/d, Richard Wright/kv
+2013.0-2014.9 : David Gilmour/gv, Nick Mason/d
+2022.25-2022.35 : David Gilmour/gv, Nick Mason/d
+A 1967 The Piper at the Gates of Dawn ; 1968 A Saucerful of Secrets ; 1969 More ; 1969 Ummagumma ; 1970 Atom Heart Mother ; 1971 Meddle ; 1972 Obscured by Clouds ; 1973 The Dark Side of the Moon ; 1975 Wish You Were Here ; 1977 Animals ; 1979 The Wall ; 1983 The Final Cut ; 1987 A Momentary Lapse of Reason ; 1994 The Division Bell ; 2014 The Endless River
+T 1967.85 | David O'List/gv | Stood in for Syd Barrett in 1967 | v
+T 1977.05-1977.5 | Snowy White/g | In the Flesh tour | v
+T 1980.1-1980.6 | Snowy White/g, Andy Bown/b, Willie Wilson/d, Peter Wood/k | The Wall concerts, 1980 | v
+T 1981.1-1981.45 | Andy Roberts/g, Andy Bown/b, Willie Wilson/d, Peter Wood/k | The Wall concerts, 1981 | v
+T 1981.45 | Clive Brooks/d | Substitute for one Wall concert | v
+T 1987.7-1994.8 | Guy Pratt/b, Jon Carin/k, Tim Renwick/g, Gary Wallis/p | Tours of 1987–89 and 1994 | v
+T 1993.7 | Mike Rutherford/b | One concert in 1993 | v
+
+## hawkwind | Hawkwind | british | England | 1 | Space rock's mothership, with links to Gong and Amon Düül II. Lemmy was fired in 1975 and named his next band after his last Hawkwind song.
+1969.6-1970.7 : Dave Brock/vg, Nik Turner/sfv, Dik Mik/e, Terry Ollis/d, John Harrison/b, Huw Lloyd-Langton/g
+1970.7-1971.3 ~ -John Harrison +Thomas Crimble/b
+1971.3-1971.8 : Dave Brock/vg, Nik Turner/sfv, Dik Mik/e, Del Dettmar/e, Terry Ollis/d, Dave Anderson/b
+1971.8-1973.6 : Dave Brock/vg, Nik Turner/sfv, Dik Mik/e, Del Dettmar/e, Robert Calvert/v, Lemmy/bv, Simon King/d
+1973.6-1974.5 : Dave Brock/vg, Nik Turner/sfv, Del Dettmar/e, Lemmy/bv, Simon King/d, Simon House/kn
+1974.5-1975.4 ~ -Del Dettmar +Alan Powell/d
+1975.4-1976.95 ~ -Lemmy +Paul Rudolph/b +Robert Calvert/v
+1977.1-1978.3 : Dave Brock/vg, Simon King/d, Simon House/kn, Robert Calvert/v, Adrian Shaw/b
+1978.4-1979.3 : Dave Brock/vg, Robert Calvert/v, Harvey Bainbridge/b, Steve Swindells/k, Simon King/d, Martin Griffin/d
+1979.5-1980.5 : Dave Brock/vg, Harvey Bainbridge/b, Huw Lloyd-Langton/g, Tim Blake/k, Simon King/d
+1980.5-1981.2 ~ -Simon King +Ginger Baker/d
+1981.3-1983.2 : Dave Brock/vg, Harvey Bainbridge/bk, Huw Lloyd-Langton/g, Martin Griffin/d, Nik Turner/sv
+1983.5-1985.5 : Dave Brock/vg, Harvey Bainbridge/k, Huw Lloyd-Langton/g, Nik Turner/sv, Clive Deamer/d, Alan Davey/b
+1985.5-1988.6 : Dave Brock/vg, Harvey Bainbridge/k, Huw Lloyd-Langton/g, Alan Davey/b, Danny Thompson Jr./d
+1988.6-1991.5 : Dave Brock/vg, Harvey Bainbridge/k, Alan Davey/b, Richard Chadwick/d, Simon House/n, Bridget Wishart/v
+1991.5-1995.3 : Dave Brock/vgk, Alan Davey/bv, Richard Chadwick/d
+1995.3-2001.5 : Dave Brock/vgk, Richard Chadwick/d, Ron Tree/vb, Jerry Richards/g
+2002.0-2007.5 : Dave Brock/vgk, Richard Chadwick/d, Alan Davey/bv, Jason Stuart/k
+2008.0-2016.0 : Dave Brock/vgk, Richard Chadwick/d, Mr Dibs/bv, Tim Blake/k, Niall Hone/bg
+2016.0-2018.4 : Dave Brock/vgk, Richard Chadwick/d, Mr Dibs/v, Haz Wheaton/b, Magnus Martin/kg
+2018.4-2021.3 : Dave Brock/vgk, Richard Chadwick/d, Magnus Martin/kg, Niall Hone/b, Tim Blake/k*
+2021.4-now : Dave Brock/vgk, Richard Chadwick/d, Magnus Martin/gkv, Doug MacKinnon/b, Thighpaulsandra/k
+A 1970 Hawkwind ; 1971 In Search of Space ; 1972 Doremi Fasol Latido ; 1974 Hall of the Mountain Grill ; 1975 Warrior on the Edge of Time ; 1976 Astounding Sounds, Amazing Music ; 1977 Quark, Strangeness and Charm ; 1978 25 Years On ; 1980 Levitation ; 1981 Sonic Attack ; 1982 Church of Hawkwind ; 1982 Choose Your Masques ; 1985 The Chronicle of the Black Sword ; 1988 The Xenon Codex ; 1990 Space Bandits ; 1992 Electric Tepee ; 1993 It Is the Business of the Future to Be Dangerous ; 1995 Alien 4 ; 1997 Distant Horizons ; 2005 Take Me to Your Leader ; 2010 Blood of the Earth ; 2012 Onward ; 2016 The Machine Stops ; 2017 Into the Woods ; 2019 All Aboard the Skylark ; 2021 Somnia ; 2023 The Future Never Waits ; 2024 Stories from Time and Space ; 2025 There Is No Space for Us
+T 2001.5-2002.95 | Arthur Brown/v | Guest spots, then the December 2002 tour | v
+
+## colosseum | Colosseum | british | England | 1 | Jazz-rock heavyweights under drummer Jon Hiseman. The current band's drummer once played in Gentle Giant.
+1968.7-1969.8 : Jon Hiseman/d, Dick Heckstall-Smith/s, Dave Greenslade/k, Tony Reeves/b, James Litherland/gv
+1969.8-1970.6 ~ -James Litherland +Clem Clempson/gv
+1970.6-1970.8 ~ -Tony Reeves +Louis Cennamo/b* +Chris Farlowe/v
+1970.8-1971.85 ~ -Louis Cennamo +Mark Clarke/bv
+1994.5-2004.9 : Jon Hiseman/d, Dick Heckstall-Smith/s, Dave Greenslade/k, Clem Clempson/gv, Mark Clarke/bv, Chris Farlowe/v
+2005.0-2015.2 ~ -Dick Heckstall-Smith +Barbara Thompson/s
+2020.8-now : Clem Clempson/gv, Mark Clarke/bv, Chris Farlowe/v, Malcolm Mortimore/d, Nick Steed/k, Kim Nishikawara/s
+A 1969 Those Who Are About to Die Salute You ; 1969 Valentyne Suite ; 1970 The Grass Is Greener ; 1970 Daughter of Time ; 1971 Colosseum Live (live) ; 1997 Bread & Circuses ; 2003 Tomorrow's Blues ; 2014 Time on Our Side ; 2022 Restoration ; 2025 XI
+
+## tempest | Tempest | british | England | 1 | Jon Hiseman's power trio-plus, and an early showcase for Allan Holdsworth.
+1972.8-1973.4 : Jon Hiseman/d, Mark Clarke/bkv, Allan Holdsworth/gnv, Paul Williams/vkg
+1973.4-1973.6 ~ +Ollie Halsall/gkv
+1973.7-1974.4 : Jon Hiseman/d, Mark Clarke/bv, Ollie Halsall/gkv
+A 1973 Tempest ; 1974 Living in Fear
+
+## colosseum2 | Colosseum II | british | England | 1 | A new band with an old name: Hiseman, Gary Moore and Don Airey at fusion speed.
+1975.4-1976.6 : Jon Hiseman/d, Gary Moore/gv, Don Airey/k, Neil Murray/b, Mike Starrs/v
+1976.7-1978.65 : Jon Hiseman/d, Gary Moore/gv, Don Airey/k, John Mole/b
+1978.65-1978.95 ~ -Gary Moore +Keith Airey/g
+A 1976 Strange New Flesh ; 1977 Electric Savage ; 1977 War Dance
+
+## greenslade | Greenslade | british | England | 1 | Two keyboard players and no guitarist, with a drummer fresh from King Crimson's Lizard.
+1972.8-1974.8 : Dave Greenslade/k, Dave Lawson/kv, Tony Reeves/b, Andy McCulloch/d
+1974.8-1976.0 ~ -Tony Reeves +Martin Briley/bg
+1977.0-1977.3 : Dave Greenslade/k, Mick Rogers/gv, Dave Markee/b, Simon Phillips/d
+1977.3-1977.9 : Dave Greenslade/k, Mick Rogers/gv, Tony Reeves/b, Jon Hiseman/d
+2000.0-2003.5 : Dave Greenslade/k, Tony Reeves/b, John Young/kv, John Trotter/d
+A 1973 Greenslade ; 1973 Bedside Manners Are Extra ; 1974 Spyglass Guest ; 1975 Time and Tide ; 2000 Large Afternoon
+
+## bruford | Bruford | british | England | 1 | Bill Bruford as bandleader, with Canterbury's Dave Stewart on keyboards.
+1976.9-1978.0 : Bill Bruford/d, Allan Holdsworth/g, Dave Stewart/k, Jeff Berlin/b, Annette Peacock/v*
+1978.0-1979.4 ~ -Annette Peacock
+1979.4-1980.8 ~ -Allan Holdsworth -Jeff Berlin +Jeff Berlin/bv +John Clark/g
+A 1978 Feels Good to Me ; 1979 One of a Kind ; 1980 Gradually Going Tornado
+
+## camel | Camel | british | England | 1 | Andrew Latimer's melodic instinct, and a late-seventies lineup so full of Caravan players that fans called it Caramel.
+1971.9-1977.1 : Andrew Latimer/gfv, Andy Ward/d, Doug Ferguson/bv, Peter Bardens/kv
+1977.1-1978.7 ~ -Doug Ferguson +Richard Sinclair/bv +Mel Collins/sf
+1978.7-1979.1 ~ -Peter Bardens +Dave Sinclair/k +Jan Schelhaas/k
+1979.3-1981.5 : Andrew Latimer/gfv, Andy Ward/d, Colin Bass/bv, Kit Watkins/k, Mel Collins/sf*
+1982.2-1982.9 : Andrew Latimer/gfv, Kit Watkins/k*, David Paton/b*, Chris Rainbow/v*, Andy Dalby/g*, Stuart Tosh/d*
+1983.5-1984.9 : Andrew Latimer/gfv, Colin Bass/b, Ton Scherpenzeel/k, Paul Burgess/d
+1991.5-1994.0 : Andrew Latimer/gfv, Colin Bass/b, Mickey Simmonds/k, Paul Burgess/d
+1996.0-1999.9 : Andrew Latimer/gfv, Colin Bass/b, Ton Scherpenzeel/k, Dave Stewart (drums)/d
+2000.3-2004.0 : Andrew Latimer/gfv, Colin Bass/b, Guy LeBlanc/k, Denis Clement/d
+2013.7-2015.9 : Andrew Latimer/gfv, Colin Bass/b, Ton Scherpenzeel/k, Denis Clement/d
+2016.0-now ~ -Ton Scherpenzeel +Peter Jones/ksv
+A 1973 Camel ; 1974 Mirage ; 1975 The Snow Goose ; 1976 Moonmadness ; 1977 Rain Dances ; 1978 Breathless ; 1979 I Can See Your House from Here ; 1981 Nude ; 1982 The Single Factor ; 1984 Stationary Traveller ; 1991 Dust and Dreams ; 1996 Harbour of Tears ; 1999 Rajaz ; 2002 A Nod and a Wink
+
+## procol | Procol Harum | british | England | 1 | One impossible debut single, then a decade of darker, stranger records with a full-time lyricist in the band.
+1967.3-1967.5 : Gary Brooker/vk, Keith Reid/w, Matthew Fisher/k, Dave Knights/b, Ray Royer/g, Bobby Harrison/d
+1967.5-1969.7 ~ -Ray Royer -Bobby Harrison +Robin Trower/g +B.J. Wilson/d
+1969.7-1971.5 : Gary Brooker/vk, Keith Reid/w, Robin Trower/g, Chris Copping/kb, B.J. Wilson/d
+1971.5-1972.7 ~ -Robin Trower +Dave Ball/g +Alan Cartwright/b
+1972.7-1976.6 ~ -Dave Ball +Mick Grabham/g
+1976.6-1977.5 ~ -Alan Cartwright +Pete Solley/k
+1991.3-1995.5 : Gary Brooker/vk, Keith Reid/w, Matthew Fisher/k, Robin Trower/g*, Geoff Whitehorn/g, Dave Bronze/b, Mark Brzezicki/d
+2000.5-2004.3 : Gary Brooker/vk, Keith Reid/w, Matthew Fisher/k, Geoff Whitehorn/g, Matt Pegg/b, Mark Brzezicki/d
+2004.3-2022.1 : Gary Brooker/vk, Geoff Whitehorn/g, Matt Pegg/b, Josh Phillips/k, Geoff Dunn/d
+A 1967 Procol Harum ; 1968 Shine On Brightly ; 1969 A Salty Dog ; 1970 Home ; 1971 Broken Barricades ; 1973 Grand Hotel ; 1974 Exotic Birds and Fruit ; 1975 Procol's Ninth ; 1977 Something Magic ; 1991 The Prodigal Stranger ; 2003 The Well's on Fire ; 2017 Novum
+T 1991.5-1992.5 | Tim Renwick/g | Tour guitarist after the reunion album | v
+
+## bjh | Barclay James Harvest | british | England | 1 | Oldham pastoralists who became stadium stars in Germany. In 1998 the band split into two, each with its own founder's name attached. This line follows John Lees; Les Holroyd leads the other.
+1966.7-1979.5 : John Lees/gv, Les Holroyd/bv, Woolly Wolstenholme/kv, Mel Pritchard/d
+1979.5-1998.3 ~ -Woolly Wolstenholme
+1998.9-2010.95 : John Lees/gv, Woolly Wolstenholme/kv, Craig Fletcher/bv, Kevin Whitehead/d
+2011.0-now ~ -Woolly Wolstenholme +Jez Smith/k
+A 1970 Barclay James Harvest ; 1971 Once Again ; 1971 Barclay James Harvest and Other Short Stories ; 1972 Baby James Harvest ; 1974 Everyone Is Everybody Else ; 1975 Time Honoured Ghosts ; 1976 Octoberon ; 1977 Gone to Earth ; 1978 XII ; 1979 Eyes of the Universe ; 1981 Turn of the Tide ; 1983 Ring of Changes ; 1984 Victims of Circumstance ; 1987 Face to Face ; 1990 Welcome to the Show ; 1993 Caught in the Light ; 1997 River of Dreams ; 2013 North ; 2025 Relativity
+
+## moodies | The Moody Blues | british | England | 1 | Mike Pinder's Mellotron on Days of Future Passed set out the sound others would build on. Patrick Moraz came aboard straight from the Yes years.
+1964.4-1966.7 : Denny Laine/vg, Clint Warwick/b, Mike Pinder/k, Ray Thomas/fv, Graeme Edge/d
+1966.8-1974.2 : Justin Hayward/vg, John Lodge/bv, Mike Pinder/k, Ray Thomas/fv, Graeme Edge/d
+1977.5-1978.6 : Justin Hayward/vg, John Lodge/bv, Mike Pinder/k, Ray Thomas/fv, Graeme Edge/d
+1978.7-1991.3 ~ -Mike Pinder +Patrick Moraz/k
+1991.3-2002.9 ~ -Patrick Moraz
+2003.0-2018.8 ~ -Ray Thomas
+A 1965 The Magnificent Moodies ; 1967 Days of Future Passed ; 1968 In Search of the Lost Chord ; 1969 On the Threshold of a Dream ; 1969 To Our Children's Children's Children ; 1970 A Question of Balance ; 1971 Every Good Boy Deserves Favour ; 1972 Seventh Sojourn ; 1978 Octave ; 1981 Long Distance Voyager ; 1983 The Present ; 1986 The Other Side of Life ; 1988 Sur la Mer ; 1991 Keys of the Kingdom ; 1999 Strange Times ; 2003 December
+
+## wilde | The Wilde Flowers | canterbury | England | 1 | No records at the time, no hits, and every Canterbury band descends from it. Half became Soft Machine and half became Caravan.
+1964.4-1965.25 : Kevin Ayers/v, Brian Hopper/gsv, Richard Sinclair/gv, Hugh Hopper/bs, Robert Wyatt/dv
+1965.3-1965.65 ~ -Kevin Ayers +Graham Flight/v
+1965.65-1966.3 : Robert Wyatt/v, Hugh Hopper/b, Brian Hopper/gs, Richard Coughlan/d
+1966.3-1966.6 ~ +Pye Hastings/gv
+1966.6-1967.75 : Pye Hastings/gv, Brian Hopper/gs, Dave Lawrence/bv, Dave Sinclair/k, Richard Coughlan/d
+A 1994 The Wilde Flowers (archival)
+
+## softmachine | Soft Machine | canterbury | England | 1 | Psychedelic songs, then no songs at all: over a decade it replaced every founding member and became a jazz group.
+1966.6-1967.6 : Mike Ratledge/k, Robert Wyatt/dv, Kevin Ayers/bv, Daevid Allen/g
+1967.6-1968.7 ~ -Daevid Allen +Andy Summers/g*
+1968.95-1969.8 : Mike Ratledge/k, Robert Wyatt/dv, Hugh Hopper/b, Brian Hopper/s*
+1969.8-1970.2 : Mike Ratledge/k, Robert Wyatt/dv, Hugh Hopper/b, Elton Dean/s, Lyn Dobson/sf, Nick Evans/t, Mark Charig/t
+1970.2-1971.6 : Mike Ratledge/k, Robert Wyatt/dv, Hugh Hopper/b, Elton Dean/s
+1971.6-1972.0 ~ -Robert Wyatt +Phil Howard/d
+1972.0-1972.4 ~ -Phil Howard +John Marshall/d
+1972.4-1973.4 ~ -Elton Dean +Karl Jenkins/sk
+1973.4-1975.2 : Mike Ratledge/k, Karl Jenkins/sk, John Marshall/d, Roy Babbington/b, Allan Holdsworth/g
+1975.2-1976.2 ~ -Allan Holdsworth +John Etheridge/g
+1976.2-1978.95 : Karl Jenkins/k, John Marshall/d, John Etheridge/g, Steve Cook/b, Ric Sanders/n, Alan Wakeman/s
+1980.5-1981.5 : Karl Jenkins/k, John Marshall/d, Allan Holdsworth/g*, Jack Bruce/b*, Ray Warleigh/s*
+1984.5-1984.7 : Karl Jenkins/k, John Marshall/d, John Etheridge/g, Dave MacRae/k, Ray Warleigh/s
+2004.8-2006.1 : John Marshall/d, John Etheridge/g, Hugh Hopper/b, Elton Dean/s
+2006.1-2009.0 ~ -Elton Dean +Theo Travis/sfk
+2009.0-2020.5 ~ -Hugh Hopper +Roy Babbington/b
+2020.5-2022.2 ~ -Roy Babbington +Fred Baker/b
+2022.2-now ~ -John Marshall +Asaf Sirkis/d
+A 1968 The Soft Machine ; 1969 Volume Two ; 1970 Third ; 1971 Fourth ; 1972 Fifth ; 1973 Six ; 1973 Seven ; 1975 Bundles ; 1976 Softs ; 1981 Land of Cockayne ; 2006 Soft Machine Legacy ; 2007 Steam ; 2013 Burden of Proof ; 2018 Hidden Details ; 2023 Other Doors ; 2026 Thirteen
+
+## wholeworld | Kevin Ayers and the Whole World | canterbury | England | 5 | A free-jazz saxophonist, a contemporary composer and a teenage Mike Oldfield behind the laziest voice in rock.
+1970.2-1970.5 : Kevin Ayers/vg, David Bedford/k, Lol Coxhill/s, Mike Oldfield/bg, Mick Fincher/d
+1970.5-1970.7 ~ -Mick Fincher +Robert Wyatt/d
+1970.7-1971.3 ~ -Robert Wyatt +Dave Dufort/d
+1971.3-1971.55 ~ -Lol Coxhill -Dave Dufort +William Murray/d +Andy Robertson/b
+A 1970 Shooting at the Moon
+
+## caravan | Caravan | canterbury | England | 1 | The Canterbury sound at its warmest: fuzzy organ, long solos, and Pye Hastings holding it together since 1968.
+1968.0-1971.6 : Pye Hastings/gv, Richard Sinclair/bv, Dave Sinclair/k, Richard Coughlan/d
+1971.6-1972.5 ~ -Dave Sinclair +Steve Miller/k
+1972.6-1973.4 : Pye Hastings/gv, Richard Coughlan/d, Geoffrey Richardson/ng, Derek Austin/k, Stuart Evans/b
+1973.4-1974.5 : Pye Hastings/gv, Richard Coughlan/d, Geoffrey Richardson/ng, Dave Sinclair/k, John G. Perry/bv
+1974.5-1975.6 ~ -John G. Perry +Mike Wedgwood/bv
+1975.6-1978.0 ~ -Dave Sinclair +Jan Schelhaas/k
+1980.0-1981.9 : Pye Hastings/gv, Richard Coughlan/d, Geoffrey Richardson/ng, Dave Sinclair/k, Dek Messecar/b
+1982.0-1982.9 : Pye Hastings/gv, Richard Coughlan/d, Dave Sinclair/k, Richard Sinclair/bv
+1990.5-1994.5 : Pye Hastings/gv, Richard Coughlan/d, Dave Sinclair/k, Richard Sinclair/bv, Geoffrey Richardson/ng
+1995.0-2003.0 : Pye Hastings/gv, Richard Coughlan/d, Dave Sinclair/k, Jim Leverton/bv, Geoffrey Richardson/ng
+2003.0-2013.9 ~ -Dave Sinclair +Jan Schelhaas/k +Mark Walker/d*
+2013.9-2021.3 : Pye Hastings/gv, Geoffrey Richardson/ng, Jan Schelhaas/k, Mark Walker/d, Jim Leverton/bv
+2021.3-now ~ -Jim Leverton +Lee Pomeroy/b
+A 1969 Caravan ; 1970 If I Could Do It All Over Again, I'd Do It All Over You ; 1971 In the Land of Grey and Pink ; 1972 Waterloo Lily ; 1973 For Girls Who Grow Plump in the Night ; 1975 Cunning Stunts ; 1976 Blind Dog at St. Dunstans ; 1977 Better by Far ; 1980 The Album ; 1982 Back to Front ; 1994 Cool Water ; 1995 The Battle of Hastings ; 2003 The Unauthorised Breakfast Item ; 2013 Paradise Filter ; 2021 It's None of Your Business
+T 1996.8-2007.5 | Doug Boyle/g | Lead guitarist on tour and on record | v
+
+## delivery | Delivery | canterbury | England | 1 | A blues band whose guitarist, drummer and pianist would staff half the Canterbury scene.
+1966.5-1968.3 : Phil Miller/g, Steve Miller/k, Pip Pyle/d, Jack Monck/b
+1968.3-1969.5 ~ +Lol Coxhill/s
+1969.5-1971.2 ~ -Jack Monck +Roy Babbington/b +Carol Grimes/v
+1971.2-1971.5 ~ -Pip Pyle +Laurie Allan/d
+1972.2-1972.7 : Phil Miller/g, Steve Miller/k, Pip Pyle/d, Richard Sinclair/bv
+A 1970 Fools Meeting
+T 1972.87 | Richard Sinclair/bv | BBC session reunion, November 1972 | v
+
+## uriel | Uriel / Arzachel | canterbury | England | 1 | Schoolboys who recorded one psychedelic album under invented names, then became Egg when their guitarist left for university.
+1968.0-1968.62 : Steve Hillage/gv, Dave Stewart/k, Mont Campbell/bv, Clive Brooks/d
+1969.45-1969.6 : Steve Hillage/gv, Dave Stewart/k, Mont Campbell/bv, Clive Brooks/d
+A 1969 Arzachel
+
+## egg | Egg | canterbury | England | 1 | An organ trio obsessed with odd meters, including a single in a very determined seven.
+1968.62-1972.55 : Dave Stewart/k, Mont Campbell/bv, Clive Brooks/d
+1974.6-1974.8 : Dave Stewart/k, Mont Campbell/bv, Clive Brooks/d, Steve Hillage/g*
+A 1970 Egg ; 1971 The Polite Force ; 1974 The Civil Surface
+
+## khan | Khan | canterbury | England | 1 | Steve Hillage's first band as leader, with Arthur Brown's old bassist. One space-rock album, then he left for Gong.
+1971.25-1971.33 : Steve Hillage/gv, Nick Greenwood/bv, Dick Heninghem/k, Pip Pyle/d
+1971.33-1971.8 ~ -Pip Pyle +Eric Peachey/d
+1971.8-1972.0 ~ -Dick Heninghem +Dave Stewart/k
+1972.0-1972.5 ~ +Val Stevens/k*
+1972.5-1972.8 ~ -Val Stevens -Nick Greenwood +Nigel Griggs/b
+A 1972 Space Shanty
+
+## matchingmole | Matching Mole | canterbury | England | 1 | Robert Wyatt after Soft Machine. The name is a pun on the French for it: machine molle.
+1971.8-1972.2 : Robert Wyatt/dvk, Phil Miller/g, Bill MacCormick/b, Dave Sinclair/k
+1972.2-1972.8 ~ -Dave Sinclair +Dave MacRae/k
+A 1972 Matching Mole ; 1972 Matching Mole's Little Red Record
+T 1973.3-1973.45 | Francis Monkman/k, Gary Windo/s | Joined for a third album, cancelled after Wyatt's fall in June 1973 | v
+
+## quietsun | Quiet Sun | canterbury | England | 1 | Phil Manzanera's pre-Roxy band, revived in 1975 to record the album they never got to make.
+1970.4-1972.0 : Phil Manzanera/g, Bill MacCormick/b, Charles Hayward/d, Dave Jarrett/k
+1975.0-1975.2 : Phil Manzanera/g, Bill MacCormick/b, Charles Hayward/d, Dave Jarrett/k
+A 1975 Mainstream
+T 1975.6 | Charles Bullen/g | Replaced Phil Manzanera for the last 1975 dates | v
+
+## hatfield | Hatfield and the North | canterbury | England | 1 | Named after a motorway sign. Four virtuosos from Caravan, Delivery, Gong and Egg, and song titles funnier than anyone's.
+1972.6-1972.75 : Phil Miller/g, Pip Pyle/d, Richard Sinclair/bv, Steve Miller/k
+1972.75-1973.05 ~ -Steve Miller +Dave Sinclair/k
+1973.05-1975.45 ~ -Dave Sinclair +Dave Stewart/k
+1990.2-1990.4 : Phil Miller/g, Pip Pyle/d, Richard Sinclair/bv, Sophia Domancich/k
+2005.0-2006.7 : Phil Miller/g, Pip Pyle/d, Richard Sinclair/bv, Alex Maguire/k
+A 1974 Hatfield and the North ; 1975 The Rotters' Club
+T 1973.3 | Robert Wyatt/v | French television, 1973 | v
+T 1974.4 | Lol Coxhill/s | Guest in live jams on the 1974 tour | v
+T 2005.45-2006.7 | Mark Fletcher/d | Stood in for Pip Pyle | v
+
+## gilgamesh | Gilgamesh | canterbury | England | 1 | Alan Gowen's intricate, soft-spoken jazz-rock group, a sister band to Hatfield and the seed of National Health.
+1972.6-1973.1 : Alan Gowen/k, Mike Travis/d, Rick Morcombe/g, Jeff Clyne/b, Alan Wakeman/s
+1973.1-1973.9 : Alan Gowen/k, Phil Lee/g, Mike Travis/d, Neil Murray/b
+1973.9-1975.0 ~ -Neil Murray +Steve Cook/b
+1975.0-1975.9 ~ -Steve Cook +Jeff Clyne/b
+1977.5-1978.3 : Alan Gowen/k, Phil Lee/g, Neil Murray/b, Trevor Tomkins/d
+1978.3-1978.55 ~ -Neil Murray +Hugh Hopper/b
+A 1975 Gilgamesh ; 1979 Another Fine Tune You've Got Me Into
+T 1973.05 | Richard Sinclair/b | Deputised at the debut gig, January 1973 | v
+T 1974.5 | Peter Lemer/k | One BBC session | v
+T 1975.55-1975.8 | Dave Stewart/k | One gig and several radio sessions | v
+
+## health | National Health | canterbury | England | 1 | Hatfield plus Gilgamesh, named for Dave Stewart's NHS spectacles. Bill Bruford was its first drummer.
+1975.5-1976.1 : Dave Stewart/k, Alan Gowen/k, Phil Miller/g, Phil Lee/g, Mont Campbell/b, Bill Bruford/d, Amanda Parsons/v
+1976.1-1976.5 ~ -Phil Lee
+1976.5-1977.05 ~ -Mont Campbell +Neil Murray/b
+1977.05-1978.05 : Dave Stewart/k, Phil Miller/g, Neil Murray/b, Pip Pyle/d
+1978.05-1978.75 ~ -Neil Murray +John Greaves/bv
+1979.0-1980.2 ~ -Dave Stewart +Alan Gowen/k
+1981.8-1981.9 : Dave Stewart/k, Phil Miller/g, John Greaves/bv, Pip Pyle/d
+A 1978 National Health ; 1978 Of Queues and Cures ; 1982 D.S. al Coda
+
+## cahoots | In Cahoots | canterbury | England | 1 | Phil Miller's long-running band, where Soft Machine and Hatfield veterans kept writing new music for thirty years.
+1982.85-1983.2 : Phil Miller/g, Elton Dean/s, Richard Sinclair/bv, Pip Pyle/d
+1983.2-1984.6 ~ +Peter Lemer/k
+1984.6-1985.2 ~ -Richard Sinclair +Chucho Merchan/b
+1985.2-1987.6 ~ -Chucho Merchan +Hugh Hopper/b
+1987.6-1988.05 ~ -Peter Lemer +Steve Franklin/k
+1988.5-1989.9 ~ -Hugh Hopper +Fred Baker/b
+1990.35-1991.3 ~ -Steve Franklin
+1991.3-1995.9 ~ +Jim Dvorak/t
+1995.9-2002.05 ~ +Peter Lemer/k
+2002.6-2005.0 ~ -Pip Pyle +Mark Fletcher/d
+2005.2-2009.0 : Phil Miller/g, Fred Baker/b, Mark Fletcher/d, Peter Lemer/k, Simon Picard/s, Simon Finch/t
+2009.85-2011.9 ~ -Simon Picard -Simon Finch +Paul Booth/s +Mark Armstrong/t
+A 1994 Recent Discoveries ; 1996 Parallel ; 2001 Out of the Blue ; 2003 All That ; 2006 Conspiracy Theories ; 2011 Mind over Matter
+T 1983.88 | Steve Cook/b | Deputised at one gig, November 1983 | v
+T 2001.45 | Doug Boyle/g | Guest at two French dates | v
+T 2005.2 | Theo Travis/sf | Deputised at one gig, March 2005 | v
+
+## gong | Gong | canterbury | France / England | 1 | Daevid Allen was refused re-entry to Britain in 1967, stayed in France and invented a planet. The band has outlived him at his own request.
+1969.5-1971.3 : Daevid Allen/gvb, Gilli Smyth/v, Didier Malherbe/sf, Rachid Houari/d
+1971.3-1971.9 : Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Christian Tritsch/b, Pip Pyle/d
+1971.9-1973.0 : Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Christian Tritsch/b, Laurie Allan/d, Tim Blake/k, Francis Moze/b
+1973.0-1974.6 : Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Steve Hillage/g, Tim Blake/k, Mike Howlett/b, Pierre Moerlen/dp, Miquette Giraudy/v
+1974.6-1975.3 : Daevid Allen/gv, Didier Malherbe/sf, Steve Hillage/g, Tim Blake/k, Mike Howlett/b, Miquette Giraudy/kv, Brian Davison/d, Bill Bruford/d*, Chris Cutler/d*
+1975.4-1976.4 : Didier Malherbe/sf, Mike Howlett/bv, Pierre Moerlen/dp, Mireille Bauer/p, Patrice Lemoine/k, Jorge Pinchevsky/n, Steve Hillage/g*
+1976.4-1977.2 : Pierre Moerlen/dp, Didier Malherbe/sf, Allan Holdsworth/g, Francis Moze/b, Benoît Moerlen/p, Mireille Bauer/p, Mino Cinelu/p
+1977.2-1978.5 : Pierre Moerlen/dp, Benoît Moerlen/p, Mireille Bauer/p, Hansford Rowe/b, Allan Holdsworth/g*
+1990.3-1997.0 : Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Keith Bailey/b, Pip Pyle/d, Graham Clark/n, Shyamal Maitra/p
+1997.0-2001.9 : Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Mike Howlett/b, Pierre Moerlen/d, Theo Travis/sf, Chris Taylor/d
+2003.0-2007.0 : Daevid Allen/gv, Gilli Smyth/v, Kawabata Makoto/g, Cotton Casino/kv, Josh Pollock/g, Tatsuya Yoshida/d
+2008.4-2010.9 : Daevid Allen/gv, Gilli Smyth/v, Steve Hillage/g, Miquette Giraudy/k, Mike Howlett/b, Theo Travis/sf, Chris Taylor/d
+2012.0-2014.4 : Daevid Allen/gv, Gilli Smyth/v, Dave Sturt/b, Ian East/s, Orlando Allen/d, Fabio Golfetti/g, Kavus Torabi/gv
+2014.4-now : Kavus Torabi/gv, Fabio Golfetti/gv, Dave Sturt/b, Ian East/s, Cheb Nettles/d
+A 1970 Magick Brother ; 1971 Camembert Electrique ; 1973 Flying Teapot ; 1973 Angel's Egg ; 1974 You ; 1976 Shamal ; 1976 Gazeuse! ; 1978 Expresso II ; 1992 Shapeshifter ; 2000 Zero to Infinity ; 2004 Acid Motherhood ; 2009 2032 ; 2014 I See You ; 2016 Rejoice! I'm Dead! ; 2019 The Universe Also Collapses ; 2023 Unending Ascending ; 2026 Bright Spirit
+
+## moerlen | Pierre Moerlen's Gong | canterbury | France | 2 | The percussion-led jazz-fusion wing, which took the Gong name and left the pixies behind.
+1978.6-1981.9 : Pierre Moerlen/dp, Hansford Rowe/b, Ross Record/g, Benoît Moerlen/p, Bon Lozaga/g
+1985.5-1989.0 : Pierre Moerlen/dp, Hansford Rowe/b, Benoît Moerlen/p
+A 1979 Downwind ; 1979 Time Is the Key ; 1981 Leave It Open ; 1986 Breakthrough ; 1988 Second Wind ; 2004 Pentanine ; 1980 Pierre Moerlen's Gong Live (live) ; 2010 Tribute (archival)
+
+## nucleus | Nucleus | canterbury | England | 2 | Ian Carr's pioneering jazz-rock group. By 1973 three of its alumni were playing in Soft Machine.
+1969.7-1971.4 : Ian Carr/t, Karl Jenkins/sk, Brian Smith/s, Chris Spedding/g, Jeff Clyne/b, John Marshall/d
+1971.5-1972.3 : Ian Carr/t, Karl Jenkins/sk, Brian Smith/s, John Marshall/d, Roy Babbington/b, Chris Spedding/g
+1972.3-1973.4 : Ian Carr/t, Brian Smith/s, Dave MacRae/k, Allan Holdsworth/g, Roy Babbington/b, Clive Thacker/d
+1973.5-1977.9 : Ian Carr/t, Bob Bertles/s, Geoff Castle/k, Ken Shaw/g, Roger Sutton/b, Roger Sellers/d
+1978.0-1989.0 : Ian Carr/t, Brian Smith/s, Geoff Castle/k, Billy Kristian/b, Roger Sellers/d
+A 1970 Elastic Rock ; 1970 We'll Talk About It Later ; 1971 Solar Plexus ; 1972 Belladonna ; 1973 Labyrinth ; 1973 Roots ; 1974 Under the Sun ; 1975 Snakehips Etcetera ; 1975 Alleycat ; 1977 In Flagranti Delicto ; 1979 Out of the Long Dark ; 1980 Awakening
+
+## henrycow | Henry Cow | canterbury | England | 1 | Cambridge radicals who founded Rock in Opposition, the festival of bands the music industry didn't want to hear.
+1968.35-1969.8 : Fred Frith/gnb, Tim Hodgkinson/ks, Andy Powell/bd
+1969.8-1971.55 : Fred Frith/gn, Tim Hodgkinson/ks, John Greaves/b, Sean Jenkins/d
+1971.7-1972.3 : Fred Frith/gn, Tim Hodgkinson/ks, John Greaves/b, Chris Cutler/d
+1972.3-1973.95 ~ +Geoff Leigh/sf
+1973.95-1974.4 ~ -Geoff Leigh +Lindsay Cooper/s
+1974.4-1974.85 ~ -Lindsay Cooper
+1974.85-1975.3 ~ +Dagmar Krause/v +Peter Blegvad/gv +Anthony Moore/ke
+1975.3-1976.2 : Fred Frith/gn, Tim Hodgkinson/ks, John Greaves/b, Chris Cutler/d, Lindsay Cooper/s, Dagmar Krause/v
+1976.45-1977.8 ~ -John Greaves +Georgie Born/bc
+1977.8-1978.65 ~ -Dagmar Krause +Annemarie Roelofs/tn
+A 1973 Legend ; 1974 Unrest ; 1975 Desperate Straights ; 1975 In Praise of Learning ; 1979 Western Culture
+T 1975.4-1975.6 | Robert Wyatt/v | Concerts in Paris, London and Rome
+
+## slapphappy | Slapp Happy | canterbury | Germany / England | 1 | Naive, clever pop songs. Faust backed them on their first records, then they merged with Henry Cow and dissolved into it.
+1972.2-1973.6 : Dagmar Krause/v, Anthony Moore/k, Peter Blegvad/gv, Jean-Hervé Péron/b*, Werner Diermaier/d*, Gunther Wüsthoff/s*
+1973.6-1975.3 : Dagmar Krause/v, Anthony Moore/k, Peter Blegvad/gv
+1982.6-1982.75 : Dagmar Krause/v, Anthony Moore/k, Peter Blegvad/gv
+1997.5-2000.9 : Dagmar Krause/v, Anthony Moore/k, Peter Blegvad/gv
+2016.8-2017.9 : Dagmar Krause/v, Anthony Moore/k, Peter Blegvad/gv, Jean-Hervé Péron/b*, Werner Diermaier/d*
+A 1972 Sort Of ; 1974 Slapp Happy ; 1975 Desperate Straights ; 1998 Ça Va
+T 1974.45 | Robert Wyatt/vp, Geoff Leigh/s, Fred Frith/g, Lindsay Cooper/s | BBC session, June 1974 | v
+
+## artbears | Art Bears | canterbury | England | 1 | Three members of Henry Cow who wanted songs, however bleak.
+1978.0-1980.95 : Fred Frith/gnkb, Chris Cutler/dw, Dagmar Krause/v
+A 1978 Hopes and Fears ; 1979 Winter Songs ; 1981 The World as It Is Today
+T 1979.3-1979.5 | Peter Blegvad/bgv, Marc Hollander/ks | 1979 tour | v
+

@@ -1,0 +1,225 @@
+## supertramp | Supertramp | british | England | 1 | Their first guitarist, Richard Palmer-James, left to write lyrics for King Crimson. The classic five made Crime of the Century and then the worldwide hit Breakfast in America.
+1969.7-1970.05 : Rick Davies/kv, Roger Hodgson/bgv, Richard Palmer-James/gvw, Keith Baker/dp
+1970.05-1970.95 ~ -Keith Baker +Robert Millar/d +Dave Winthrop/sfv
+1971.1-1972.4 : Rick Davies/kv, Roger Hodgson/gv, Dave Winthrop/sfv, Frank Farrell/bk, Kevin Currie/d
+1972.55-1973.4 ~ -Frank Farrell +Dougie Thomson/b
+1973.5-1983.7 : Rick Davies/kv, Roger Hodgson/gkv, Dougie Thomson/b, John Helliwell/s, Bob Siebenberg/d
+1983.8-1988.9 ~ -Roger Hodgson +Mark Hart/gkv*
+1996.5-2002.9 : Rick Davies/kv, John Helliwell/s, Bob Siebenberg/d, Mark Hart/gkv, Cliff Hugo/b, Carl Verheyen/g, Jesse Siebenberg/gvp
+2010.6-2012.0 : Rick Davies/kv, John Helliwell/s, Bob Siebenberg/d, Jesse Siebenberg/gkv, Cliff Hugo/b, Carl Verheyen/g
+A 1970 Supertramp ; 1971 Indelibly Stamped ; 1974 Crime of the Century ; 1975 Crisis? What Crisis? ; 1977 Even in the Quietest Moments... ; 1979 Breakfast in America ; 1982 ...Famous Last Words... ; 1985 Brother Where You Bound ; 1987 Free as a Bird ; 1997 Some Things Never Change ; 2002 Slow Motion
+T 1970.98 | David O'List/g | One gig, winter 1970–71 | v
+T 1983.4-1983.7 | Fred Mandel/gk, Scott Page/sg | 1983 tour | v
+T 1985.8-1986.1 | Scott Page/sg, Marty Walsh/g, Carl Verheyen/g | 1985–86 tour | v
+
+## oldfield | Mike Oldfield | british | England | 3 | A teenager from Kevin Ayers' band who played nearly everything on Tubular Bells himself. His touring groups borrowed from Gong and Brand X.
+1972.8-1978.9 : Mike Oldfield/gbk
+1979.2-1979.45 : Mike Oldfield/g, Pierre Moerlen/dp, Benoît Moerlen/p, Maddy Prior/v*, Nico Ramsden/g, Pekka Pohjola/b
+1980.2-1982.9 : Mike Oldfield/gb, Maggie Reilly/v, Tim Cross/k, Rick Fenn/gb, Morris Pert/dp, Mike Frye/p
+1983.2-1984.9 : Mike Oldfield/gk, Maggie Reilly/v, Simon Phillips/d, Phil Spalding/b, Barry Palmer/v
+1987.0-2017.5 : Mike Oldfield/gkb
+A 1973 Tubular Bells ; 1974 Hergest Ridge ; 1975 Ommadawn ; 1978 Incantations ; 1979 Platinum ; 1980 QE2 ; 1982 Five Miles Out ; 1983 Crises ; 1984 Discovery ; 1984 The Killing Fields ; 1987 Islands ; 1989 Earth Moving ; 1990 Amarok ; 1991 Heaven's Open ; 1992 Tubular Bells II ; 1994 The Songs of Distant Earth ; 1996 Voyager ; 1998 Tubular Bells III ; 1999 Guitars ; 1999 The Millennium Bell ; 2002 Tr3s Lunas ; 2003 Tubular Bells 2003 ; 2005 Light + Shade ; 2008 Music of the Spheres ; 2014 Man on the Rocks ; 2017 Return to Ommadawn
+T 1973.48 | Steve Hillage/g, Fred Frith/gb, Mick Taylor/g, Kevin Ayers/b, David Bedford/k, John Greaves/k, Tim Hodgkinson/k, Pierre Moerlen/p, Geoff Leigh/f, Steve Broughton/d | First performance of Tubular Bells, June 1973 | v
+T 1973.92 | Steve Hillage/g, Fred Frith/bg, Mick Taylor/g, Karl Jenkins/s, Mike Ratledge/k, John Greaves/k, Tim Hodgkinson/k, Geoff Leigh/f, Pierre Moerlen/p | BBC television performance of Tubular Bells, late 1973 | v
+
+## app | The Alan Parsons Project | british | England | 1 | A band that never toured: the engineer of The Dark Side of the Moon, a songwriter, and a session crew shared with Camel.
+1975.5-1977.5 : Alan Parsons/kegv, Eric Woolfson/kv, Ian Bairnson/g*, David Paton/bv*, Stuart Tosh/d*
+1977.5-1979.0 ~ -Stuart Tosh +Stuart Elliott/d*
+1979.0-1984.3 ~ +Chris Rainbow/v*
+1984.3-1986.0 ~ +Richard Cottle/ks*
+1986.0-1990.0 ~ -David Paton +Laurie Cottle/b*
+A 1976 Tales of Mystery and Imagination ; 1977 I Robot ; 1978 Pyramid ; 1979 Eve ; 1980 The Turn of a Friendly Card ; 1982 Eye in the Sky ; 1984 Ammonia Avenue ; 1985 Vulture Culture ; 1985 Stereotomy ; 1987 Gaudi ; 2014 The Sicilian Defence (archival)
+
+## elo | Electric Light Orchestra | british | England | 1 | Set out to pick up where I Am the Walrus left off, with cellos on stage. Less prog with every hit, but Eldorado is a full concept symphony.
+1970.5-1971.1 : Roy Wood/vgc, Jeff Lynne/vg, Bev Bevan/d, Rick Price/b
+1971.1-1971.8 : Roy Wood/vgbcs, Jeff Lynne/vgbk, Bev Bevan/d, Bill Hunt/t, Steve Woolam/n
+1971.8-1972.05 ~ +Richard Tandy/bk +Andy Craig/c
+1972.05-1972.55 : Roy Wood/vgbcs, Jeff Lynne/vgb, Bev Bevan/d, Bill Hunt/kt, Richard Tandy/bk, Wilfred Gibson/n, Andy Craig/c, Hugh McDowell/c, Mike Edwards/c
+1972.6-1973.4 : Jeff Lynne/vg, Bev Bevan/d, Richard Tandy/k, Wilfred Gibson/n, Mike Edwards/c, Colin Walker/c, Mike de Albuquerque/bv
+1973.4-1973.7 ~ -Wilfred Gibson -Colin Walker +Mik Kaminski/n
+1973.7-1974.85 ~ +Hugh McDowell/c
+1974.85-1980.05 : Jeff Lynne/vg, Bev Bevan/d, Richard Tandy/k, Kelly Groucutt/bv, Mik Kaminski/n, Hugh McDowell/c, Melvyn Gale/c
+1980.05-1983.9 : Jeff Lynne/vgk, Bev Bevan/d, Richard Tandy/k, Kelly Groucutt/bv, Mik Kaminski/n*
+1984.0-1986.6 ~ -Kelly Groucutt +Martin Smith (ELO)/b*
+2000.5-2001.9 : Jeff Lynne/vgbkd, Richard Tandy/k, Matt Bissonette/b*, Gregg Bissonette/d*
+2014.6-2024.3 : Jeff Lynne/vg, Richard Tandy/k, Lee Pomeroy/b*, Milton McDonald/g*, Iain Hornal/vg*
+2024.3-2025.5 ~ -Richard Tandy
+A 1971 The Electric Light Orchestra ; 1973 ELO 2 ; 1973 On the Third Day ; 1974 Eldorado ; 1975 Face the Music ; 1976 A New World Record ; 1977 Out of the Blue ; 1979 Discovery ; 1981 Time ; 1983 Secret Messages ; 1986 Balance of Power ; 2001 Zoom ; 2015 Alone in the Universe ; 2019 From Out of Nowhere
+
+## gryphon | Gryphon | british | England | 1 | Crumhorns, bassoons and Royal College of Music manners. They toured America opening for Yes and share no members with anyone here.
+1972.0-1974.3 : Richard Harvey/skg, Brian Gulland/skv, Graeme Taylor/gk, Dave Oberlé/dv
+1974.3-1974.85 ~ +Philip Nestor/b
+1974.85-1975.4 ~ -Philip Nestor +Malcolm Bennett/bf
+1975.6-1977.9 : Richard Harvey/ksg, Brian Gulland/skv, Dave Oberlé/pv, Jon Davie/b, Bob Foster/g, Alex Baird/d
+2009.45-2009.5 : Richard Harvey/skg, Brian Gulland/skv, Graeme Taylor/g, Dave Oberlé/dv, Jon Davie/b, Graham Preskett/nk
+2015.3-2016.2 : Richard Harvey/skg, Brian Gulland/skv, Graeme Taylor/g, Dave Oberlé/dv, Jon Davie/b, Graham Preskett/nk
+2016.2-2019.0 : Brian Gulland/skv, Graeme Taylor/g, Dave Oberlé/dv, Graham Preskett/nk, Rory McFarlane/b, Andy Findon/sf
+2019.0-now : Brian Gulland/skv, Graeme Taylor/g, Dave Oberlé/dv, Clare Taylor/nk, Rob Levy/b, Andy Findon/sf
+A 1973 Gryphon ; 1974 Midnight Mushrumps ; 1974 Red Queen to Gryphon Three ; 1975 Raindance ; 1977 Treason ; 2018 ReInvention ; 2020 Get Out of My Father's Car!
+
+## heep | Uriah Heep | british | England | 1 | Mostly hard rock, partly wizards and a sixteen-minute title track with brass. Colosseum's Mark Clarke held the bass chair for three months, and John Wetton stopped here between Roxy Music and U.K.
+1969.8-1970.05 : David Byron/v, Mick Box/g, Ken Hensley/kgv, Paul Newton/b, Alex Napier/d
+1970.05-1970.12 ~ -Alex Napier +Nigel Olsson/d
+1970.12-1970.8 ~ -Nigel Olsson +Keith Baker/d
+1970.8-1971.85 ~ -Keith Baker +Iain Clark/d
+1971.85-1972.1 ~ -Iain Clark -Paul Newton +Mark Clarke/bv +Lee Kerslake/d
+1972.1-1975.1 ~ -Mark Clarke +Gary Thain/b
+1975.2-1976.65 ~ -Gary Thain +John Wetton/bv
+1976.7-1979.8 : John Lawton/v, Mick Box/g, Ken Hensley/kgv, Trevor Bolder/b, Lee Kerslake/d
+1979.85-1980.4 : John Sloman/vk, Mick Box/g, Ken Hensley/kgv, Trevor Bolder/b, Chris Slade/d
+1980.5-1981.3 ~ -Ken Hensley +Gregg Dechert/k
+1981.3-1983.3 : Peter Goalby/v, Mick Box/g, John Sinclair/k, Bob Daisley/b, Lee Kerslake/d
+1983.4-1985.9 ~ -Bob Daisley +Trevor Bolder/b
+1986.5-1986.7 : Steff Fontaine/v, Mick Box/g, Phil Lanzon/k, Trevor Bolder/b, Lee Kerslake/d
+1986.7-2007.05 ~ -Steff Fontaine +Bernie Shaw/v
+2007.2-2013.4 ~ -Lee Kerslake +Russell Gilbrook/d
+2013.4-now ~ -Trevor Bolder +Dave Rimmer/b
+A 1970 ...Very 'Eavy ...Very 'Umble ; 1971 Salisbury ; 1971 Look at Yourself ; 1972 Demons and Wizards ; 1972 The Magician's Birthday ; 1973 Sweet Freedom ; 1974 Wonderworld ; 1975 Return to Fantasy ; 1976 High and Mighty ; 1977 Firefly ; 1977 Innocent Victim ; 1978 Fallen Angel ; 1980 Conquest ; 1982 Abominog ; 1983 Head First ; 1985 Equator ; 1989 Raging Silence ; 1991 Different World ; 1995 Sea of Light ; 1998 Sonic Origami ; 2008 Wake the Sleeper ; 2011 Into the Wild ; 2014 Outsider ; 2018 Living the Dream ; 2023 Chaos & Colour
+
+## purple | Deep Purple | british | England | 1 | Wrote a concerto for group and orchestra before they wrote Smoke on the Water. Later lineups took in a Dixie Dreg and a member of Colosseum II.
+1968.2-1969.5 : Rod Evans/v, Ritchie Blackmore/g, Jon Lord/k, Nick Simper/b, Ian Paice/d
+1969.5-1973.5 : Ian Gillan/v, Ritchie Blackmore/g, Jon Lord/k, Roger Glover/b, Ian Paice/d
+1973.7-1975.3 : David Coverdale/v, Ritchie Blackmore/g, Jon Lord/k, Glenn Hughes/bv, Ian Paice/d
+1975.45-1976.2 ~ -Ritchie Blackmore +Tommy Bolin/gv
+1984.3-1989.9 : Ian Gillan/v, Ritchie Blackmore/g, Jon Lord/k, Roger Glover/b, Ian Paice/d
+1989.9-1992.6 ~ -Ian Gillan +Joe Lynn Turner/v
+1992.6-1993.85 ~ -Joe Lynn Turner +Ian Gillan/v
+1993.85-1994.5 ~ -Ritchie Blackmore +Joe Satriani/g
+1994.5-2002.2 ~ -Joe Satriani +Steve Morse/g
+2002.2-2022.2 ~ -Jon Lord +Don Airey/k
+2022.3-now ~ -Steve Morse +Simon McBride/g
+A 1968 Shades of Deep Purple ; 1968 The Book of Taliesyn ; 1969 Deep Purple ; 1969 Concerto for Group and Orchestra (live) ; 1970 Deep Purple in Rock ; 1971 Fireball ; 1972 Machine Head ; 1973 Who Do We Think We Are ; 1974 Burn ; 1974 Stormbringer ; 1975 Come Taste the Band ; 1984 Perfect Strangers ; 1987 The House of Blue Light ; 1990 Slaves and Masters ; 1993 The Battle Rages On... ; 1996 Purpendicular ; 1998 Abandon ; 2003 Bananas ; 2005 Rapture of the Deep ; 2013 Now What?! ; 2017 Infinite ; 2020 Whoosh! ; 2021 Turning to Crime ; 2024 =1
+T 2020.2 | Jordan Rudess/k | One show in March 2020 for Don Airey | v
+T 2023.5 | Adam Wakeman/k | One show in 2023 for Don Airey | v
+
+## kingdomcome | Arthur Brown's Kingdom Come | british | England | 1 | After the fire came the drum machine: their third album is often cited as the first rock record made entirely without a drummer.
+1970.7-1972.0 : Arthur Brown/v, Andy Dalby/gv, Julian Paul Brown/e, Michael Harris/k, Desmond Fisher/b, Martin Steer/d
+1972.0-1972.5 : Arthur Brown/v, Andy Dalby/gv, Michael Harris/k, Phil Shutt/b, Martin Steer/d
+1972.7-1974.0 : Arthur Brown/ve, Andy Dalby/gv, Phil Shutt/b, Victor Peraino/k
+A 1971 Galactic Zoo Dossier ; 1972 Kingdom Come ; 1973 Journey ; 1995 Jam (archival)
+
+## mogul | Mogul Thrash | british | England | 1 | James Litherland after Colosseum, with an unknown John Wetton on bass and two future members of the Average White Band on horns.
+1970.2-1971.4 : James Litherland/gv, John Wetton/bv, Michael Rosen/tg, Malcolm Duncan/s, Roger Ball/sk, Bill Harrison/d
+A 1971 Mogul Thrash
+
+## steamhammer | Steamhammer | british | England | 1 | A blues band that grew stranger with each album. Its flautist went to Tangerine Dream and its last bassist had come from Renaissance.
+1968.8-1969.5 : Kieran White/vg, Martin Pugh/g, Martin Quittenton/g, Steve Davy/b, Michael Rushton/d
+1969.5-1970.5 : Kieran White/vg, Martin Pugh/g, Steve Jolliffe/sfk, Steve Davy/b, Mick Bradley/d
+1970.5-1971.2 ~ -Steve Jolliffe
+1971.2-1971.6 ~ -Steve Davy +Louis Cennamo/bc
+1971.6-1972.1 : Martin Pugh/g, Louis Cennamo/bc, Mick Bradley/d
+1972.2-1973.9 : Martin Pugh/g, Louis Cennamo/b, John Lingwood/d, Bruce Michael Paine/vg
+2020.5-now : Martin Pugh/g, Pete Sears/bk, John Lingwood/d, Phil Colombatto/vg
+A 1969 Steamhammer ; 1969 Mk II ; 1970 Mountains ; 1972 Speech ; 2022 Wailing Again
+
+## armageddon | Armageddon | british | England / US | 1 | Keith Relf's last band. One heavy, long-form album before his death in 1976.
+1974.7-1975.8 : Keith Relf/vx, Martin Pugh/g, Louis Cennamo/b, Bobby Caldwell/dv
+A 1975 Armageddon
+
+## cressida | Cressida | british | England | 1 | Two albums of polite, organ-led melancholy for the Vertigo label. The drummer went to Uriah Heep.
+1968.3-1969.4 : Angus Cullen/v, John Heyworth/g, Lol Coker/k, Kevin McCarthy/b, Iain Clark/d
+1969.4-1970.4 ~ -Lol Coker +Peter Jennings/k
+1970.4-1970.8 ~ -John Heyworth +John Culley/g
+2011.5-2013.9 : Angus Cullen/v, Peter Jennings/k, Kevin McCarthy/b, Iain Clark/d, Roger Niven/g
+A 1970 Cressida ; 1971 Asylum
+
+## hillage | Steve Hillage Band | canterbury | England | 1 | Gong's guitarist goes solo and plays to bigger crowds. His rhythm section paired Jethro Tull's old drummer with Camel's next bassist.
+1976.7-1977.15 : Steve Hillage/gv, Miquette Giraudy/kv, Clive Bunker/d, Colin Bass/b, Christian Boulé/g, Basil Brooks/ef, Phil Hodge/k
+1977.4-1977.9 : Steve Hillage/gv, Miquette Giraudy/kv, Joe Blocker/d, Curtis Robertson/b
+1978.1-1979.0 : Steve Hillage/gv, Miquette Giraudy/kv, John McKenzie/b, Andy Anderson/d, Christian Boulé/g
+1979.0-1979.9 ~ -John McKenzie -Christian Boulé +Paul Francis/b +Dave Stewart (guitar)/g
+2006.85-2006.9 : Steve Hillage/gv, Miquette Giraudy/k, Mike Howlett/b
+A 1975 Fish Rising ; 1976 L ; 1977 Motivation Radio ; 1978 Green ; 1979 Live Herald (live) ; 1979 Open ; 1979 Rainbow Dome Musick ; 1982 For To Next ; 1982 And Not Or
+T 2019.4-2019.95 | Kavus Torabi/g, Fabio Golfetti/g, Dave Sturt/b, Ian East/s, Cheb Nettles/d | Gong doubled as his backing band for UK shows
+
+## triumvirat | Triumvirat | europe | Germany | 4 | Cologne's answer to ELP. Singer Barry Palmer later worked with Mike Oldfield.
+1969.9-1971.0 : Jürgen Fritz/k, Werner Frangenberg/bv, Hans Bathelt/dw
+1971.0-1973.3 ~ -Werner Frangenberg +Hans Pape/bv
+1973.3-1975.6 ~ -Hans Pape +Helmut Köllen/bgv
+1975.8-1976.9 : Jürgen Fritz/k, Barry Palmer/v, Werner Frangenberg/bv, Hans Bathelt/d
+1977.0-1977.9 : Jürgen Fritz/k, Barry Palmer/v, Dieter Petereit/b, Curt Cress/d
+1978.0-1978.9 : Jürgen Fritz/k, Barry Palmer/v, David Hanselmann/v, Werner Kopal/b
+1979.5-1980.5 : Jürgen Fritz/k, Arno Steffen/v
+A 1972 Mediterranean Tales ; 1974 Illusions on a Double Dimple ; 1975 Spartacus ; 1976 Old Loves Die Hard ; 1977 Pompeii ; 1978 À la Carte ; 1980 Russian Roulette
+
+## grobschnitt | Grobschnitt | europe | Germany | 4 | Three-hour shows with fireworks, sketches and one endlessly expanding piece called Solar Music.
+1970.8-1972.4 : Eroc/de, Felix/d, Lupo/g, Wildschwein/vgs, Quecksilber/k, Bernhard Uhlemann/bf
+1972.4-1975.5 ~ -Quecksilber -Felix +Mist/k
+1975.5-1979.9 ~ -Bernhard Uhlemann +Hunter/b
+1980.0-1982.0 ~ -Hunter +Milla Kapolke/b +Toni Moff Mollo/v
+1982.0-1983.0 ~ -Mist +Jürgen Cramer/k
+1983.0-1985.0 ~ -Eroc +Peter Jureit/d
+1985.0-1989.9 : Lupo/g, Wildschwein/vg, Admiral Top Sahne/d, Milla Kapolke/b, Toni Moff Mollo/v
+2006.5-2012.9 : Wildschwein/vg, Admiral Top Sahne/d, Milla Kapolke/b, Toni Moff Mollo/v, Stefan Danielak Jr./g
+2019.2-now : Lupo/g, Wildschwein/vg, Stefan Danielak Jr./g
+A 1972 Grobschnitt ; 1974 Ballermann ; 1975 Jumbo ; 1977 Rockpommel's Land ; 1978 Solar Music – Live (live) ; 1979 Merry-Go-Round ; 1981 Illegal ; 1982 Razzia ; 1984 Kinder und Narren ; 1987 Fantasten ; 2022 Acoustic Album
+
+## galahad | Galahad | neo | England | 4 | Dorset stalwarts who added techno and metal to the neo-prog recipe. Several members filled out the reunited Twelfth Night.
+1985.5-1987.8 : Stuart Nicholson/v, Roy Keyworth/g, Paddy O'Callaghan/d, Paul Watts/b
+1987.8-1989.5 : Stuart Nicholson/v, Roy Keyworth/g, Spencer Luckman/d, Paul Watts/b
+1989.5-1992.0 : Stuart Nicholson/v, Roy Keyworth/g, Spencer Luckman/d, Tim Ashton/b, Mark Andrews/k
+1992.0-1997.5 : Stuart Nicholson/v, Roy Keyworth/g, Spencer Luckman/d, Neil Pepper/b, Karl Garrett/k
+1997.5-2002.0 ~ -Karl Garrett +Dean Baker/k
+2002.0-2004.5 ~ -Neil Pepper +Peter Wallbridge/b
+2004.5-2005.5 ~ -Peter Wallbridge +Mike Kneller/b
+2005.5-2009.5 ~ -Mike Kneller +Lee Abraham/b
+2009.5-2011.7 ~ -Lee Abraham +Neil Pepper/b
+2012.0-2014.0 ~ -Neil Pepper +Mark Spencer/bg
+2014.0-2017.2 ~ -Mark Spencer +Tim Ashton/b
+2017.2-2018.0 : Stuart Nicholson/v, Lee Abraham/g, Spencer Luckman/d, Dean Baker/k, Tim Ashton/b
+2018.0-now ~ -Tim Ashton +Mark Spencer/bv
+A 1991 Nothing Is Written ; 1995 Sleepers ; 1998 Following Ghosts ; 2002 Year Zero ; 2007 Empires Never Last ; 2012 Battle Scars ; 2012 Beyond the Realms of Euphoria ; 2018 Seas of Change ; 2022 The Last Great Adventurer ; 2023 The Long Goodbye ; 1993 In a Moment of Complete Madness ; 2017 Quiet Storms
+
+## echolyn | Echolyn | modern | US | 4 | Pennsylvania band that signed to Sony in 1995, lasted one album there, and kept making records on its own terms.
+1989.5-1991.3 : Brett Kull/gv, Ray Weston/v, Chris Buzby/kv, Paul Ramsey/d, Jesse Reyes/b
+1991.3-1995.9 ~ -Jesse Reyes +Tom Hyatt/b
+2000.0-2001.5 : Brett Kull/gv, Ray Weston/bv, Chris Buzby/kv, Paul Ramsey/d, Jordan Perlson/d
+2001.5-2003.7 ~ -Jordan Perlson +Jordan Perlson/d*
+2003.8-2023.0 : Brett Kull/gv, Ray Weston/bv, Chris Buzby/kv, Paul Ramsey/d, Tom Hyatt/b
+2024.0-now : Brett Kull/gv, Ray Weston/bv, Chris Buzby/kv, Jordan Perlson/d*
+A 1991 Echolyn ; 1992 Suffocating the Bloom ; 1995 As the World ; 2000 Cowboy Poems Free ; 2002 Mei ; 2005 The End Is Beautiful ; 2012 Echolyn ; 2015 I Heard You Listening ; 2025 TimeSilentRadio II ; 2025 TimeSilentRadio vii
+
+## marsvolta | The Mars Volta | modern | US | 4 | Two members of At the Drive-In who put Fripp-style guitar, salsa and free jazz into hardcore punk.
+2001.2-2001.6 : Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Ikey Owens/k, Jeremy Ward/e, Eva Gardner/b, Blake Fleming/d
+2001.6-2002.5 ~ -Blake Fleming +Jon Theodore/d
+2002.5-2003.4 ~ -Eva Gardner +Jason Lader/b
+2003.4-2005.0 ~ -Jason Lader -Jeremy Ward +Juan Alderete/b +Marcel Rodríguez-López/p
+2005.0-2006.55 ~ +Adrián Terrazas-González/sfp +Paul Hinojos/ge
+2006.55-2006.8 ~ -Jon Theodore +Blake Fleming/d
+2006.8-2009.8 ~ -Blake Fleming +Thomas Pridgen/d
+2009.85-2010.8 : Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Ikey Owens/k, Juan Alderete/b, Marcel Rodríguez-López/pk, Dave Elitch/d
+2010.9-2012.9 : Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Juan Alderete/b, Marcel Rodríguez-López/k, Deantoni Parks/d
+2019.5-2021.9 : Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Eva Gardner/b, Marcel Rodríguez-López/kp, Willy Rodriguez/d
+2022.4-now : Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Eva Gardner/b, Marcel Rodríguez-López/kp, Leo Genovese/ks, Linda-Philomène Tsoungui/d
+A 2003 De-Loused in the Comatorium ; 2005 Frances the Mute ; 2006 Amputechture ; 2008 The Bedlam in Goliath ; 2009 Octahedron ; 2012 Noctourniquet ; 2022 The Mars Volta ; 2025 Lucro Sucio; Los Ojos del Vacio ; 2023 Que Dios te maldiga mi corazón
+
+## queensryche | Queensrÿche | modern | US | 4 | Operation: Mindcrime, a rock opera with a plot and a body count, set the terms for prog metal.
+1982.5-1997.8 : Geoff Tate/vks, Chris DeGarmo/gk, Michael Wilton/g, Eddie Jackson/b, Scott Rockenfield/d
+1998.0-2002.4 ~ -Chris DeGarmo +Kelly Gray/g
+2002.5-2009.1 ~ -Kelly Gray +Mike Stone/g
+2009.1-2012.4 ~ -Mike Stone +Parker Lundgren/g
+2012.5-2017.2 ~ -Geoff Tate +Todd La Torre/v
+2017.2-2021.5 : Todd La Torre/vd, Michael Wilton/g, Eddie Jackson/b, Parker Lundgren/g, Casey Grillo/d*
+2021.5-now : Todd La Torre/v, Michael Wilton/g, Eddie Jackson/b, Mike Stone/g, Casey Grillo/d
+A 1984 The Warning ; 1986 Rage for Order ; 1988 Operation: Mindcrime ; 1990 Empire ; 1994 Promised Land ; 1997 Hear in the Now Frontier ; 1999 Q2K ; 2003 Tribe ; 2006 Operation: Mindcrime II ; 2009 American Soldier ; 2011 Dedicated to Chaos ; 2013 Queensrÿche ; 2015 Condition Hüman ; 2019 The Verdict ; 2022 Digital Noise Alliance ; 2007 Take Cover
+
+## ozric | Ozric Tentacles | modern | England | 4 | Kept Gong and Hawkwind's flame lit on the free-festival circuit through the eighties, then took it into rave culture. Gong's Steve Hillage and Miquette Giraudy guested in 2004.
+1983.5-1985.0 : Ed Wynne/gk, Roly Wynne/b, Joie Hinton/k, Nick Van Gelder/d, Gavin Griffiths/g, Tom Brooks/k
+1985.0-1989.0 : Ed Wynne/gk, Roly Wynne/b, Joie Hinton/k, Nick Van Gelder/d, John Egan/f, Paul Hankin/p
+1989.0-1992.0 : Ed Wynne/gk, Roly Wynne/b, Joie Hinton/k, Merv Pepler/d, John Egan/f
+1992.0-1994.0 ~ -Roly Wynne +Zia Geelani/b
+1994.0-2001.0 : Ed Wynne/gk, Zia Geelani/b, Seaweed/k, Rad Prince/d, John Egan/f
+2001.0-2004.5 ~ -Rad Prince +Schoo Fisher/dp
+2004.5-2009.0 : Ed Wynne/gk, Brandi Wynne/bk, Oliver Seagle/d
+2009.0-2012.5 ~ +Silas Neptune/k
+2012.5-2020.0 ~ -Oliver Seagle +Balázs Szende/d
+2020.0-2023.4 ~ -Balázs Szende +Tim Wallander/d +Saskia Maxwell/f
+2023.4-2024.5 : Ed Wynne/gk, Silas Neptune/k, Vinny Shillito/b, Saskia Maxwell/f
+2024.5-now : Ed Wynne/gk, Silas Neptune/k, Corey Wallace/b, Pat Garvey/d, Paul Hankin/p, Saskia Maxwell/f
+A 1989 Pungent Effulgent ; 1990 Erpland ; 1991 Strangeitude ; 1993 Jurassic Shift ; 1994 Arborescence ; 1995 Become the Other ; 1997 Curious Corn ; 1999 Waterfall Cities ; 2000 The Hidden Step ; 2004 Spirals in Hyperspace ; 2006 The Floor's Too Far Away ; 2009 The YumYum Tree ; 2011 Paper Monkeys ; 2015 Technicians of the Sacred ; 2020 Space for the Earth ; 2023 Lotus Unfolding ; 2026 Harmonic Mind
+
+## anekdoten | Anekdoten | modern | Sweden | 4 | Began as a King Crimson covers band, and brought back the Mellotron at its most ominous. The same four people since 1991.
+1991.6-now : Nicklas Barker/gvk, Jan Erik Liljeström/bv, Peter Nordins/d, Anna Sofi Dahlberg/ckv
+A 1993 Vemod ; 1995 Nucleus ; 1999 From Within ; 2003 Gravity ; 2007 A Time of Day ; 2015 Until All the Ghosts Are Gone
+T 2015.55-2017.0 | Marty Willson-Piper/gp | Touring guitarist, formerly of The Church
+
