@@ -36,6 +36,9 @@ for t,w in(('congas on "Late Song"',True),('congas on "Real Song"',False),('cong
   ok(compare.reissue('Zebedee Quillfeather',dict(text='* Zebedee Quillfeather – '+t,bonus=(['late song'],6)))==w,'bonus-track rule: '+t)
 W='{{Track listing\n| title1 = Real Song\n}}\n===Bonus tracks===\n{{Track listing\n| title2 = Late Song\n| title3 = Real Song\n}}\n==Personnel=='
 ok(fetch.bonus(W)==(['late song'],1),f'bonus titles are read from the page: {fetch.bonus(W)}')
+calls=[]; real=fetch.api
+def fake(lang,**q): calls.append(q); return dict(batchcomplete=len(calls)>1,query=dict(pages=[dict(title=f'P{len(calls)}',revisions=[1])]),**{'continue':dict(gsroffset=6)})
+fetch.api=fake; ok(len(fetch.query('en'))==2 and len(calls)==2,'a search stops after its first batch of results'); fetch.api=real
 R=lambda t:readers.parse(t,1,'abc')
 ok(R('A01 | PERSON | X Y | g | guitar\nA01 | END | 1\nPACKET-CHECK: abc')=={1:[dict(name='X Y',roles='g',quote='guitar')]},'a clean reply parses')
 ok(R('A01 | PERSON | X Y | g | guitar\nA01 | END | 2\nPACKET-CHECK: abc')=={},'a cut-off reply is dropped')

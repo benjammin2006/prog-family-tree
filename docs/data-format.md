@@ -54,6 +54,19 @@ Title or its opening words | recording date | changes | v
 5. Add a row to `data/credit-sources.csv`: band id, year, the album's full title as the tool prints it, result, link, date, and a short note.
 6. Rebuild, then run `python3 tools/next_albums.py check` and `python3 tests/test_page.py`.
 
+### Albums in the review queue
+
+`next_albums.py` lists these first. Two AI readers have already read the page it links to, and the `why` line says what they couldn't settle. Settle only that, then log the album as in steps 3 to 6.
+
+- **Same person?** Open the musician's page, or another source that names both bands. If it's the same person, use the map's spelling, which makes a link. If not, or if you can't tell, add a short note in brackets, as in `Rob Townsend (sax)`.
+- **On the map but not credited:** look for a second source, such as liner notes. Remove the name only if the sources agree they didn't play. Pages can be incomplete.
+- **In the band at another time, or only on bonus tracks:** add them only if they played on the original album.
+- **Different role:** keep the map's role if it's another word for the same thing.
+- **Readers disagree, or a name isn't on the page:** open the page and decide from its text.
+- **No page or no recording date:** search for another source.
+
+The names both readers found have been checked against the page, so they don't need checking again. The build takes an album out of the queue once it's logged.
+
 | Result | Meaning | Mark `v`? |
 |---|---|---|
 | `ok` | The entry already matched the page | Yes |

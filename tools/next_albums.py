@@ -4,6 +4,8 @@
   python3 tools/next_albums.py check  confirm data/credit-sources.csv agrees with the data
 
 Run python3 src/build.py first. Albums already in data/credit-sources.csv are skipped.
+While data/review-queue.json has albums in it, only those are listed, with what the readers found.
+The rest are left for tools/verify/run.py.
 """
 import csv,json,os,sys
 from album_performers import perf,ROOT
@@ -29,6 +31,10 @@ if sys.argv[1:]==['check']:
 todo=in_order([z for z in albums if key(*z) not in done])
 n=int(sys.argv[1]) if len(sys.argv)>1 else 80
 print(len(todo),'albums left to look up')
+Q={(q['band'],q['year'],q['album']):q for q in (json.load(open('data/review-queue.json',encoding='utf8')) if os.path.exists('data/review-queue.json') else [])}
+if any(k in Q and k not in done for k in (key(*z) for z in albums)):
+  todo=[z for z in albums if key(*z) in Q and key(*z) not in done]
+  print(len(todo),'of them are in the review queue. Do these now, as docs/data-format.md describes under "Albums in the review queue".')
 for b,a in todo[:n]:
   p=perf(b,a)
   if p is None:
@@ -36,3 +42,9 @@ for b,a in todo[:n]:
     p=[(m[0],m[1]) for m in l['m']]; tag=' NO ENTRY YET, lineup only'
   else: tag=''
   print(f"{b['id']} | {b['n']} | {a[0]} | {a[1]}{tag} | "+', '.join('/'.join(x) for x in p))
+  q=Q.get(key(b,a))
+  if q:
+    print('   why: '+'; '.join(q['why']))
+    if q.get('permalink'): print('   page: '+q['permalink'])
+    if q.get('recorded'): print('   recorded: '+q['recorded'])
+    if q.get('people'): print('   both readers found: '+', '.join(f"{n}/{r} ({q['quotes'].get(n,'')})" for n,r in q['people'].items()))

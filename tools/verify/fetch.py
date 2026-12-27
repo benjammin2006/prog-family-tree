@@ -106,7 +106,8 @@ def query(lang,**q):
     d=api(lang,**q,**more)
     for p in d.get('query',{}).get('pages',[]):
       if p.get('revisions'): P[p['title']]=p
-    if 'continue' not in d: return list(P.values())
+    # batchcomplete means these pages are whole; going on would fetch more search results
+    if d.get('batchcomplete') or 'continue' not in d: return list(P.values())
     more=d['continue']
 def run(todo):
   """Guess page titles for 15 albums per request, then search one by one for the rest."""

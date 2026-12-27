@@ -32,7 +32,7 @@ An album is settled only if both readers list the same people and every name and
 
 ## Clearing the queue
 
-Each item in `data/review-queue.json` says why it's there. It usually includes the page link, what the readers found, their quotes and the current entry. Settle it as described in [data-format.md](data-format.md#checking-an-album), add its row to `data/credit-sources.csv`, and delete it from the queue. `python3 tools/next_albums.py check` fails if an album is in both places.
+Each item in `data/review-queue.json` says why it's there. It usually includes the page link, what the readers found, their quotes and the current entry. `python3 tools/next_albums.py 80` prints the queue, and [data-format.md](data-format.md#albums-in-the-review-queue) says how to settle each kind. The build removes an album from the queue once it has a row in `data/credit-sources.csv`.
 
 ## Running it
 

@@ -154,6 +154,13 @@ for ln in open('data/left-out.txt',encoding='utf8'):
   q=[x.strip() for x in ln.split('|')]; LEFT.append([q[0],q[1],q[2],int(q[3]),q[4]])
 import credits
 credits.run(bands,NOW)
+# an album leaves the review queue once it has a row in credit-sources.csv
+if os.path.exists('data/review-queue.json'):
+  import csv
+  with open('data/credit-sources.csv',encoding='utf8',newline='') as h: logged={(r['band'],r['year'],r['album']) for r in csv.DictReader(h)}
+  q=json.load(open('data/review-queue.json',encoding='utf8')); left=[x for x in q if (x['band'],x['year'],x['album']) not in logged]
+  if len(left)<len(q):
+    with open('data/review-queue.json','w',encoding='utf8') as h: json.dump(left,h,ensure_ascii=False,indent=1)
 print(collections.Counter(b['why'] for b in bands),collections.Counter(b['ok'] for b in bands),[ (s,sum(b['ok']==0 for b in bands if b['s']==s),sum(b['s']==s for b in bands)) for s in SC])
 os.makedirs('build',exist_ok=True)
 json.dump(dict(rows=rows,bands=bands,left=LEFT),open('build/data.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
