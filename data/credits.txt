@@ -558,3 +558,15 @@ One Size|74.7|+James Youmans/b +Johnny Guitar Watson/v +Captain Beefheart/x|v
 Leftoverture|75.97||v
 >kansas
 Point|77.45||v
+>jeffbeck
+Truth|68.38|+John Paul Jones/bk +Nicky Hopkins/k +Keith Moon/dp +Jimmy Page/g|v
+Blow by Blow|74.8||v
+Wired|76.1|+Richard Bailey/d +Ed Greene/d|v
+Jeff Beck with the Jan Hammer Group Live|76.66||v
+There & Back|80.2|=Jeff Beck/g, Jan Hammer/kbd, Tony Hymas/k, Simon Phillips/d, Mo Foster/b|v
+Flash|85.0|=Jeff Beck/gv, Jimmy Hall/v, Rod Stewart/v, Karen Lawrence/v, Jan Hammer/k, Tony Hymas/k, Duane Hitchings/k, Robert Sabino/k, Carmine Appice/d, Jimmy Bralower/d, Barry DeSouza/d, Tony Thunder Smith/d, Jay Burnett/p, Doug Wimbish/b, Tina B/v, Curtis King/v, David Simms/v, Frank Simms/v, George Simms/v, David Spinner/v|v
+Jeff Beck's Guitar Shop|89.3||v
+Who Else!|98.8|+Mark Johns/g +Jan Hammer/kd +Simon Wallace/k +Manu Katché/dp +Pino Palladino/b +Bob Loveday/n +Clive Bell/f|v
+Emotion & Commotion|109.8|=Jeff Beck/g, Joss Stone/v, Imelda May/v, Olivia Safe/v, Jason Rebello/k, Pete Murray/k, Vinnie Colaiuta/dp, Clive Deamer/d, Earl Harvin/d, Alessia Mattalia/d, Luís Jardim/p, Chris Bruce/b, Pino Palladino/b, Tal Wilkenfeld/b|v
+Loud Hailer|116.2|=Jeff Beck/g, Carmen Vandenberg/g, Rosie Bones/v, Davide Sollazzi/d, Giovanni Pallotti/b|v
+18|121.9|=Jeff Beck/gbd, Johnny Depp/vgbdpk, Vinnie Colaiuta/d, Rhonda Smith/b, Pino Palladino/b, Robert Stevenson/k, Tommy Henriksen/k, Ben Thomas/k, James Pearson/k, Jason Rebello/k, Vanessa Freebairn-Smith/c, Olivia Safe/v|v

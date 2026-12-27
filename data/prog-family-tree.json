@@ -76524,6 +76524,1329 @@
      "note": "Touring guitarist, formerly of The Church"
     }
    ]
+  },
+  {
+   "id": "jeffbeck",
+   "name": "Jeff Beck",
+   "scene": "british",
+   "country": "England",
+   "status": "albums checked, dated lineups unconfirmed",
+   "summary": "Led bands that had Rod Stewart, Jan Hammer and Terry Bozzio in them. More fusion than prog. Anika Nilles, his last drummer, went on to Rush.",
+   "lineups": [
+    {
+     "start": 1967.3,
+     "end": 1967.6,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ronnie Wood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Aynsley Dunbar",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1967.6,
+     "end": 1969.1,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ronnie Wood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Micky Waller",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1969.1,
+     "end": 1969.35,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ronnie Wood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tony Newman",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1969.35,
+     "end": 1969.55,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ronnie Wood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tony Newman",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Nicky Hopkins",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1970.3,
+     "end": 1971.4,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Alex Ligertwood",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Clive Chaman",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Cozy Powell",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1971.4,
+     "end": 1972.55,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Clive Chaman",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Cozy Powell",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Bobby Tench",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1972.6,
+     "end": 1974.3,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tim Bogert",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Carmine Appice",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1974.75,
+     "end": 1975.25,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Phil Chen",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Richard Bailey",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1975.25,
+     "end": 1975.6,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Wilbur Bascomb",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Bernard Purdie",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1975.8,
+     "end": 1976.3,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Wilbur Bascomb",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "drums"
+       ],
+       "touring_or_session": true
+      },
+      {
+       "name": "Narada Michael Walden",
+       "roles": [
+        "drums",
+        "keyboards"
+       ],
+       "touring_or_session": true
+      }
+     ]
+    },
+    {
+     "start": 1976.35,
+     "end": 1977.15,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "bass"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Steve Kindler",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Fernando Saunders",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Thunder Smith",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1978.85,
+     "end": 1978.95,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Stanley Clarke",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1980.4,
+     "end": 1981.0,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Mo Foster",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1989.2,
+     "end": 1989.9,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Terry Bozzio",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1998.6,
+     "end": 1999.9,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jennifer Batten",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Randy Hope-Taylor",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Steve Alexander",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2007.5,
+     "end": 2009.95,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jason Rebello",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tal Wilkenfeld",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2010.1,
+     "end": 2010.95,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jason Rebello",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Narada Michael Walden",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2022.4,
+     "end": 2022.88,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Robert Stevenson",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Anika Nilles",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    }
+   ],
+   "albums": [
+    {
+     "title": "Truth",
+     "year": 1968,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ronnie Wood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Micky Waller",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John Paul Jones",
+       "roles": [
+        "bass",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nicky Hopkins",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Keith Moon",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jimmy Page",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Beck-Ola",
+     "year": 1969,
+     "type": "studio"
+    },
+    {
+     "title": "Rough and Ready",
+     "year": 1971,
+     "type": "studio"
+    },
+    {
+     "title": "Jeff Beck Group",
+     "year": 1972,
+     "type": "studio"
+    },
+    {
+     "title": "Beck, Bogert & Appice",
+     "year": 1973,
+     "type": "studio"
+    },
+    {
+     "title": "Blow by Blow",
+     "year": 1975,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Phil Chen",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Richard Bailey",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Wired",
+     "year": 1976,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Middleton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Wilbur Bascomb",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "drums"
+       ],
+       "touring_or_session": true
+      },
+      {
+       "name": "Narada Michael Walden",
+       "roles": [
+        "drums",
+        "keyboards"
+       ],
+       "touring_or_session": true
+      },
+      {
+       "name": "Richard Bailey",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ed Greene",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Jeff Beck with the Jan Hammer Group Live",
+     "year": 1977,
+     "type": "live",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "bass"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Steve Kindler",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Fernando Saunders",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Thunder Smith",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "There & Back",
+     "year": 1980,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "bass",
+        "drums"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mo Foster",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Flash",
+     "year": 1985,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Stewart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Karen Lawrence",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Duane Hitchings",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Robert Sabino",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Carmine Appice",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jimmy Bralower",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Barry DeSouza",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Tony Thunder Smith",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jay Burnett",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Doug Wimbish",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tina B",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Curtis King",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "David Simms",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Frank Simms",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "George Simms",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "David Spinner",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Jeff Beck's Guitar Shop",
+     "year": 1989,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Terry Bozzio",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Who Else!",
+     "year": 1999,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jennifer Batten",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Randy Hope-Taylor",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Steve Alexander",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mark Johns",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards",
+        "drums"
+       ]
+      },
+      {
+       "name": "Simon Wallace",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Manu Katché",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Pino Palladino",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Bob Loveday",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Clive Bell",
+       "roles": [
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "You Had It Coming",
+     "year": 2001,
+     "type": "studio"
+    },
+    {
+     "title": "Jeff",
+     "year": 2003,
+     "type": "studio"
+    },
+    {
+     "title": "Emotion & Commotion",
+     "year": 2010,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Joss Stone",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Imelda May",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Olivia Safe",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jason Rebello",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Pete Murray",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Clive Deamer",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Earl Harvin",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Alessia Mattalia",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Luís Jardim",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Chris Bruce",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Pino Palladino",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tal Wilkenfeld",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "Loud Hailer",
+     "year": 2016,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Carmen Vandenberg",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rosie Bones",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Davide Sollazzi",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Giovanni Pallotti",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
+    },
+    {
+     "title": "18",
+     "year": 2022,
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar",
+        "bass",
+        "drums"
+       ]
+      },
+      {
+       "name": "Johnny Depp",
+       "roles": [
+        "vocals",
+        "guitar",
+        "bass",
+        "drums",
+        "percussion",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Pino Palladino",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Robert Stevenson",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tommy Henriksen",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ben Thomas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "James Pearson",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jason Rebello",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Vanessa Freebairn-Smith",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Olivia Safe",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
+    }
+   ],
+   "tours": [
+    {
+     "start": 2009.1,
+     "end": 2009.1,
+     "players": [
+      {
+       "name": "David Sancious",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "note": "Japanese tour, February 2009"
+    }
+   ]
   }
  ]
 }

@@ -255,7 +255,7 @@ const blink=b=>`<button data-b="${b.id}" style="text-decoration:underline;font-w
 function home(){sel=null;hash('');const n=B.length,m=n-seen.size,alone=B.filter(b=>!wide.has(b));
  put(`<h2>${seen.size} of these ${n} bands are one tree</h2><p>Follow the musicians and nearly all of prog joins up. Tap any bead to see who was in the band, or a record to see who played on it.</p>
  <button class="act" data-link>Link two bands</button>
- <h3>Guests join ${gained.length} more</h3><p>Count album guests and tour stand-ins and ${list(gained.map(blink))} come in too. Rush get in twice: Alex Lifeson's solo on a Porcupine Tree album, and a 1990 benefit where Rush and Kansas borrowed each other's players.</p>
+ <h3>Guests join ${gained.length} more</h3><p>Count album guests and tour stand-ins and ${list(gained.map(blink))} come in too. Even bands already in the tree have links like this: at a 1990 benefit, Rush and Kansas borrowed each other's players.</p>
  <h3>The great connectors</h3><p class="meta">Players who were in the most bands. Tap one to light up their route.</p>${stars.slice(0,14).map(p=>`<button class="row" data-p="${esc(p.n)}"><span class="nm">${esc(p.n)}</span><span class="end">${p.bs.length} bands</span></button>`).join('')}
  <h3>Still standing apart</h3><p>${alone.length} bands have no route to the main tree, not even through a guest or a tour: ${list(alone.map(blink))}.</p>
  <h3>Reading the map</h3><p>Each ribbon is a band, and each bead along it is one lineup: thicker beads mean more members. Small records mark albums by year. Curved lines are musicians moving on, and dotted white lines are album guests and tour stand-ins. Dashed stretches are breaks.</p>
@@ -268,7 +268,7 @@ function rubric(){sel=null;hash('rubric');const c=k=>B.filter(b=>b.why===k),near
  <h3>The five ways in</h3>
  <p><b>Branch (${c('branch').length}):</b> three or more prog points and at least one shared player.</p>
  <p><b>Connector (${c('connector').length}):</b> only two prog points, but at least two shared players. ${list(near.slice(0,3).map(blink))} share the most.</p>
- <p><b>Own tree (${c('tree').length}):</b> three or more prog points, few or no shared players, and at least two stand-alone points. ${blink(BY.rush)} scores four of four. Small clusters that only link to each other are judged this way too.</p>
+ <p><b>Own tree (${c('tree').length}):</b> three or more prog points, few or no shared players, and at least two stand-alone points. ${blink(BY.floyd)} scores four of four. Small clusters that only link to each other are judged this way too.</p>
  <p><b>Cult landmark (${c('cult').length}):</b> four or more prog points and one landmark album, even with nobody shared and a short career. ${list(c('cult').map(blink))} are here on those terms.</p>
  <p><b>Root (${c('root').length}):</b> hardly prog at all, but four or more members went on to other bands here. Only ${list(c('root').map(blink))} qualifies.</p>
  <h3>Considered and left out</h3>${D.left.map(l=>`<details><summary style="font-size:18px;margin-top:0">${esc(l[0])}</summary>${tests(l[1])}<p>${esc(l[4])}</p></details>`).join('')}

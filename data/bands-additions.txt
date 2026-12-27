@@ -223,3 +223,24 @@ A 1989 Pungent Effulgent ; 1990 Erpland ; 1991 Strangeitude ; 1993 Jurassic Shif
 A 1993 Vemod ; 1995 Nucleus ; 1999 From Within ; 2003 Gravity ; 2007 A Time of Day ; 2015 Until All the Ghosts Are Gone
 T 2015.55-2017.0 | Marty Willson-Piper/gp | Touring guitarist, formerly of The Church
 
+## jeffbeck | Jeff Beck | british | England | 2 | Led bands that had Rod Stewart, Jan Hammer and Terry Bozzio in them. More fusion than prog. Anika Nilles, his last drummer, went on to Rush.
+1967.3-1967.6 : Jeff Beck/gv, Rod Stewart/v, Ronnie Wood/b, Aynsley Dunbar/d
+1967.6-1969.1 ~ -Aynsley Dunbar +Micky Waller/d
+1969.1-1969.35 ~ -Micky Waller +Tony Newman/d
+1969.35-1969.55 ~ +Nicky Hopkins/k
+1970.3-1971.4 : Jeff Beck/g, Alex Ligertwood/v, Max Middleton/k, Clive Chaman/b, Cozy Powell/d
+1971.4-1972.55 ~ -Alex Ligertwood +Bobby Tench/vg
+1972.6-1974.3 : Jeff Beck/gv, Tim Bogert/bv, Carmine Appice/dv
+1974.75-1975.25 : Jeff Beck/g, Max Middleton/k, Phil Chen/b, Richard Bailey/dp
+1975.25-1975.6 : Jeff Beck/g, Max Middleton/k, Wilbur Bascomb/b, Bernard Purdie/d
+1975.8-1976.3 : Jeff Beck/g, Max Middleton/k, Wilbur Bascomb/b, Jan Hammer/kd*, Narada Michael Walden/dk*
+1976.35-1977.15 : Jeff Beck/gb, Jan Hammer/kv, Steve Kindler/n, Fernando Saunders/bv, Tony Thunder Smith/dv
+1978.85-1978.95 : Jeff Beck/g, Tony Hymas/k, Stanley Clarke/b, Simon Phillips/d
+1980.4-1981.0 : Jeff Beck/g, Tony Hymas/k, Mo Foster/b, Simon Phillips/d
+1989.2-1989.9 : Jeff Beck/g, Tony Hymas/k, Terry Bozzio/dp
+1998.6-1999.9 : Jeff Beck/g, Jennifer Batten/g, Tony Hymas/k, Randy Hope-Taylor/b, Steve Alexander/d
+2007.5-2009.95 : Jeff Beck/g, Jason Rebello/k, Tal Wilkenfeld/b, Vinnie Colaiuta/d
+2010.1-2010.95 : Jeff Beck/g, Jason Rebello/k, Rhonda Smith/b, Narada Michael Walden/d
+2022.4-2022.88 : Jeff Beck/g, Robert Stevenson/k, Rhonda Smith/b, Anika Nilles/d
+A 1968 Truth ; 1969 Beck-Ola ; 1971 Rough and Ready ; 1972 Jeff Beck Group ; 1973 Beck, Bogert & Appice ; 1975 Blow by Blow ; 1976 Wired ; 1977 Jeff Beck with the Jan Hammer Group Live (live) ; 1980 There & Back ; 1985 Flash ; 1989 Jeff Beck's Guitar Shop ; 1999 Who Else! ; 2001 You Had It Coming ; 2003 Jeff ; 2010 Emotion & Commotion ; 2016 Loud Hailer ; 2022 18
+T 2009.1 | David Sancious/k | Japanese tour, February 2009

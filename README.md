@@ -4,7 +4,7 @@
 
 An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them.
 
-The map puts 178 bands on one timeline, from 1964 to now. Tap a band to see each lineup and its albums, tap an album to see who played on it, or pick two bands to find the shortest chain of musicians between them. Album guests and tour stand-ins count too.
+The map puts 179 bands on one timeline, from 1964 to now. Tap a band to see each lineup and its albums, tap an album to see who played on it, or pick two bands to find the shortest chain of musicians between them. Album guests and tour stand-ins count too.
 
 It covers British prog, the Canterbury scene, continental Europe, Italy, North America, neo-prog and modern prog. Bands get in by a rubric that asks how prog the music is, how connected the players are, and whether the band merits its own tree. The rubric is explained on the page.
 
@@ -15,10 +15,10 @@ The data was drafted with AI (Claude), then checked with AI against published so
 <!-- counts -->
 | What | Checked against a published source | Total |
 |---|---|---|
-| Band lineups | 91 | 178 |
-| Performer credits | 56 albums | 449 albums that have credits |
+| Band lineups | 91 | 179 |
+| Performer credits | 67 albums | 460 albums that have credits |
 
-Another 1,197 albums are listed without performer credits.
+Another 1,203 albums are listed without performer credits.
 <!-- /counts -->
 
 Each band and album page shows its own status. Dates are to the nearest few months.
