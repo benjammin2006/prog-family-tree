@@ -7,6 +7,7 @@ Run python3 src/build.py first. Albums already in data/credit-sources.csv are sk
 """
 import csv,json,os,sys
 from album_performers import perf,ROOT
+from next_albums_order import in_order
 os.chdir(ROOT)
 bands=json.load(open('build/data.json',encoding='utf8'))['bands']; by={b['id']:b for b in bands}
 log=list(csv.DictReader(open('data/credit-sources.csv',encoding='utf8',newline='')))
@@ -20,16 +21,12 @@ if sys.argv[1:]==['check']:
   bad+=[f'more than one row: {k}' for k in done if sum((r['band'],r['year'],r['album'])==k for r in log)>1]
   bad+=[f'marked checked but no source row: {k}' for k in marked-good]+[f'source row but not marked checked: {k}' for k in good-marked]
   bad+=[f'unknown result: {r}' for r in done.values() if r not in('ok','corrected','conflict','not_found')]
+  if os.path.exists('data/review-queue.json'):
+    Q=[(q['band'],q['year'],q['album']) for q in json.load(open('data/review-queue.json',encoding='utf8'))]
+    bad+=[f'in the review queue but already logged: {k}' for k in Q if k in done]+[f'queued, but not an album on the map: {k}' for k in Q if k not in known]+[f'queued twice: {k}' for k in set(Q) if Q.count(k)>1]
   bad+=[f'no link: {r["band"]} {r["album"]}' for r in log if r['result']!='not_found' and not r['source']]
   print('\n'.join(bad) if bad else f'{len(done)} rows agree with the data'); sys.exit(bool(bad))
-first=[('yes','The Yes Album'),('yes','90125'),('genesis','Foxtrot'),('genesis','A Trick'),('floyd','Wish'),('floyd','The Wall'),('porcupine','In Abs'),('dreamtheater','Images'),('dreamtheater','Metropolis'),('banco','Darwin'),('magma','Mëk')]
-order=['british','canterbury','europe','italy','america','neo','modern']
-def rank(z):
-  b,a=z
-  for i,(x,t) in enumerate(first):
-    if b['id']==x and a[1].startswith(t): return (0,i)
-  return (1 if len(a)>3 else 2,order.index(b['s']))
-todo=sorted([z for z in albums if key(*z) not in done and (len(z[1])>3 or rank(z)[0]==0 or not (len(z[1])>2 and z[1][2]))],key=rank)
+todo=in_order([z for z in albums if key(*z) not in done])
 n=int(sys.argv[1]) if len(sys.argv)>1 else 80
 print(len(todo),'albums left to look up')
 for b,a in todo[:n]:

@@ -38,12 +38,13 @@ The text files in `data/` are the source. Edit those, not the JSON or `index.htm
 | `data/bands-*.txt` | Bands, lineups, album lists and tour guests |
 | `data/credits.txt` | Who played on each album, where it differs from the lineup |
 | `data/credit-sources.csv` | The page each album was checked against, and what was found |
+| `data/review-queue.json` | Albums the automatic check couldn't settle, with reasons |
 | `data/rubric-scores.txt` | Rubric scores for each band |
 | `data/left-out.txt` | Bands considered and left out, with reasons |
 | `src/page.html` | The page itself |
 | `src/build.py` | Turns the data into the page and the JSON |
 
-The file formats are described in [docs/data-format.md](docs/data-format.md).
+The file formats are described in [docs/data-format.md](docs/data-format.md), and the nightly credit check in [docs/automatic-checking.md](docs/automatic-checking.md).
 
 ## Build and test
 
@@ -59,6 +60,8 @@ The test opens every band, album and player page at desktop and phone sizes:
 pip install playwright && playwright install chromium
 python3 tests/test_page.py
 ```
+
+`python3 tests/test_verify.py` tests the rules for automatic credit changes. It needs a build first, but not Playwright.
 
 ## License
 

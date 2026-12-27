@@ -11,13 +11,26 @@ The README explains the project. `docs/data-format.md` covers the file formats a
 
 ## Every change
 
-1. Pull first. A nightly job checks album credits and pushes to `main`.
+1. Pull first. Nightly jobs check album credits and push to `main`.
 2. Make the change.
 3. Run `python3 src/build.py` and read its output. New `FAILS`, `no lineup` or `already in lineup` lines need fixing.
 4. Run `python3 tools/next_albums.py check` and `python3 tests/test_page.py`. Both must pass.
 5. Commit the generated files along with their sources, then push. The live site, prog.benguerrero.com, is served from this repo, so a push to `main` publishes it.
 
-If the nightly job pushed in the meantime, rebase and rebuild. Resolve conflicts in the source files, never in the generated ones.
+Run `python3 tests/test_verify.py` too if you touched `tools/`.
+
+If a nightly job pushed in the meantime, rebase and rebuild. Resolve conflicts in the source files, never in the generated ones.
+
+## Automatic checking
+
+`docs/automatic-checking.md` explains the pipeline in `tools/verify/`. Keep these rules when changing it:
+
+- Two readers must agree, and every name and quote must be on the saved page, before anything is written.
+- Readers never see the map's entry or each other's answers.
+- Removals and possible links between bands always go to `data/review-queue.json`.
+- Codex and Gemini only read. They never edit files, commit or push.
+- If Gemini shows a limit or block page, stop. Don't retry or work around it.
+- This repo is public. Keep machine names, addresses and accounts out of it.
 
 ## Writing
 
