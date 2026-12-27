@@ -1,5 +1,7 @@
 # Prog rock family tree
 
+**[Explore the live map at prog.benguerrero.com](https://prog.benguerrero.com)**
+
 An interactive family tree of progressive rock: bands, lineups, albums and the musicians who connect them.
 
 The map puts 178 bands on one timeline, from 1964 to now. Tap a band to see each lineup and its albums, tap an album to see who played on it, or pick two bands to find the shortest chain of musicians between them. Album guests and tour stand-ins count too.
