@@ -42,12 +42,21 @@ Title or its opening words | recording date | changes | v
 - A final `v` means a published source listing the album's performers was opened and compared.
 - Do not put spaces around the `|` in the file.
 
+- The title can be shortened to its opening words, but it must match only the album you mean.
+- The recording date must fall within about a year and a half before the release, and inside one of the band's lineups. The build stops or prints `no lineup` if it does not.
+
 ## Checking an album
 
-1. Open a page that lists the performers: liner notes, an official site, or an album page with a personnel section. A search snippet is not enough.
-2. Compare it with `python3 tools/album_performers.py band-id:Title`.
-3. Add missing named performers, remove anyone who did not play, and fix roles. Leave out unnamed choirs and orchestras, engineers, and producers who did not play.
+1. Run `python3 src/build.py`, then `python3 tools/next_albums.py 20` to see what is next.
+2. Open a page that lists the performers: liner notes, an official site, or an album page with a personnel section. A search snippet is not enough.
+3. Add missing named performers, remove anyone who did not play, and fix roles. Leave out unnamed choirs and orchestras, engineers, producers who did not play, and people who appear only on reissue bonus tracks. If a new name matches someone already on the map, make sure it is the same person.
 4. Add `|v` only if the page lists the performers and the entry now matches it.
-5. If sources disagree, leave the entry unmarked and open an issue that gives both sources.
+5. Add a row to `data/credit-sources.csv`: band id, year, the album's full title as the tool prints it, result, link, date, and a short note.
+6. Rebuild, then run `python3 tools/next_albums.py check` and `python3 tests/test_page.py`.
 
-`python3 tools/albums_to_check.py` lists what is left.
+| Result | Meaning | Mark `v`? |
+|---|---|---|
+| `ok` | The entry already matched the page | Yes |
+| `corrected` | The entry was changed to match the page | Yes |
+| `conflict` | Sources disagree. Leave the entry alone and explain in `docs/needs-review.md` | No |
+| `not_found` | No page listing the performers turned up | No |

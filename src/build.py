@@ -174,9 +174,22 @@ def album(b,a):
     band=[] if a[3]<0 else [q for q in b['L'][a[3]]['m'] if q[0] not in a[5]]
     o['performers']=[who(q) for q in band+a[4]]; o['performers_checked']=len(a)>6
   return o
-out=dict(title='Prog rock family tree',license='CC BY 4.0',credit='Ben Guerrero',notes='Dates are decimal years and approximate. end null means ongoing. Albums without performers have not been researched for guests.',
+out=dict(title='Prog rock family tree',license='CC BY 4.0',credit='Benjamin J. Guerrero',notes='Dates are decimal years and approximate. end null means ongoing. Albums without performers have not been researched for guests.',
  bands=[dict(id=b['id'],name=b['n'],scene=b['s'],country=b['c'],status=STATUS[b['ok']],summary=b['b'],
   lineups=[dict(start=l['a'],end=None if l['z']>=NOW else l['z'],members=[who(q) for q in l['m']]) for l in b['L']],
   albums=[album(b,a) for a in b['A']],
   tours=[dict(start=t[0],end=t[1],players=[who(q) for q in t[2]],note=t[3]) for t in b.get('T',[])]) for b in bands])
 json.dump(out,open('data/prog-family-tree.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+
+# ---- keep the README counts current
+al=[a for b in bands for a in b['A']]; cr=[a for a in al if len(a)>3]
+t=f"""<!-- counts -->
+| What | Checked against a published source | Total |
+|---|---|---|
+| Band lineups | {sum(b['ok'] in (1,5) for b in bands)} | {len(bands)} |
+| Performer credits | {sum(len(a)>6 for a in cr)} albums | {len(cr)} albums that have credits |
+
+Another {len(al)-len(cr):,} albums are listed without performer credits.
+<!-- /counts -->"""
+r=open('README.md',encoding='utf8').read(); r=re.sub(r'(?s)<!-- counts -->.*<!-- /counts -->',lambda m:t,r)
+open('README.md','w',encoding='utf8').write(r)

@@ -8,14 +8,18 @@ It covers British prog, the Canterbury scene, continental Europe, Italy, North A
 
 ## How reliable is it?
 
-The data was drafted with AI (Claude), then checked with AI against published sources, mostly Wikipedia, and reviewed by two other AI models (ChatGPT and Gemini). **Expect mistakes.** As of 27 December 2026:
+The data was drafted with AI (Claude), then checked with AI against published sources, mostly Wikipedia, and reviewed by two other AI models (ChatGPT and Gemini). **Expect mistakes.** These counts update with every build:
 
+<!-- counts -->
 | What | Checked against a published source | Total |
 |---|---|---|
 | Band lineups | 91 | 178 |
 | Performer credits | 56 albums | 449 albums that have credits |
 
-About 1,200 more albums are listed without performer credits. Each band and album page shows its own status. Dates are to the nearest few months.
+Another 1,197 albums are listed without performer credits.
+<!-- /counts -->
+
+Each band and album page shows its own status. Dates are to the nearest few months.
 
 ## Found a mistake?
 
@@ -31,6 +35,7 @@ The text files in `data/` are the source. Edit those, not the JSON or `index.htm
 |---|---|
 | `data/bands-*.txt` | Bands, lineups, album lists and tour guests |
 | `data/credits.txt` | Who played on each album, where it differs from the lineup |
+| `data/credit-sources.csv` | The page each album was checked against, and what was found |
 | `data/rubric-scores.txt` | Rubric scores for each band |
 | `data/left-out.txt` | Bands considered and left out, with reasons |
 | `src/page.html` | The page itself |
@@ -56,4 +61,4 @@ python3 tests/test_page.py
 ## License
 
 - **Code** (`src/`, `tools/`, `tests/`, and the code in `index.html`): [MIT](LICENSE)
-- **Data and written text** (`data/`, `docs/`, and the text and data in `index.html`): [CC BY 4.0](LICENSE-DATA.md). Credit "Ben Guerrero, Prog rock family tree" with a link to this repository.
+- **Data and written text** (`data/`, `docs/`, and the text and data in `index.html`): [CC BY 4.0](LICENSE-DATA.md). Credit "Benjamin J. Guerrero, Prog rock family tree" with a link to this repository.

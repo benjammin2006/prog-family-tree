@@ -5,7 +5,7 @@ abstract: "An interactive family tree of progressive rock: bands, lineups, album
 type: dataset
 authors:
   - family-names: Guerrero
-    given-names: Ben
+    given-names: "Benjamin J."
 repository-code: "https://github.com/benjammin2006/prog-family-tree"
 license: CC-BY-4.0
 date-released: 2026-12-27
