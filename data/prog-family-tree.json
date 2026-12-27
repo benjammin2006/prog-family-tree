@@ -76530,7 +76530,7 @@
    "name": "Jeff Beck",
    "scene": "british",
    "country": "England",
-   "status": "albums checked, dated lineups unconfirmed",
+   "status": "lineups and albums checked against published sources",
    "summary": "Led bands that had Rod Stewart, Jan Hammer and Terry Bozzio in them. More fusion than prog. Anika Nilles, his last drummer, went on to Rush.",
    "lineups": [
     {
@@ -76965,6 +76965,43 @@
      ]
     },
     {
+     "start": 1986.4,
+     "end": 1986.46,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Doug Wimbish",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
      "start": 1989.2,
      "end": 1989.9,
      "members": [
@@ -77026,6 +77063,157 @@
      ]
     },
     {
+     "start": 2001.1,
+     "end": 2001.6,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jennifer Batten",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Randy Hope-Taylor",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Andy Gangadeen",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2002.68,
+     "end": 2002.72,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jennifer Batten",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Randy Hope-Taylor",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Steve Barney",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2003.6,
+     "end": 2003.75,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Terry Bozzio",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2004.45,
+     "end": 2004.5,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Michael Mondesir",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mark Mondesir",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2005.45,
+     "end": 2006.8,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jason Rebello",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Pino Palladino",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
      "start": 2007.5,
      "end": 2009.95,
      "members": [
@@ -77057,7 +77245,7 @@
     },
     {
      "start": 2010.1,
-     "end": 2010.95,
+     "end": 2011.85,
      "members": [
       {
        "name": "Jeff Beck",
@@ -77081,6 +77269,151 @@
        "name": "Narada Michael Walden",
        "roles": [
         "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2013.72,
+     "end": 2014.25,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Nicolas Meier",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Joseph",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2014.25,
+     "end": 2015.45,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Nicolas Meier",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Joseph",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2016.5,
+     "end": 2016.75,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Carmen Vandenberg",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rosie Bones",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Joseph",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals"
+       ],
+       "touring_or_session": true
+      }
+     ]
+    },
+    {
+     "start": 2018.45,
+     "end": 2019.75,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Vanessa Freebairn-Smith",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals"
        ]
       }
      ]
@@ -77834,6 +78167,94 @@
    ],
    "tours": [
     {
+     "start": 1983.72,
+     "end": 1983.72,
+     "players": [
+      {
+       "name": "Tony Hymas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Fernando Saunders",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "note": "ARMS benefit concert at the Royal Albert Hall, September 1983"
+    },
+    {
+     "start": 1983.92,
+     "end": 1983.92,
+     "players": [
+      {
+       "name": "Jan Hammer",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Fernando Saunders",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "note": "US shows for the ARMS benefit, late 1983"
+    },
+    {
+     "start": 2002.7,
+     "end": 2002.7,
+     "players": [
+      {
+       "name": "Roger Waters",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry Bozzio",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John McLaughlin",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "note": "Guests at his Royal Festival Hall concerts, September 2002"
+    },
+    {
+     "start": 2006.53,
+     "end": 2006.53,
+     "players": [
+      {
+       "name": "Randy Hope-Taylor",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "note": "Played in place of Pino Palladino in Rotterdam, July 2006"
+    },
+    {
      "start": 2009.1,
      "end": 2009.1,
      "players": [
@@ -77845,6 +78266,37 @@
       }
      ],
      "note": "Japanese tour, February 2009"
+    },
+    {
+     "start": 2011.23,
+     "end": 2011.27,
+     "players": [
+      {
+       "name": "Imelda May",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Darrel Higham",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Al Gare",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Steve Rushton",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "note": "Imelda May's band backed him on a short US tour of Les Paul songs"
     }
    ]
   }

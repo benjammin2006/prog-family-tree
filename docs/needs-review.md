@@ -2,4 +2,4 @@
 
 Album credits where published sources disagree, and possible mistakes in band lineups found while checking albums. Remove an entry once it is settled.
 
-- **Jeff Beck lineups:** no dated source found yet for his bands of 1983-86, 2001-06 and 2011-19, so the map shows gaps there. Exact months elsewhere are approximate.
+- **Jeff Beck lineups:** two claims still need a source: that violinist Lizzie Ball toured with him in 2013, and that the 2016 Loud Hailer band also toured Japan in 2017. Exact months are approximate throughout.
