@@ -5,7 +5,7 @@ The Cheerful|67.9
 In the Court|69.6||v
 In the Wake|70.2|+Gordon Haskell/v +Keith Tippett/k|v
 Lizard|70.7|+Robin Miller/s +Mark Charig/t +Nick Evans/t +Keith Tippett/k +Jon Anderson/v|v
-Islands|71.6|+Keith Tippett/k +Robin Miller/s +Mark Charig/t +Paulina Lucas/v +Harry Miller/b +Wilf Gibson/n
+Islands|71.6|+Keith Tippett/k +Robin Miller/s +Mark Charig/t +Paulina Lucas/v +Harry Miller/b +Wilf Gibson/n|v
 Larks|73.05||v
 Starless|74.05||v
 Red|74.52|+David Cross/n +Mel Collins/s +Ian McDonald/s +Robin Miller/s +Mark Charig/t|v
@@ -16,54 +16,54 @@ Thrak|94.8||v
 The Constru|100.1||v
 The Power|102.9
 >mcgiles
-McDonald|70.4|+Steve Winwood/k +Michael Blakesley/t
+McDonald|70.4|+Steve Winwood/k +Michael Blakesley/t|v
 >nice
-The Thoughts|67.8
+The Thoughts|67.8||v
 Ars|68.85|+Malcolm Langstaff/g
-Nice|69.5
+Nice|69.5||v
 Five|69.8
-Elegy|69.98
+Elegy|69.98||v
 >elp
-Emerson, Lake & Palmer|70.7
-Tarkus|71.1
-Pictures|71.2
-Trilogy|72.0
+Emerson, Lake & Palmer|70.7||v
+Tarkus|71.1||v
+Pictures|71.2||v
+Trilogy|72.0||v
 Brain|73.6||v
-Works Volume 1|76.8
+Works Volume 1|76.8|+Joe Walsh/gv|v
 Works Volume 2|76.8
-Love|78.3
+Love|78.3||v
 Emerson, Lake & Powell|85.9
-Black|91.8
-In the Hot|94.3
+Black|91.8||v
+In the Hot|94.3|+Bill Wray/v +Paula Mattioli/v +Kristen Olsen/v +Tim Pierce/g +Richard Baker/e +Brian Foraker/e +Keith Wechsler/e +Fred White/v +Ricky Nelson/v +Lynn B. Davis/v +Linda McCrary/v|v
 >three
-To the|87.9
+To the|87.9|+Suzie O'List/v +Kim Liatt J. Edwards/v +Lana Williams/v|v
 >arthurbrown
-The Crazy|68.2|+John Marshall/d
+The Crazy|68.2|+John Marshall/d|v
 >rooster
-Atomic Roo|69.9
-Death|70.8
-In Hearing|71.35
+Atomic Roo|69.9||v
+Death|70.8||v
+In Hearing|71.35||v
 Made|72.3|+Bill Smith/b
-Nice|73.3
+Nice|73.3||v
 >asia
-Asia|81.7
-Alpha|83.2
-Astra|85.3
+Asia|81.7||v
+Alpha|83.2||v
+Astra|85.3||v
 Aqua|91.7|+Carl Palmer/d +Simon Phillips/d
 Phoenix|107.9
-Omega|110.1
-XXX|112.2
-Gravitas|113.9
+Omega|110.1||v
+XXX|112.2||v
+Gravitas|113.9|+Katinka Kleijn/c|v
 >uk
-U.K.|78.0
-Danger|79.1
-Night|79.4
+U.K.|78.0||v
+Danger|79.1||v
+Night|79.4||v
 >syn
-Synd|104.9
+Synd|104.9||v
 >yes
 Yes|69.4||v
 Time and|69.95
-The Yes Album|70.9|+Colin Goldring/f
+The Yes Album|70.9|+Colin Goldring/f|v
 Fragile|71.7||v
 Close|72.4||v
 Tales|73.8||v
@@ -72,20 +72,20 @@ Going|77.0||v
 Tormato|78.4||v
 Drama|80.4||v
 90125|83.35|+Trevor Horn/v +Graham Preskett/n
-Big|87.0
+Big|87.0|+Lee Thornburg/t +Nick Lane/t +Greg Smith/t +Jimmy Zavala/tx|v
 Union|91.1|+Tony Levin/b +Jonathan Elias/k +Jimmy Haun/g +Billy Sherwood/gb
-Talk|93.8|-Billy Sherwood
-Keys to Ascension|96.3
-Keys to Ascension 2|96.9
-Open|97.6|+Steve Porcaro/k
-The Ladder|99.4
-Magnification|101.3|-Tom Brislin
+Talk|93.8|-Billy Sherwood|v
+Keys to Ascension|96.3||v
+Keys to Ascension 2|96.9||v
+Open|97.6|+Steve Porcaro/k|v
+The Ladder|99.4|+Randy Raine-Reusch/xp +Rhys Fulber/e +Tom Keenlyside/fs +Derry Burns/t +Rod Murray/t +Tom Colclough/s +Neil Nicholson/t|v
+Magnification|101.3|-Tom Brislin|v
 Fly|111.3|+Trevor Horn/v +Oliver Wakeman/k
 Heaven|114.1
-The Quest|121.0
-Mirror|122.7
+The Quest|121.0||v
+Mirror|122.7||v
 >flash
-Flash|71.9
+Flash|71.9||v
 In the|72.6|-Tony Kaye
 Out|73.4|-Tony Kaye
 >badger
@@ -96,19 +96,19 @@ Refugee|74.1||v
 >abwh
 Anderson|88.95|+Matt Clifford/k +Milton McDonald/g +Francis Dunnery/v +Deborah Anderson/v +Tessa Niles/v +Carol Kenyon/v|v
 >jonvangelis
-Short|79.5
+Short|79.5|+Raphael Preston/g|v
 The Friends|81.3
 >genesis
 From|68.7
-Trespass|70.5
-Nursery|71.6
-Foxtrot|72.7
+Trespass|70.5||v
+Nursery|71.6||v
+Foxtrot|72.7||v
 Selling|73.6||v
 The Lamb|74.7|+Brian Eno/e|v
-A Trick|75.9
-Wind|76.75
-...And|77.9|-Chester Thompson -Daryl Stuermer
-Duke|79.95|-Chester Thompson -Daryl Stuermer +David Hentschel/v
+A Trick|75.9||v
+Wind|76.75||v
+...And|77.9|-Chester Thompson -Daryl Stuermer|v
+Duke|79.95|-Chester Thompson -Daryl Stuermer +David Hentschel/v|v
 Abacab|81.4|-Chester Thompson -Daryl Stuermer
 Genesis|83.5|-Chester Thompson -Daryl Stuermer
 Invisible|86.0|-Chester Thompson -Daryl Stuermer
@@ -490,6 +490,7 @@ Culture|107.3|+Jon Anderson/v +David Ragsdale/n
 Stupid|98.6|+Theo Travis/sf
 Deadwing|104.8|+Adrian Belew/g +Mikael Åkerfeldt/vg
 Fear|106.9|+Alex Lifeson/g +Robert Fripp/g|v
+In Absentia|102.25|+Aviv Geffen/v|v
 >noman
 Loveblows|92.5|+Richard Barbieri/k +Mick Karn/b +Steve Jansen/d
 Flowermouth|93.7|+Robert Fripp/g +Mel Collins/s +Ian Carr/t +Richard Barbieri/k +Steve Jansen/d +Chris Maitland/d
@@ -570,3 +571,6 @@ Who Else!|98.8|+Mark Johns/g +Jan Hammer/kd +Simon Wallace/k +Manu Katché/dp +P
 Emotion & Commotion|109.8|=Jeff Beck/g, Joss Stone/v, Imelda May/v, Olivia Safe/v, Jason Rebello/k, Pete Murray/k, Vinnie Colaiuta/dp, Clive Deamer/d, Earl Harvin/d, Alessia Mattalia/d, Luís Jardim/p, Chris Bruce/b, Pino Palladino/b, Tal Wilkenfeld/b|v
 Loud Hailer|116.2|=Jeff Beck/g, Carmen Vandenberg/g, Rosie Bones/v, Davide Sollazzi/d, Giovanni Pallotti/b|v
 18|121.9|=Jeff Beck/gbd, Johnny Depp/vgbdpk, Vinnie Colaiuta/d, Rhonda Smith/b, Pino Palladino/b, Robert Stevenson/k, Tommy Henriksen/k, Ben Thomas/k, James Pearson/k, Jason Rebello/k, Vanessa Freebairn-Smith/c, Olivia Safe/v|v
+>dreamtheater
+Images and Words|91.88|+Jay Beckenstein/s|v
+Metropolis Pt. 2: Scenes from a Memory|99.2|+Theresa Thomason/v +Terry Brown/v +David Bottrill/v +Mary Canty/v +Shelia Slappy/v +Mary Smith/v +Jeanette Smith/v +Clarence Burke Jr./v +Carol Cyrus/v +Dale Scott/v|v

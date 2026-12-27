@@ -1069,7 +1069,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Larks' Tongues in Aspic",
@@ -1517,7 +1517,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -1815,7 +1815,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ars Longa Vita Brevis",
@@ -1875,7 +1875,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Five Bridges",
@@ -1929,7 +1929,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -2074,7 +2074,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Tarkus",
@@ -2102,7 +2102,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Pictures at an Exhibition",
@@ -2130,7 +2130,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Trilogy",
@@ -2158,7 +2158,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Brain Salad Surgery",
@@ -2212,9 +2212,16 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Joe Walsh",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Works Volume 2",
@@ -2270,7 +2277,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Emerson, Lake & Powell",
@@ -2326,7 +2333,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In the Hot Seat",
@@ -2352,9 +2359,75 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Bill Wray",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Paula Mattioli",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Kristen Olsen",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tim Pierce",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Richard Baker",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Brian Foraker",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Keith Wechsler",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Fred White",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ricky Nelson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lynn B. Davis",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Linda McCrary",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -2419,9 +2492,27 @@
         "guitar",
         "bass"
        ]
+      },
+      {
+       "name": "Suzie O'List",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Kim Liatt J. Edwards",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lana Williams",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -2663,7 +2754,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Strangelands",
@@ -3120,7 +3211,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Death Walks Behind You",
@@ -3147,7 +3238,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In Hearing of Atomic Rooster",
@@ -3180,7 +3271,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Made in England",
@@ -3250,7 +3341,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Atomic Rooster",
@@ -3760,7 +3851,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Alpha",
@@ -3793,7 +3884,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Astra",
@@ -3826,7 +3917,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Aqua",
@@ -3976,7 +4067,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "XXX",
@@ -4009,7 +4100,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Gravitas",
@@ -4040,9 +4131,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Katinka Kleijn",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Indigo",
@@ -4308,7 +4405,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Danger Money",
@@ -4336,7 +4433,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Night After Night",
@@ -4364,7 +4461,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -4800,7 +4897,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Big Sky",
@@ -5726,7 +5823,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fragile",
@@ -6091,9 +6188,34 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Lee Thornburg",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Nick Lane",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Greg Smith",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Jimmy Zavala",
+       "roles": [
+        "brass",
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Union",
@@ -6218,7 +6340,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Keys to Ascension",
@@ -6257,7 +6379,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Keys to Ascension 2",
@@ -6296,7 +6418,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Open Your Eyes",
@@ -6348,7 +6470,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Ladder",
@@ -6392,9 +6514,53 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Randy Raine-Reusch",
+       "roles": [
+        "other",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Rhys Fulber",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Tom Keenlyside",
+       "roles": [
+        "flute or recorder",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Derry Burns",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Rod Murray",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Tom Colclough",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Neil Nicholson",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Magnification",
@@ -6427,7 +6593,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fly from Here",
@@ -6562,7 +6728,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Mirror to the Sky",
@@ -6600,7 +6766,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Aurora",
@@ -6767,7 +6933,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In the Can",
@@ -7644,9 +7810,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Raphael Preston",
+       "roles": [
+        "guitar"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Friends of Mr Cairo",
@@ -8289,7 +8461,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Nursery Cryme",
@@ -8330,7 +8502,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Foxtrot",
@@ -8371,7 +8543,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Selling England by the Pound",
@@ -8493,7 +8665,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Wind & Wuthering",
@@ -8527,7 +8699,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "...And Then There Were Three...",
@@ -8555,7 +8727,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Duke",
@@ -8589,7 +8761,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Abacab",
@@ -57918,7 +58090,46 @@
     {
      "title": "Images and Words",
      "year": 1992,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Petrucci",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Myung",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mike Portnoy",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kevin Moore",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "James LaBrie",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jay Beckenstein",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Awake",
@@ -57933,7 +58144,100 @@
     {
      "title": "Metropolis Pt. 2: Scenes from a Memory",
      "year": 1999,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Petrucci",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Myung",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mike Portnoy",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "James LaBrie",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jordan Rudess",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Theresa Thomason",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry Brown",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "David Bottrill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mary Canty",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Shelia Slappy",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mary Smith",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jeanette Smith",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Clarence Burke Jr.",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Carol Cyrus",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Dale Scott",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Six Degrees of Inner Turbulence",
@@ -62392,7 +62696,50 @@
     {
      "title": "In Absentia",
      "year": 2002,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Steven Wilson",
+       "roles": [
+        "guitar",
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Barbieri",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Colin Edwin",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Gavin Harrison",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John Wesley",
+       "roles": [
+        "guitar",
+        "vocals"
+       ],
+       "touring_or_session": true
+      },
+      {
+       "name": "Aviv Geffen",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Deadwing",
