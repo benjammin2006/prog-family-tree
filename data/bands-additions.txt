@@ -241,14 +241,15 @@ T 2015.55-2017.0 | Marty Willson-Piper/gp | Touring guitarist, formerly of The C
 1989.2-1989.9 : Jeff Beck/g, Tony Hymas/k, Terry Bozzio/dp
 1998.6-1999.9 : Jeff Beck/g, Jennifer Batten/g, Tony Hymas/k, Randy Hope-Taylor/b, Steve Alexander/d
 2001.1-2001.6 : Jeff Beck/g, Jennifer Batten/g, Randy Hope-Taylor/b, Andy Gangadeen/d
-2002.68-2002.72 : Jeff Beck/g, Jennifer Batten/g, Tony Hymas/k, Randy Hope-Taylor/b, Steve Barney/d
+2002.68-2002.72 : Jeff Beck/g, Jennifer Batten/g, Tony Hymas/k, Randy Hope-Taylor/b
 2003.6-2003.75 : Jeff Beck/g, Tony Hymas/k, Terry Bozzio/dp
 2004.45-2004.5 : Jeff Beck/g, Jan Hammer/k, Michael Mondesir/b, Mark Mondesir/d
 2005.45-2006.8 : Jeff Beck/g, Jason Rebello/k, Pino Palladino/b, Vinnie Colaiuta/d
 2007.5-2009.95 : Jeff Beck/g, Jason Rebello/k, Tal Wilkenfeld/b, Vinnie Colaiuta/d
 2010.1-2011.85 : Jeff Beck/g, Jason Rebello/k, Rhonda Smith/b, Narada Michael Walden/d
-2013.72-2014.25 : Jeff Beck/g, Nicolas Meier/g, Rhonda Smith/b, Jonathan Joseph/d
-2014.25-2015.45 ~ +Jimmy Hall/v
+2013.72-2013.84 : Jeff Beck/g, Nicolas Meier/g, Rhonda Smith/b, Jonathan Joseph/d, Lizzie Ball/n
+2014.25-2014.3 : Jeff Beck/g, Nicolas Meier/g, Rhonda Smith/b, Jonathan Joseph/d
+2014.3-2015.45 ~ +Jimmy Hall/v
 2016.5-2016.75 : Jeff Beck/g, Carmen Vandenberg/g, Rosie Bones/v, Rhonda Smith/b, Jonathan Joseph/d, Jimmy Hall/v*
 2018.45-2019.75 : Jeff Beck/g, Rhonda Smith/b, Vinnie Colaiuta/d, Vanessa Freebairn-Smith/c, Jimmy Hall/v
 2022.4-2022.88 : Jeff Beck/g, Robert Stevenson/k, Rhonda Smith/b, Anika Nilles/d

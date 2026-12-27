@@ -77119,12 +77119,6 @@
        "roles": [
         "bass"
        ]
-      },
-      {
-       "name": "Steve Barney",
-       "roles": [
-        "drums"
-       ]
       }
      ]
     },
@@ -77275,7 +77269,43 @@
     },
     {
      "start": 2013.72,
-     "end": 2014.25,
+     "end": 2013.84,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Nicolas Meier",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Joseph",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Lizzie Ball",
+       "roles": [
+        "violin"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 2014.25,
+     "end": 2014.3,
      "members": [
       {
        "name": "Jeff Beck",
@@ -77304,7 +77334,7 @@
      ]
     },
     {
-     "start": 2014.25,
+     "start": 2014.3,
      "end": 2015.45,
      "members": [
       {
