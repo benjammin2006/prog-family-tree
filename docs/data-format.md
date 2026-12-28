@@ -45,6 +45,20 @@ Title or its opening words | recording date | changes | v
 - The title can be shortened to its opening words, but it must match only the album you mean.
 - The recording date must fall within about a year and a half before the release, and inside one of the band's lineups. The build stops or prints `no lineup` if it does not.
 
+## Listening links (`data/album-links.csv`)
+
+One row per album: band id, year, title, Apple Music ID, Spotify ID, and the title each service uses. An empty ID means no certain match, and the page offers a search instead.
+
+`python3 tools/album_links.py` fills in albums that have no row, so run it after adding albums. To fix a wrong link, change the ID and put `by hand` in the last column, which stops the tool from changing it. `python3 tools/album_links.py check` looks for mistakes, and `python3 tests/test_links.py` tests the matching rules.
+
+That tool finds most Apple Music albums but only some of Spotify's. `tools/verify/links.py` finds more:
+
+1. `artists` reads the album lists on Spotify's artist pages.
+2. `find codex 60` has Codex search the web for up to 60 albums that are still missing.
+3. `judge codex` has Codex look at links whose title, artist or year is not a plain match. `settle` then drops any that a reader rejected or wasn't sure of.
+
+`gemini` works in place of `codex` in steps 2 and 3. A reader can only suggest a Spotify link. It is kept when Spotify's own page shows the right artist and title and a possible year.
+
 ## Checking an album
 
 1. Run `python3 src/build.py`, then `python3 tools/next_albums.py 20` to see what is next.

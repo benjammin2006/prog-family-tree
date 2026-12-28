@@ -51,9 +51,9 @@ def packet(g):
   code=hashlib.sha256(body.encode()).hexdigest()[:8]
   return RULES.format(n=len(g),code=code)+body+f'\nCHECK CODE: {code}\n',code
 class Stop(Exception): pass
-def codex(text):
+def codex(text,web=False):
   with tempfile.TemporaryDirectory() as d:
-    o=os.path.join(d,'out.txt'); cmd=['codex','exec','-s','read-only','--skip-git-repo-check','--ephemeral','-C',d,'-c','model_reasoning_effort="low"','-c','web_search="disabled"','-o',o,'-']
+    o=os.path.join(d,'out.txt'); cmd=['codex','exec','-s','read-only','--skip-git-repo-check','--ephemeral','-C',d,'-c','model_reasoning_effort="low"','-c',f'web_search="{"live" if web else "disabled"}"',*(['--disable','shell_tool'] if web else []),'-o',o,'-']
     if os.environ.get('VERIFY_CODEX_MODEL'): cmd[2:2]=['-m',os.environ['VERIFY_CODEX_MODEL']]
     p=subprocess.run(cmd,input=text,capture_output=True,text=True,timeout=600)
     if re.search('hit your usage limit|usage_limit_reached',p.stderr+p.stdout,re.I): raise Stop('Codex is out of quota')
@@ -89,9 +89,12 @@ def run(who,Z):
   for k,z,r in packets(Z):
     f=os.path.join(D,k+'.json')
     if not os.path.exists(f) or load(f)['rev']!=r['rev']: todo.append((k,z,r))
-  G=[todo[i:i+SIZE[who]] for i in range(0,len(todo),SIZE[who])]; why=''; bad=0
+  G=[todo[i:i+SIZE[who]] for i in range(0,len(todo),SIZE[who])]; why=''; bad=0; stopped=[]
   def job(g):
-    text,code=packet(g); reply=READ[who](text)
+    if stopped: raise Stop(stopped[0])   # a worker may pick up a packet before the rest are cancelled
+    text,code=packet(g)
+    try: reply=READ[who](text)
+    except Stop as e: stopped.append(str(e)); raise
     os.makedirs(os.path.join(OUT,'replies'),exist_ok=True); open(os.path.join(OUT,'replies',f'{who}-{code}.txt'),'w',encoding='utf8').write(reply)
     return parse(reply,len(g),code)
   with cf.ThreadPoolExecutor(3 if who=='codex' else 1) as ex:

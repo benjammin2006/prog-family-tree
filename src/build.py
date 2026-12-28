@@ -162,6 +162,11 @@ if os.path.exists('data/review-queue.json'):
   if len(left)<len(q):
     with open('data/review-queue.json','w',encoding='utf8') as h: json.dump(left,h,ensure_ascii=False,indent=1)
 print(collections.Counter(b['why'] for b in bands),collections.Counter(b['ok'] for b in bands),[ (s,sum(b['ok']==0 for b in bands if b['s']==s),sum(b['s']==s for b in bands)) for s in SC])
+# ---- listening links: b['ln'] is {album number: [Apple Music ID, Spotify ID]}
+if os.path.exists('data/album-links.csv'):
+  import csv
+  with open('data/album-links.csv',encoding='utf8',newline='') as h: LN={(r['band'],r['year'],r['album']):[r['apple'],r['spotify']] for r in csv.DictReader(h) if r['apple'] or r['spotify']}
+  for b in bands: b['ln']={i:LN[k] for i,a in enumerate(b['A']) if (k:=(b['id'],str(a[0]),a[1])) in LN}
 os.makedirs('build',exist_ok=True)
 json.dump(dict(rows=rows,bands=bands,left=LEFT),open('build/data.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
 iso=[b['n'] for b in bands if not adj[b['id']]];print('isolated',iso)
@@ -177,6 +182,8 @@ STATUS={0:'unchecked',1:'lineups and albums checked against published sources',2
 who=lambda q:dict(name=q[0],roles=[ROLE[c] for c in q[1]],**({'touring_or_session':True} if len(q)>2 and q[2] else {}))
 def album(b,a):
   o=dict(title=a[1],year=a[0],type={0:'studio',1:'live',2:'archival'}[a[2] if len(a)>2 else 0])
+  k=next(((x or '',y or '') for i,(x,y) in b.get('ln',{}).items() if b['A'][int(i)] is a),('',''))
+  if any(k): o['links']={**({'apple_music':'https://music.apple.com/album/'+k[0]} if k[0] else {}),**({'spotify':'https://open.spotify.com/album/'+k[1]} if k[1] else {})}
   if len(a)>3:
     band=[] if a[3]<0 else [q for q in b['L'][a[3]]['m'] if q[0] not in a[5]]
     o['performers']=[who(q) for q in band+a[4]]; o['performers_checked']=len(a)>6

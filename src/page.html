@@ -101,6 +101,11 @@ aside{width:396px;background:var(--paper);display:flex;flex-direction:column;bor
 summary{cursor:pointer;font:400 20px/1.1 var(--disp);padding:10px 0;margin-top:14px}
 .act{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--rust);color:#fff;border-radius:22px;padding:0 20px;font-weight:600;margin:4px 8px 8px 0;text-decoration:none}
 .act:hover{background:#7d2015}
+.hear{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.hear a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--rust);border-radius:22px;color:var(--rust);font-weight:600;font-size:16px;text-decoration:none}
+.hear a:hover{background:var(--rust);color:#fff}
+.hear a.seek{border-color:var(--line);color:var(--soft);font-weight:500}
+.hear a.seek:hover{background:none;border-color:var(--soft);color:inherit}
 select{width:100%;height:46px;border:2px solid var(--ink);border-radius:12px;background:#fff9ec;padding:0 10px;margin:4px 0 12px;font-size:16px}
 .chain{list-style:none;margin:12px 0;padding:0}
 .chain li{padding:3px 0}.chain .via{padding:6px 0 6px 18px;margin-left:16px;border-left:5px solid var(--sky)}
@@ -290,12 +295,14 @@ function band(b,i=0,fromMap){const l=b.L[i],C=SC[b.s];const gin=b.A.flatMap(a=>(
  pan.querySelectorAll('[data-i]').forEach(q=>q.onclick=()=>{const s=pan.scrollTop,j=+q.dataset.i,d=q.ariaLabel;band(b,j,true);pan.scrollTop=s;const f=pan.querySelector(`[aria-label="${d}"]`);if(!f.disabled)f.focus();show(b.L[j])});
  if(sh==='peek')sheet('half');if(fromMap)show(l);else go(X((l.a+Math.min(l.z,l.a+8))/2),b.y,Math.max(1,Math.min(V.k,2)));paint()}
 function show(l){const x=X((l.a+Math.min(l.z,l.a+6))/2)*V.k+V.x,y=l.b.y*V.k+V.y;if(x<40||x>w-60||y<80||y>room()-50)go(X((l.a+Math.min(l.z,l.a+6))/2),l.b.y,V.k)}
+function hear(a){const b=a.b,[ap,sp]=b.ln?.[b.A.indexOf(a)]||[],q=encodeURIComponent(b.n.split(' / ')[0].replace(/ (band|group)$/,'')+' '+a[1]),t=(id,n,to,find)=>`<a ${id?`href="${to}${esc(id)}"`:`class="seek" href="${find}"`} target="_blank" rel="noopener">${id?'':'Search '}${n}</a>`;
+ return`<div class="hear" role="group" aria-label="Listen to ${esc(a[1])}">${t(ap,'Apple Music','https://music.apple.com/album/','https://music.apple.com/us/search?term='+q)}${t(sp,'Spotify','https://open.spotify.com/album/',`https://open.spotify.com/search/${q}/albums`)}</div>`}
 function album(a,fromMap){const b=a.b,C=SC[b.s],i=b.A.indexOf(a),y=a[0],known=a.length>3;let L=[],G=[],note;
  if(known){const l=a[3]<0?null:b.L[a[3]],rem=new Set(a[5]);L=l?l.m.filter(m=>!rem.has(m[0])).map(m=>[m[0],m[1],m[2]]):[];for(const z of a[4])(b.ppl.includes(z[0])?L:G).push([...z,0]);note=a[6]?'Performers checked against published credits.':'Main performers, compiled for this map and not yet cross-checked. Smaller parts may be missing.'}
  else{const w=b.L.filter(l=>l.a<y+.95&&l.z>y-.45),use=w.length?w:[near(b,y+.5)],m=new Map();for(const l of use)for(const q of l.m)if(!m.has(q[0]))m.set(q[0],q);L=[...m.values()];note=!w.length?'The band had no active lineup on this map that year. These are the members from the nearest one, so treat this as a rough guide.':w.length>1?'The lineup changed around this record. Everyone here was in the band at some point close to its release, but not all of them necessarily play on it.':'This is the lineup at the time of release, not the printed credits. Guests are not listed yet.'}
  const all=[...L,...G].map(m=>P[m[0]]);sel={bands:new Set([b,...G.flatMap(m=>P[m[0]].bs)]),edges:[],g:G.map(m=>gpath(P[m[0]],a)).filter(Boolean),disc:a};hash('album-'+b.id+'-'+y+'-'+(slug(a[1])||i));
  const row=(m,j)=>{const p=P[m[0]],o=p.bs.filter(x=>x!==b);return`<button class="row" data-p="${esc(m[0])}" ${j?'':'style="border:0"'}><span><span class="nm">${esc(m[0])}</span> <span class="rl">${roles(m[1])}</span>${o.length?`<br><span class="rl">also ${esc(list(o.slice(0,3).map(x=>x.n)))}${o.length>3?' and more':''}</span>`:''}</span></button>`};
- put(`<div style="--c:${C[1]};--t:${C[2]}"><div class="big" aria-hidden="true"></div><p class="meta" style="margin:6px 0 0">${y}${a[2]?a[2]>1?', archival':', live':''}</p><h2>${esc(a[1])}</h2><p>by ${blink(b)}</p><div style="clear:both"></div>
+ put(`<div style="--c:${C[1]};--t:${C[2]}"><div class="big" aria-hidden="true"></div><p class="meta" style="margin:6px 0 0">${y}${a[2]?a[2]>1?', archival':', live':''}</p><h2>${esc(a[1])}</h2><p>by ${blink(b)}</p><div style="clear:both"></div>${hear(a)}
  <div class="step"><button data-al="${b.id}:${i-1}" aria-label="Earlier album" ${i?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><div><b>${known?'Who played on it':'Who was in the band'}</b><small>Album ${i+1} of ${b.A.length}</small></div><button data-al="${b.id}:${i+1}" aria-label="Later album" ${i<b.A.length-1?'':'disabled'}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
  ${known?'':`<p class="note" style="margin-top:12px">${note}</p>`}${L.map(row).join('')}${G.length?`<h3>${L.length?'Guests':'Players'}</h3>${G.map(row).join('')}`:''}
  <p class="src">${known?note:''} <a href="https://en.wikipedia.org/w/index.php?search=${encodeURIComponent(a[1]+' '+b.n+' album')}" target="_blank" rel="noopener">Look it up on Wikipedia</a></p></div>`);

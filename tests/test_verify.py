@@ -45,6 +45,13 @@ ok(R('A01 | PERSON | X Y | g | guitar\nA01 | END | 2\nPACKET-CHECK: abc')=={},'a
 try: R('A01 | END | 0'); ok(False,'a reply without the check code is refused')
 except RuntimeError: ok(True,'')
 for s,y,w in(('August 1972',1972,72.62),('November 1982 – May 1983',1983,83.12),('1972 09 15',1972,72.2),('',1972,None),('1969–1972',1972,None),('May 1968',1975,None)): ok(apply.recorded(s,y)==w,f'recording date {s!r} gives {apply.recorded(s,y)}')
+# a block or limit page must end the run without sending the packets that are waiting
+import tempfile; keep=readers.OUT,readers.packets,readers.READ['gemini']; sent=[]
+def blocked(t): sent.append(1); raise readers.Stop('blocked')
+with tempfile.TemporaryDirectory() as d:
+  readers.OUT=d; readers.packets=lambda Z:[(str(i),(dict(n='B'),[1970,'A']),dict(rev=1,text='x')) for i in range(120)]; readers.READ['gemini']=blocked
+  ok(readers.run('gemini',[])=='blocked' and len(sent)==1,f'nothing is sent after a stop, but {len(sent)} packets were')
+readers.OUT,readers.packets,readers.READ['gemini']=keep
 # every existing entry must survive being rewritten by the pipeline with no change in who played
 import album_performers
 txt=open(apply.CREDITS,encoding='utf8').read().split('\n'); at,_=apply.lines_by_album(txt,list(B.values())); bad=[]
