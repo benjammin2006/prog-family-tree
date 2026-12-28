@@ -28024,7 +28024,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Third",
@@ -28154,7 +28154,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fifth",
@@ -28202,7 +28202,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Six",
@@ -28238,7 +28238,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Seven",
@@ -28274,7 +28274,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bundles",
@@ -28323,7 +28323,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Softs",
@@ -28372,7 +28372,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Land of Cockayne",
@@ -28478,9 +28478,15 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Nick Utteridge",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Other Doors",
@@ -29280,7 +29286,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "If I Could Do It All Over Again, I'd Do It All Over You",
@@ -29321,7 +29327,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In the Land of Grey and Pink",
@@ -29428,9 +29434,21 @@
        "roles": [
         "flute or recorder"
        ]
+      },
+      {
+       "name": "Mike Cotton",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Barry Robinson",
+       "roles": [
+        "saxophone or woodwind"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "For Girls Who Grow Plump in the Night",
@@ -29522,7 +29540,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Blind Dog at St. Dunstans",
@@ -29569,11 +29587,12 @@
       {
        "name": "Jimmy Hastings",
        "roles": [
+        "flute or recorder",
         "saxophone or woodwind"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Better by Far",
@@ -30042,7 +30061,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Polite Force",
@@ -30111,13 +30130,13 @@
        "touring_or_session": true
       },
       {
-       "name": "Tim Hodgkinson",
+       "name": "Lindsay Cooper",
        "roles": [
         "saxophone or woodwind"
        ]
       },
       {
-       "name": "Lindsay Cooper",
+       "name": "Tim Hodgkinson",
        "roles": [
         "saxophone or woodwind"
        ]
@@ -30135,19 +30154,37 @@
        ]
       },
       {
+       "name": "Ann Rosenthal",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
        "name": "Barbara Gaskin",
        "roles": [
         "vocals"
        ]
       },
       {
-       "name": "Ann Rosenthal",
+       "name": "Maurice Cambridge",
        "roles": [
-        "vocals"
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Stephen Solloway",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Chris Palmer",
+       "roles": [
+        "saxophone or woodwind"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -30491,7 +30528,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Matching Mole's Little Red Record",
@@ -30661,7 +30698,9 @@
       {
        "name": "Brian Eno",
        "roles": [
-        "electronics"
+        "keyboards",
+        "electronics",
+        "other"
        ]
       },
       {
@@ -30671,7 +30710,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -31693,15 +31732,27 @@
        ]
       },
       {
-       "name": "Georgie Born",
+       "name": "Selwyn Baptiste",
        "roles": [
-        "cello"
+        "percussion"
+       ]
+      },
+      {
+       "name": "Rick Biddulph",
+       "roles": [
+        "bass"
        ]
       },
       {
        "name": "Peter Blegvad",
        "roles": [
         "vocals"
+       ]
+      },
+      {
+       "name": "Georgie Born",
+       "roles": [
+        "cello"
        ]
       },
       {
@@ -31725,13 +31776,13 @@
        ]
       },
       {
-       "name": "Rick Biddulph",
+       "name": "Keith Thompson",
        "roles": [
-        "bass"
+        "saxophone or woodwind"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "D.S. al Coda",
@@ -31770,16 +31821,9 @@
        ]
       },
       {
-       "name": "Jimmy Hastings",
+       "name": "Ted Emmett",
        "roles": [
-        "saxophone or woodwind",
-        "flute or recorder"
-       ]
-      },
-      {
-       "name": "Richard Sinclair",
-       "roles": [
-        "vocals"
+        "brass"
        ]
       },
       {
@@ -31789,13 +31833,32 @@
        ]
       },
       {
+       "name": "Jimmy Hastings",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
        "name": "Amanda Parsons",
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Richard Sinclair",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Annie Whitehead",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -33057,9 +33120,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Eddy Louiss",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Konstantin Simonovitch",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Flying Teapot",
@@ -33320,9 +33395,15 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Sandy Colley",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Gazeuse!",
@@ -33377,7 +33458,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Expresso II",
@@ -33423,19 +33504,25 @@
        ]
       },
       {
+       "name": "Bon Lozaga",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
        "name": "Darryl Way",
        "roles": [
         "violin"
        ]
       },
       {
-       "name": "Bon Lozaga",
+       "name": "François Causse",
        "roles": [
-        "guitar"
+        "percussion"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Shapeshifter",
@@ -34072,7 +34159,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "We'll Talk About It Later",
@@ -34791,7 +34878,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Desperate Straights",
@@ -34948,9 +35035,15 @@
        "roles": [
         "brass"
        ]
+      },
+      {
+       "name": "Phil Becque",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Western Culture",
@@ -35245,7 +35338,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Slapp Happy",
@@ -35965,7 +36058,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Per un amico",
@@ -36010,7 +36103,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Photos of Ghosts",
@@ -36055,7 +36148,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "L'isola di niente",
@@ -36100,7 +36193,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The World Became the World",
@@ -36153,7 +36246,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Jet Lag",
@@ -36200,7 +36293,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Passpartù",
@@ -44057,7 +44150,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Tago Mago",
@@ -49842,7 +49935,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Focus 3",
@@ -49917,7 +50010,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Mother Focus",
@@ -55550,7 +55643,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fly by Night",
@@ -55583,7 +55676,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Caress of Steel",
@@ -55675,7 +55768,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Grace Under Pressure",
@@ -55719,11 +55812,18 @@
       {
        "name": "Andy Richards",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Jim Burgess",
+       "roles": [
+        "electronics"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Hold Your Fire",
@@ -55756,19 +55856,26 @@
        ]
       },
       {
-       "name": "Andy Richards",
-       "roles": [
-        "keyboards"
-       ]
-      },
-      {
        "name": "Aimee Mann",
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Andy Richards",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Jim Burgess",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Presto",
@@ -56613,9 +56720,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Linda Pyke",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Karan",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Misplaced Childhood",
@@ -56657,7 +56776,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Clutching at Straws",
@@ -56746,9 +56865,21 @@
         "vocals",
         "keyboards"
        ]
+      },
+      {
+       "name": "Phil Todd",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Jean-Pierre Rasle",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Holidays in Eden",
@@ -60930,6 +61061,36 @@
        ]
       },
       {
+       "name": "Jon Foyle",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Rich Evans",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Dave Desmond",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Nick Stones",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Jon Truscott",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
        "name": "Francis Dunnery",
        "roles": [
         "guitar"
@@ -60942,7 +61103,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "English Electric Part One",
@@ -63329,7 +63490,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Free",
@@ -63384,7 +63545,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fire Make Thunder",
@@ -63610,7 +63771,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -64312,7 +64473,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Wounded",
@@ -65338,19 +65499,13 @@
        ]
       },
       {
-       "name": "Roine Stolt",
-       "roles": [
-        "guitar"
-       ]
-      },
-      {
        "name": "Jordan Rudess",
        "roles": [
         "keyboards"
        ]
       },
       {
-       "name": "Steve Hackett",
+       "name": "Roine Stolt",
        "roles": [
         "guitar"
        ]
@@ -65360,9 +65515,82 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Mark Leniger",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Chris Carmichael",
+       "roles": [
+        "violin",
+        "cello"
+       ]
+      },
+      {
+       "name": "Michael Thurman",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Rachel Rigdon",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Jim Hoke",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Debbie Bresee",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jay Dawson",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Revonna Cooper",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Amy Pippin",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Wade Brown",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Joey Pippin",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Sola Scriptura",
@@ -67063,7 +67291,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Lightbulb Sun",
@@ -67611,13 +67839,57 @@
        ]
       },
       {
-       "name": "Pat Mastelotto",
+       "name": "Peter Chilvers",
        "roles": [
-        "drums"
+        "electronics"
        ]
       },
       {
        "name": "Colin Edwin",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Rick Edwards",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Marianne De Chastelaine",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Pat Mastelotto",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Fabrice Lefebvre",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Andrew Booker",
+       "roles": [
+        "percussion",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Bruce Kaphan",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Pete Morgan",
        "roles": [
         "bass"
        ]
@@ -67629,7 +67901,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Love You to Bits",
@@ -72046,7 +72318,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Breakfast in America",
@@ -72089,9 +72361,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Slyde Hyde",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Gary Mielke",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "...Famous Last Words...",
@@ -72134,9 +72418,27 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Claire Diament",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ann Wilson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nancy Wilson",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Brother Where You Bound",
@@ -72522,9 +72824,33 @@
        ]
       },
       {
+       "name": "June Whiting",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
        "name": "Lindsay Cooper",
        "roles": [
         "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Ted Hobart",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Terry Oldfield",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Chilli Charles",
+       "roles": [
+        "drums"
        ]
       },
       {
@@ -72538,15 +72864,9 @@
        "roles": [
         "vocals"
        ]
-      },
-      {
-       "name": "Terry Oldfield",
-       "roles": [
-        "flute or recorder"
-       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ommadawn",
@@ -73804,9 +74124,27 @@
        "touring_or_session": true
       },
       {
-       "name": "Colin Blunstone",
+       "name": "Duncan Mackay",
        "roles": [
-        "vocals"
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Leach",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Andrew Powell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Phil Kenzie",
+       "roles": [
+        "saxophone or woodwind"
        ]
       },
       {
@@ -73816,7 +74154,7 @@
        ]
       },
       {
-       "name": "Jack Harris",
+       "name": "Colin Blunstone",
        "roles": [
         "vocals"
        ]
@@ -73834,13 +74172,13 @@
        ]
       },
       {
-       "name": "Phil Kenzie",
+       "name": "Jack Harris",
        "roles": [
-        "saxophone or woodwind"
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Eve",
@@ -73897,15 +74235,10 @@
        "touring_or_session": true
       },
       {
-       "name": "Clare Torry",
+       "name": "Duncan Mackay",
        "roles": [
-        "vocals"
-       ]
-      },
-      {
-       "name": "Lesley Duncan",
-       "roles": [
-        "vocals"
+        "keyboards",
+        "other"
        ]
       },
       {
@@ -73919,9 +74252,21 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Clare Torry",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lesley Duncan",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Turn of a Friendly Card",
@@ -74146,7 +74491,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Vulture Culture",
@@ -74318,9 +74663,33 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Salvador Gimenez-Oltra",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Norman Cowan",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "John Heley",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Bob Howes",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Sicilian Defence",
@@ -74973,7 +75342,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "ELO 2",
@@ -76215,7 +76584,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Look at Yourself",
@@ -76262,9 +76631,27 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Ted Osei",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Mac Tontoh",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Loughty Amao",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Demons and Wizards",
@@ -76315,7 +76702,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Magician's Birthday",
@@ -76398,7 +76785,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "High and Mighty",
@@ -76443,7 +76830,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Firefly",
@@ -77074,7 +77461,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Deep Purple in Rock",
@@ -77171,7 +77558,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Perfect Strangers",
@@ -77247,7 +77634,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Abandon",
@@ -77291,9 +77678,27 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Paul Buckmaster",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Beth Hart",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Michael Bradford",
+       "roles": [
+        "guitar"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Rapture of the Deep",
@@ -78532,16 +78937,22 @@
        ]
       },
       {
+       "name": "Reggie McBride",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Malcolm Cecil",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
        "name": "Miquette Giraudy",
        "roles": [
         "keyboards",
         "vocals"
-       ]
-      },
-      {
-       "name": "Reggie McBride",
-       "roles": [
-        "bass"
        ]
       },
       {
@@ -78551,7 +78962,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Green",
@@ -78591,7 +79002,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Live Herald",

@@ -311,13 +311,13 @@ Supertramp|70.45
 Indelibly|71.3||v
 Crime|74.4|+Christine Helliwell/v +Vicky Siebenberg/v|v
 Crisis|75.6||v
-Even|76.95
-Breakfast|78.7
-...Famous|82.2
+Even|76.95||v
+Breakfast|78.7|+Slyde Hyde/t +Gary Mielke/e|v
+...Famous|82.2|+Claire Diament/v +Ann Wilson/v +Nancy Wilson/v|v
 Brother|85.0|+David Gilmour/g +Marty Walsh/g +Scott Gorham/g
 >oldfield
 Tubular Bells|73.2|+Vivian Stanshall/v +Steve Broughton/d +Jon Field/f +Lindsay L. Cooper/b +Mundy Ellis/v +Sally Oldfield/v|v
-Hergest|74.3|+Lindsay Cooper/s +Clodagh Simonds/v +Sally Oldfield/v +Terry Oldfield/f
+Hergest|74.3|+June Whiting/s +Lindsay Cooper/s +Ted Hobart/t +Terry Oldfield/f +Chilli Charles/d +Clodagh Simonds/v +Sally Oldfield/v|v
 Ommadawn|75.5|+Pierre Moerlen/p +Paddy Moloney/x +Leslie Penning/f +Clodagh Simonds/v +Bridget St John/v +Sally Oldfield/v +Herbie/x +Terry Oldfield/f +William Murray/p +David Strange/c +Don Blakeson/t +Julian Bahula/p +Ernest Mothle/p +Lucky Ranku/p +Eddie Tatane/p|v
 Incantations|78.3|+Pierre Moerlen/dp +Maddy Prior/v +Sally Oldfield/v +Terry Oldfield/f +Mike Laird/t
 Platinum|79.7|=Mike Oldfield/gbk, Pierre Moerlen/dp, Hansford Rowe/b, Morris Pert/dp, Peter Lemer/k, Francis Monkman/k, Nico Ramsden/g, Wendy Roberts/v, Benoît Moerlen/p
@@ -331,66 +331,66 @@ Tales|75.9|+Arthur Brown/v +John Miles/v +Terry Sylvester/v +Francis Monkman/k +
 I Robot|77.1|+Allan Clarke/v +Steve Harley/v +Lenny Zakatek/v +Duncan Mackay/k +Andrew Powell/x
 The Turn|80.2|+Elmer Gantry/v +Lenny Zakatek/v
 Eye|82.2|+Mel Collins/s +Colin Blunstone/v +Lenny Zakatek/v +Elmer Gantry/v
-Ammonia|83.8|+Mel Collins/s +Colin Blunstone/v +Lenny Zakatek/v
-Pyramid|78.0|+Colin Blunstone/v +Dean Ford/v +Jack Harris/v +Lenny Zakatek/v +John Miles/v +Phil Kenzie/s
-Eve|79.3|+Clare Torry/v +Lesley Duncan/v +Lenny Zakatek/v +Dave Townsend/v
+Ammonia|83.8|+Mel Collins/s +Colin Blunstone/v +Lenny Zakatek/v|v
+Pyramid|78.0|+Duncan Mackay/k +John Leach/x +Andrew Powell/x +Phil Kenzie/s +Dean Ford/v +Colin Blunstone/v +Lenny Zakatek/v +John Miles/v +Jack Harris/v|v
+Eve|79.3|+Duncan Mackay/kx +Lenny Zakatek/v +Dave Townsend/v +Clare Torry/v +Lesley Duncan/v|v
 Stereotomy|85.4|+Gary Brooker/v +John Miles/v +Graham Dye/v
-Gaudi|86.7|+John Miles/v +Lenny Zakatek/v +Geoff Barradale/v
+Gaudi|86.7|+John Miles/v +Lenny Zakatek/v +Geoff Barradale/v +Salvador Gimenez-Oltra/x +Norman Cowan/x +John Heley/c +Bob Howes/p|v
 >elo
-The Electric|71.4
+The Electric|71.4||v
 ELO 2|72.9
 >heep
-Salisbury|70.75
-Look|71.6|+Manfred Mann/k
-Demons|72.3|+Mark Clarke/bv
-Return|75.3|+Mel Collins/s +B.J. Cole/g
-High|76.3
+Salisbury|70.75||v
+Look|71.6|+Manfred Mann/k +Ted Osei/p +Mac Tontoh/p +Loughty Amao/p|v
+Demons|72.3|+Mark Clarke/bv|v
+Return|75.3|+Mel Collins/s +B.J. Cole/g|v
+High|76.3||v
 Conquest|79.95
 >purple
-Concerto|69.7
-Come|75.6
-Purpen|95.5
-Bananas|103.1
+Concerto|69.7||v
+Come|75.6||v
+Purpen|95.5||v
+Bananas|103.1|+Paul Buckmaster/c +Beth Hart/v +Michael Bradford/g|v
 =1|124.1
 >hillage
 Fish|75.0|=Steve Hillage/gv, Miquette Giraudy/v, Dave Stewart/k, Mike Howlett/b, Pierre Moerlen/dp, Didier Malherbe/sf, Tim Blake/e, Lindsay Cooper/s, Henry Lowther/t
 L|76.5|=Steve Hillage/gv, Miquette Giraudy/kv, Kasim Sulton/b, Roger Powell/k, Willie Wilcox/d, Don Cherry/t
-Motivation|77.6|=Steve Hillage/gv, Miquette Giraudy/kv, Reggie McBride/b, Joe Blocker/d
-Green|78.1|=Steve Hillage/gv, Miquette Giraudy/kv, Curtis Robertson/b, Joe Blocker/d, Nick Mason/d
+Motivation|77.6|=Steve Hillage/gv, Reggie McBride/b, Malcolm Cecil/k, Miquette Giraudy/kv, Joe Blocker/d|v
+Green|78.1|=Steve Hillage/gv, Miquette Giraudy/kv, Curtis Robertson/b, Joe Blocker/d, Nick Mason/d|v
 >softmachine
 The Soft|68.3|-Andy Summers
-Volume|69.15
+Volume|69.15||v
 Third|70.3|+Lyn Dobson/sf +Nick Evans/t +Jimmy Hastings/sf +Rab Spall/n|v
-Fourth|70.8|+Roy Babbington/b +Mark Charig/t +Nick Evans/t +Jimmy Hastings/sf +Alan Skidmore/s
-Fifth|71.9|+John Marshall/d +Roy Babbington/b
-Six|72.9
-Seven|73.6|-Allan Holdsworth
-Bundles|74.5|+Ray Warleigh/f
-Softs|76.1|+Alan Wakeman/s
+Fourth|70.8|+Roy Babbington/b +Mark Charig/t +Nick Evans/t +Jimmy Hastings/sf +Alan Skidmore/s|v
+Fifth|71.9|+John Marshall/d +Roy Babbington/b|v
+Six|72.9||v
+Seven|73.6|-Allan Holdsworth|v
+Bundles|74.5|+Ray Warleigh/f|v
+Softs|76.1|+Alan Wakeman/s|v
 Land|80.7|+John Taylor/k +Dick Morrissey/s +Alan Parker/g
-Hidden|118.0
+Hidden|118.0|+Nick Utteridge/p|v
 Other|122.1|+Roy Babbington/b
 >wholeworld
 Shooting|70.4
 >caravan
-Caravan|68.7|+Jimmy Hastings/f
-If I|70.3|+Jimmy Hastings/sf
+Caravan|68.7|+Jimmy Hastings/f|v
+If I|70.3|+Jimmy Hastings/sf|v
 In the|71.0|+Jimmy Hastings/sf +John Beecham/t +Dave Grinsted/p|v
-Waterloo|72.0|+Lol Coxhill/s +Phil Miller/g +Jimmy Hastings/f
+Waterloo|72.0|+Lol Coxhill/s +Phil Miller/g +Jimmy Hastings/f +Mike Cotton/t +Barry Robinson/s|v
 For|73.6|+Jimmy Hastings/f
-Cunning|75.1
-Blind|76.1|+Jimmy Hastings/s
+Cunning|75.1||v
+Blind|76.1|+Jimmy Hastings/fs|v
 >egg
-Egg|69.9
+Egg|69.9||v
 The Polite|70.6
-The Civil|74.7|+Tim Hodgkinson/s +Lindsay Cooper/s +Jeremy Baines/x +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v
+The Civil|74.7|+Lindsay Cooper/s +Tim Hodgkinson/s +Jeremy Baines/x +Amanda Parsons/v +Ann Rosenthal/v +Barbara Gaskin/v +Maurice Cambridge/s +Stephen Solloway/f +Chris Palmer/s|v
 >khan
 Space|72.2
 >matchingmole
-Matching Mole|71.97|+Dave MacRae/k
+Matching Mole|71.97|+Dave MacRae/k|v
 Matching Mole's|72.6|+Brian Eno/e
 >quietsun
-Main|75.05|+Brian Eno/e +Ian MacCormick/v
+Main|75.05|+Brian Eno/kex +Ian MacCormick/v|v
 >hatfield
 Hatfield|73.95|+Robert Wyatt/v +Geoff Leigh/sf +Jeremy Baines/x +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v
 The Rotters|75.1|+Jimmy Hastings/sf +Mont Campbell/t +Lindsay Cooper/s +Tim Hodgkinson/s +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v|v
@@ -398,42 +398,42 @@ The Rotters|75.1|+Jimmy Hastings/sf +Mont Campbell/t +Lindsay Cooper/s +Tim Hodg
 Gilg|75.4|+Amanda Parsons/v
 >health
 National|77.3|+Alan Gowen/k +Amanda Parsons/v +Jimmy Hastings/sf
-Of Q|78.5|+Georgie Born/c +Peter Blegvad/v +Jimmy Hastings/sf +Phil Minton/tv +Paul Nieman/t +Rick Biddulph/b
-D.S.|81.85|+Elton Dean/s +Jimmy Hastings/sf +Richard Sinclair/v +Barbara Gaskin/v +Amanda Parsons/v
+Of Q|78.5|+Selwyn Baptiste/p +Rick Biddulph/b +Peter Blegvad/v +Georgie Born/c +Jimmy Hastings/sf +Phil Minton/tv +Paul Nieman/t +Keith Thompson/s|v
+D.S.|81.85|+Elton Dean/s +Ted Emmett/t +Barbara Gaskin/v +Jimmy Hastings/sf +Amanda Parsons/v +Richard Sinclair/v +Annie Whitehead/t|v
 >gong
-Camem|71.5
+Camem|71.5|+Eddy Louiss/k +Konstantin Simonovitch/k|v
 Flying|72.95|+Steve Hillage/g
 Angel|73.6
 You|74.5|+Benoît Moerlen/p +Mireille Bauer/p|v
-Shamal|75.95|+Miquette Giraudy/v
-Gazeuse|76.7
-Expresso|77.9|+Mick Taylor/g +Darryl Way/n +Bon Lozaga/g
+Shamal|75.95|+Miquette Giraudy/v +Sandy Colley/v|v
+Gazeuse|76.7||v
+Expresso|77.9|+Mick Taylor/g +Bon Lozaga/g +Darryl Way/n +François Causse/p|v
 2032|109.3
 >moerlen
 Downwind|78.8|+Mike Oldfield/g +Steve Winwood/k +Mick Taylor/g +Didier Malherbe/s +Didier Lockwood/n
 Time|79.5|+Allan Holdsworth/g +Peter Lemer/k +Nico Ramsden/g
 >nucleus
-Elastic|70.0
+Elastic|70.0||v
 We'll|70.7
 Solar|70.95|+Kenny Wheeler/t +Harry Beckett/t +Ron Mathewson/b +Keith Winter/e
 Bella|72.5|+Gordon Beck/k +Trevor Tomkins/p
 >henrycow
 Legend|73.4
-Unrest|74.15
+Unrest|74.15||v
 Desperate|74.9|+Mongezi Feza/t +Nick Evans/t +Geoff Leigh/s +Pierre Moerlen/d +Mont Campbell/t
-In Praise|75.1|+Lindsay Cooper/s +Geoff Leigh/s +Mongezi Feza/t
+In Praise|75.1|+Lindsay Cooper/s +Geoff Leigh/s +Mongezi Feza/t +Phil Becque/e|v
 Western|78.6|+Irène Schweizer/k
 >slapphappy
-Sort|72.4
+Sort|72.4||v
 Slapp|74.1|+Graham Preskett/n
 Desperate|74.9|+Fred Frith/gn +Tim Hodgkinson/ks +John Greaves/b +Chris Cutler/d +Geoff Leigh/s +Mongezi Feza/t +Nick Evans/t +Pierre Moerlen/d +Mont Campbell/t
 >pfm
-Storia|71.8
-Per un|72.7
-Photos|73.3
-L'isola|74.1
-Chocolate|75.6
-Jet|77.1
+Storia|71.8||v
+Per un|72.7||v
+Photos|73.3||v
+L'isola|74.1||v
+Chocolate|75.6||v
+Jet|77.1||v
 >area
 Arbeit|73.4
 >goblin
@@ -443,11 +443,11 @@ Profondo|75.1
 Hot|69.6|=Frank Zappa/gb, Ian Underwood/ks, Captain Beefheart/v, Jean-Luc Ponty/n, Sugarcane Harris/n, Max Bennett/b, Shuggie Otis/b, John Guerin/d, Paul Humphrey/d, Ron Selico/d
 Sheik|78.1
 >rush
-Rush|73.9
-Fly|74.97
-Signals|82.4|+Ben Mink/n
-Power|85.4|+Andy Richards/k
-Hold|87.2|+Andy Richards/k +Aimee Mann/v
+Rush|73.9||v
+Fly|74.97||v
+Signals|82.4|+Ben Mink/n|v
+Power|85.4|+Andy Richards/ke +Jim Burgess/e|v
+Hold|87.2|+Aimee Mann/v +Andy Richards/ke +Jim Burgess/e|v
 >magma
 Mëkanïk|73.3|-Michel Graillier -Gérard Bikialo +Muriel Streisfield/v +Evelyne Razymovski/v +Michele Saulnier/v +Doris Reinhardt/v +Teddy Lasry/tf +Jean-Luc Manderlier/k|v
 >aphrodite
@@ -459,35 +459,35 @@ Cluster & Eno|77.5|+Holger Czukay/b +Asmus Tietchens/e
 Electronic|69.95|+Jimmy Jackson/k
 Zeit|72.4|+Florian Fricke/e +Steve Schroyder/k
 >can
-Soundtracks|70.4|+Malcolm Mooney/v
+Soundtracks|70.4|+Malcolm Mooney/v|v
 >trace
 Trace|74.3
 Birds|75.4
 >focus
-Moving|71.45
+Moving|71.45||v
 Focus 3|72.6
-Hamburger|74.2
+Hamburger|74.2||v
 >marillion
 Script|82.95
-Fugazi|84.0
-Misplaced|85.3
+Fugazi|84.0|+Linda Pyke/v +Chris Karan/p|v
+Misplaced|85.3||v
 Clutching|87.3|+Tessa Niles/v
-Seasons|89.4
+Seasons|89.4|+Phil Todd/s +Jean-Pierre Rasle/x|v
 >bbt
-The Underfall|109.4|+Francis Dunnery/g +Jem Godfrey/k
+The Underfall|109.4|+Jon Foyle/c +Rich Evans/t +Dave Desmond/t +Nick Stones/t +Jon Truscott/t +Francis Dunnery/g +Jem Godfrey/k|v
 >osi
-Office|102.8|+Steven Wilson/v
-Blood|109.0|+Mikael Åkerfeldt/v +Tim Bowness/v
+Office|102.8|+Steven Wilson/v|v
+Blood|109.0|+Mikael Åkerfeldt/v +Tim Bowness/v|v
 >nealmorse
 Testimony|103.55|+Kerry Livgren/g
-?|105.4|+Roine Stolt/g +Jordan Rudess/k +Steve Hackett/g +Alan Morse/g
+?|105.4|+Jordan Rudess/k +Roine Stolt/g +Alan Morse/g +Steve Hackett/g +Mark Leniger/g +Chris Carmichael/nc +Michael Thurman/t +Rachel Rigdon/n +Jim Hoke/s +Debbie Bresee/v +Jay Dawson/x +Revonna Cooper/v +Amy Pippin/v +Wade Brown/v +Joey Pippin/v|v
 Momentum|111.98|+Steve Morse/g
 >seawithin
 The Sea|117.8|+Jon Anderson/v +Jordan Rudess/k +Rob Townsend (sax)/s
 >glasshammer
 Culture|107.3|+Jon Anderson/v +David Ragsdale/n
 >porcupine
-Stupid|98.6|+Theo Travis/sf
+Stupid|98.6|+Theo Travis/sf|v
 Deadwing|104.8|+Adrian Belew/g +Mikael Åkerfeldt/vg
 Fear|106.9|+Alex Lifeson/g +Robert Fripp/g|v
 In Absentia|102.25|+Aviv Geffen/v|v
@@ -495,7 +495,7 @@ In Absentia|102.25|+Aviv Geffen/v|v
 Loveblows|92.5|+Richard Barbieri/k +Mick Karn/b +Steve Jansen/d
 Flowermouth|93.7|+Robert Fripp/g +Mel Collins/s +Ian Carr/t +Richard Barbieri/k +Steve Jansen/d +Chris Maitland/d
 Returning|100.6|+Theo Travis/s +Colin Edwin/b +Ian Carr/t +Steve Jansen/d
-Schoolyard|107.6|+Theo Travis/sf +Pat Mastelotto/d +Colin Edwin/b +Gavin Harrison/d
+Schoolyard|107.6|+Theo Travis/sf +Peter Chilvers/e +Colin Edwin/b +Rick Edwards/p +Marianne De Chastelaine/c +Pat Mastelotto/dp +Fabrice Lefebvre/x +Andrew Booker/pe +Bruce Kaphan/g +Pete Morgan/b +Gavin Harrison/d|v
 Love You|119.0|+Adam Holzman/k
 >swilson
 Insurgentes|108.5|=Steven Wilson/gvk, Gavin Harrison/d, Tony Levin/b, Jordan Rudess/k, Theo Travis/sf, Clodagh Simonds/v, Michiyo Yagi/x, Sand Snowman/g
@@ -538,9 +538,9 @@ Quiet|117.1|+Neil Pepper/b +Karl Groom/gk +Roy Keyworth/g +Christina Booth/v +Sa
 No Fear|116.3|+Martin Orford/kfv
 More Questions|124.3|+Martin Orford/kfv
 >enchant
-A Blueprint|93.4|+Steve Rothery/g
+A Blueprint|93.4|+Steve Rothery/g|v
 >planetx
-Quantum|106.8|+Allan Holdsworth/g +Jimmy Johnson/b
+Quantum|106.8|+Allan Holdsworth/g +Jimmy Johnson/b|v
 >queensryche
 Hear|96.9|+David Ragsdale/n
 >ozric
