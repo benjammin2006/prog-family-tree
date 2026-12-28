@@ -17,7 +17,7 @@ The README explains the project. `docs/data-format.md` covers the file formats a
 4. Run `python3 tools/next_albums.py check` and `python3 tests/test_page.py`. Both must pass.
 5. Commit the generated files along with their sources, then push. The live site, prog.benguerrero.com, is served from this repo, so a push to `main` publishes it.
 
-Run `python3 tests/test_verify.py` too if you touched `tools/`.
+Run `python3 tests/test_verify.py` and `python3 tests/test_links.py` too if you touched `tools/`. After adding albums, run `python3 tools/album_links.py` to find their listening links.
 
 If a nightly job pushed in the meantime, rebase and rebuild. Resolve conflicts in the source files, never in the generated ones.
 
