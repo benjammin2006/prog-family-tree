@@ -109,37 +109,37 @@ A Trick|75.9||v
 Wind|76.75||v
 ...And|77.9|-Chester Thompson -Daryl Stuermer|v
 Duke|79.95|-Chester Thompson -Daryl Stuermer +David Hentschel/v|v
-Abacab|81.4|-Chester Thompson -Daryl Stuermer
-Genesis|83.5|-Chester Thompson -Daryl Stuermer
-Invisible|86.0|-Chester Thompson -Daryl Stuermer
-We Can't|91.4|-Chester Thompson -Daryl Stuermer
-Calling|97.3
+Abacab|81.4|-Chester Thompson -Daryl Stuermer|v
+Genesis|83.5|-Chester Thompson -Daryl Stuermer|v
+Invisible|86.0|-Chester Thompson -Daryl Stuermer|v
+We Can't|91.4|-Chester Thompson -Daryl Stuermer|v
+Calling|97.3||v
 >brandx
-Unorthodox|75.75
-Moroccan|76.9
-Livestock|77.5
+Unorthodox|75.75|+Jack Lancaster/s|v
+Moroccan|76.9||v
+Livestock|77.5||v
 Masques|78.5|-Mike Miller
 Product|79.4
 Do They|79.4
-X-Comm|92.3|-Pierre Moerlen
+X-Comm|92.3|+Danny Wilding/f -Pierre Moerlen|v
 Manifest|96.5|-Pierre Moerlen +Franz Pusch/k +Marc Wagnon/p
 >hackett
 Voyage|75.5|=Steve Hackett/gvk, Mike Rutherford/bg, Phil Collins/dv, John Hackett/fk, John Acock/k, Sally Oldfield/v, Percy Jones/b, John Gustafson/b, Robin Miller/s, Nigel Warren-Green/c|v
 Please|78.0|=Steve Hackett/gvk, John Hackett/fk, John Acock/k, Chester Thompson/dp, Phil Ehart/dp, Steve Walsh/v, Tom Fowler/b, Graham Smith/n, Dave LeBolt/k, Randy Crawford/v, Richie Havens/v
-Spectral|79.1
-Defector|80.2
-Cured|81.2|=Steve Hackett/gvb, Nick Magnus/k, John Hackett/fk, Bimbo Acock/s
+Spectral|79.1||v
+Defector|80.2||v
+Cured|81.2|=Steve Hackett/gvb, Nick Magnus/k, John Hackett/fk, Bimbo Acock/s|v
 Highly|82.7
 Out of|109.3|+Chris Squire/b +Anthony Phillips/g
 Beyond|111.4|+Chris Squire/b
 >gtr
 GTR|85.8
 >roxy
-Roxy|72.2
-For Your|73.1|-Rik Kenton
-Stranded|73.7|-Sal Maida
-Country|74.6|-Sal Maida
-Siren|75.6|-John Wetton -Rick Wills
+Roxy|72.2||v
+For Your|73.1|-Rik Kenton|v
+Stranded|73.7|+Chris Laurence/b +Chris Thomas/b -Sal Maida|v
+Country|74.6|-Sal Maida|v
+Siren|75.6|-John Wetton -Rick Wills|v
 Manifesto|78.9|+Alan Spenner/b
 Flesh|80.1|
 Avalon|82.0|+Yanick Étienne/v +Fonzi Thornton/v
@@ -149,7 +149,7 @@ Listen|77.4|=Phil Manzanera/gk, Bill MacCormick/bv, Paul Thompson/d, Simon Ainle
 >curvedair
 Second|71.3
 Phantas|72.2
-Air Cut|73.2
+Air Cut|73.2||v
 Midnight|75.5
 Airborne|76.4|+Alex Richman/k
 >wolf
@@ -160,64 +160,64 @@ Night|74.3||v
 Music|68.2
 Family|68.9|+Nicky Hopkins/k
 A Song|69.95
-Anyway|70.7
+Anyway|70.7||v
 Fearless|71.6
-Bandstand|72.3
+Bandstand|72.3|+Linda Lewis/v|v
 It's|73.2
 >tull
 This|68.6
-Stand|69.3
-Benefit|70.1|+John Evan/k
+Stand|69.3|+Andy Johns/b|v
+Benefit|70.1|+John Evan/k|v
 Aqualung|71.0||v
 Thick|71.97||v
 A Passion|73.2||v
-War|74.2
-Minstrel|75.4
+War|74.2||v
+Minstrel|75.4|+Rita Eddowes/n +Elizabeth Edwards/n +Patrick Halling/n +Bridget Procter/n +Katharine Thulborn/c|v
 Too Old|75.97|+Maddy Prior/v +Angela Allen/v
 Songs|76.9||v
-Heavy|77.95|+Darryl Way/n
+Heavy|77.95|+Darryl Way/n|v
 Stormwatch|79.4
-A|80.6
-The Broad|82.2
-Under|84.3|-Paul Burgess
-Crest|87.2|-Peter-John Vettese +Gerry Conway/d +Ric Sanders/n
-Rock|89.3|+Peter-John Vettese/k
-Roots|95.2
-RökF|122.9
+A|80.6||v
+The Broad|82.2||v
+Under|84.3|-Paul Burgess|v
+Crest|87.2|-Peter-John Vettese +Gerry Conway/d +Ric Sanders/n|v
+Rock|89.3|+Peter-John Vettese/k|v
+Roots|95.2|+Steve Bailey/b|v
+RökF|122.9|+Unnur Birna/v|v
 Curious|124.8
 >giant
 Gentle|70.6
-Acquiring|71.2
-Three|71.9
+Acquiring|71.2|+Paul Cosh/tk +Tony Visconti/fp +Chris Thomas/e|v
+Three|71.9|+Calvin Shulman/v|v
 Octopus|72.6||v
-In a Glass|73.6
-The Power|73.98
+In a Glass|73.6||v
+The Power|73.98||v
 Free|75.3
-Interview|76.2
-The Missing|77.4
-Giant|78.5
-Civilian|79.95
+Interview|76.2||v
+The Missing|77.4||v
+Giant|78.5||v
+Civilian|79.95||v
 >vdgg
-The Aerosol|69.2|-Chris Judge Smith +Jeff Peach/f
-The Least|70.1|+Mike Hurwitz/c +Gerry Salisbury/t
-H to|70.7|+Nic Potter/b +Robert Fripp/g
+The Aerosol|69.2|-Chris Judge Smith +Jeff Peach/f|v
+The Least|70.1|+Mike Hurwitz/c +Gerry Salisbury/t|v
+H to|70.7|+Nic Potter/b +Robert Fripp/g|v
 Pawn|71.6|+Robert Fripp/g|v
-Godbluff|75.5
-Still|75.9
-World|76.4
+Godbluff|75.5||v
+Still|75.9||v
+World|76.4||v
 The Quiet|77.4|+David Jackson/s|v
-Present|105.2
+Present|105.2||v
 >renaissance
-Renaissance|69.7
-Illusion|70.5|+Michael Dunford/g +Terry Crowe/v +Terry Slade/d +Neil Korner/b +Don Shin/k
+Renaissance|69.7||v
+Illusion|70.5|+Michael Dunford/g +Terry Crowe/v +Terry Slade/d +Neil Korner/b +Don Shin/k|v
 Prologue|72.5|+Francis Monkman/e
-Ashes|73.5|+Andy Powell (Wishbone Ash)/g
-Turn|74.2
+Ashes|73.5|+Andy Powell (Wishbone Ash)/g|v
+Turn|74.2||v
 Schehe|75.4
-Novella|76.7
-A Song|78.2
-Azure|79.2
-Camera|81.5
+Novella|76.7||v
+A Song|78.2||v
+Azure|79.2||v
+Camera|81.5||v
 Time-L|83.2
 Grandine|112.7|+Ian Anderson/f +John Wetton/v +David J. Keyes/b +Jason Hart/k
 >illusion
@@ -226,25 +226,25 @@ Illusion|78.1|+Paul Samwell-Smith/v|v
 Enchanted|79.1|+Chas Cronk/b +Tony Fernandez/d +Keith Relf/vg|v
 >strawbs
 Strawbs|69.0
-Dragonfly|69.9|+Rick Wakeman/k +Claire Deniz/c +Paul Brett/g
-Just|70.5
-From|71.2
-Grave|71.8
-Bursting|72.9
-All Our|67.6
-Hero and|73.9
-Ghosts|74.7
-Deadlines|78.0|-Brian Willoughby -Andy Richards +Dave Lambert/gv +Robert Kirby/k +John Mealing/k
+Dragonfly|69.9|+Claire Deniz/c +Tony Visconti/f +Rick Wakeman/k +Paul Brett/g +Bjarne Rostvold/d|v
+Just|70.5||v
+From|71.2||v
+Grave|71.8|+Trevor Lucas/v +Anne Collins/v|v
+Bursting|72.9||v
+All Our|67.6|+Ken Gudmand/d +Cy Nicklin/x|v
+Hero and|73.9|+Claire Deniz/c|v
+Ghosts|74.7|+Claire Deniz/c|v
+Deadlines|78.0|-Brian Willoughby -Andy Richards +Dave Lambert/gv +Robert Kirby/k +John Mealing/k|v
 >floyd
 The Piper|67.4||v
-A Saucer|68.1
+A Saucer|68.1|+Norman Smith/dv|v
 Atom|70.5|+Ron Geesin/x
-Meddle|71.5
+Meddle|71.5||v
 The Dark|72.9|+Dick Parry/s +Clare Torry/v +Doris Troy/v +Lesley Duncan/v +Liza Strike/v +Barry St. John/v|v
 Wish|75.4|+Dick Parry/s +Roy Harper/v +Venetta Fields/v +Carlena Williams/v +Stéphane Grappelli/n|v
-Animals|76.7
+Animals|76.7||v
 The Wall|79.6|+Bob Ezrin/kp +Michael Kamen/k +Jeff Porcaro/d +Joe Porcaro/d +Bruce Johnston/v +Toni Tennille/v +Vicki Brown/v +Clare Torry/v +Jim Haas/v +Frank Marocco/x
-The Final|82.9|+Michael Kamen/k +Andy Bown/k +Raphael Ravenscroft/s +Andy Newmark/d
+The Final|82.9|+Michael Kamen/k +Andy Bown/k +Ray Cooper/p +Andy Newmark/d +Raphael Ravenscroft/s +Doreen Chanter/v +Irene Chanter/v|v
 A Moment|87.1|+Tony Levin/b +Jon Carin/k +Carmine Appice/d +Jim Keltner/d +Tim Renwick/g +Scott Page/s +Patrick Leonard/k +Bob Ezrin/k
 The Division|93.9|+Guy Pratt/b +Jon Carin/k +Dick Parry/s +Tim Renwick/g +Gary Wallis/dp +Michael Kamen/k +Durga McBroom/v +Sam Brown/v +Carol Kenyon/v
 >hawkwind
@@ -253,13 +253,13 @@ In Search|71.5
 Doremi|72.8|-Robert Calvert
 Hall|74.1
 Warrior|75.25|+Michael Moorcock/v
-Astounding|76.3
-Quark|77.2
+Astounding|76.3||v
+Quark|77.2||v
 25|78.6
-Levitation|80.6
-Sonic|81.5|-Nik Turner +Michael Moorcock/v
+Levitation|80.6||v
+Sonic|81.5|-Nik Turner +Michael Moorcock/v|v
 >colosseum
-Those|68.95|+Jim Roche/g +Henry Lowther/t
+Those|68.95|+Jim Roche/g +Henry Lowther/t|v
 Valentyne|69.6
 Daughter|70.72|+Mark Clarke/b +Barbara Thompson/s
 Colosseum|71.3
@@ -271,46 +271,46 @@ Strange|76.1||v
 Electric|77.1||v
 War|77.6||v
 >greenslade
-Greenslade|72.95
-Bedside|73.7
+Greenslade|72.95||v
+Bedside|73.7||v
 Spyglass|74.5|+Clem Clempson/g +Andy Roberts/g
-Time|75.1
+Time|75.1|+Barry Morgan/p +Ann Simmons/v +Jill MacIntosh/v|v
 >bruford
-Feels|77.6|+John Goodsall/g +Kenny Wheeler/t
+Feels|77.6|+John Goodsall/g +Kenny Wheeler/t|v
 One|79.1
-Gradually|79.95|+Georgie Born/c +Barbara Gaskin/v +Amanda Parsons/v
+Gradually|79.95|+Georgie Born/c +Barbara Gaskin/v +Amanda Parsons/v|v
 >camel
-Camel|72.6
-Mirage|73.9
+Camel|72.6||v
+Mirage|73.9||v
 The Snow|75.2|+David Bedford/x
-Moon|76.1
+Moon|76.1||v
 Rain|77.3|+Brian Eno/e +Martin Drover/t +Malcolm Griffiths/t
 Breath|78.5|+Dave Sinclair/k
 I Can|79.6|+Phil Collins/p +Rupert Hine/v
-Nude|80.95|-Kit Watkins +Duncan Mackay/k +Jan Schelhaas/k
+Nude|80.95|+Duncan Mackay/k +Jan Schelhaas/k +Chris Green/c +Gasper Lawal/p +Herbie Flowers/t -Kit Watkins|v
 The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d
 Stationary|84.1|+Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/b
 A Nod|102.0|+Terry Carleton/dpv +JR Johnston/v|v
 >procol
 Procol Harum|67.55
-Shine|68.4
-A Salty|69.2
-Home|70.2
-Broken|71.1
-Grand|72.9
+Shine|68.4||v
+A Salty|69.2|+John "Kellogs" Kalinowski/x|v
+Home|70.2||v
+Broken|71.1||v
+Grand|72.9|+Christiane Legrand/v|v
 Exotic|74.1
-Something|76.9
+Something|76.9||v
 >moodies
-Days|67.8
-In Search|68.4
-Seventh|72.5
+Days|67.8||v
+In Search|68.4||v
+Seventh|72.5||v
 Octave|78.0
 Long|80.8
 >supertramp
 Supertramp|70.45
-Indelibly|71.3
+Indelibly|71.3||v
 Crime|74.4|+Christine Helliwell/v +Vicky Siebenberg/v|v
-Crisis|75.6
+Crisis|75.6||v
 Even|76.95
 Breakfast|78.7
 ...Famous|82.2

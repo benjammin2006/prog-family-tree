@@ -9438,7 +9438,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Genesis",
@@ -9470,7 +9470,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Invisible Touch",
@@ -9502,7 +9502,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "We Can't Dance",
@@ -9534,7 +9534,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Calling All Stations",
@@ -9579,7 +9579,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -9986,9 +9986,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Jack Lancaster",
+       "roles": [
+        "saxophone or woodwind"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Moroccan Roll",
@@ -10030,7 +10036,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Livestock",
@@ -10078,7 +10084,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Masques",
@@ -10262,9 +10268,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Danny Wilding",
+       "roles": [
+        "flute or recorder"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Manifest Destiny",
@@ -11223,7 +11235,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Defector",
@@ -11271,7 +11283,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Cured",
@@ -11309,7 +11321,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Highly Strung",
@@ -12351,7 +12363,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "For Your Pleasure",
@@ -12401,7 +12413,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Stranded",
@@ -12450,9 +12462,21 @@
         "bass"
        ],
        "touring_or_session": true
+      },
+      {
+       "name": "Chris Laurence",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Chris Thomas",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Country Life",
@@ -12503,7 +12527,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Siren",
@@ -12554,7 +12578,7 @@
        "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Manifesto",
@@ -13483,7 +13507,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Midnight Wire",
@@ -14289,7 +14313,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Fearless",
@@ -14379,9 +14403,15 @@
         "guitar",
         "vocals"
        ]
+      },
+      {
+       "name": "Linda Lewis",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "It's Only a Movie",
@@ -15275,9 +15305,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Andy Johns",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Benefit",
@@ -15321,7 +15357,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Aqualung",
@@ -15497,7 +15533,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Minstrel in the Gallery",
@@ -15539,9 +15575,39 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Rita Eddowes",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Elizabeth Edwards",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Patrick Halling",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Bridget Procter",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Katharine Thulborn",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Too Old to Rock 'n' Roll: Too Young to Die!",
@@ -15699,7 +15765,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Stormwatch",
@@ -15794,7 +15860,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Broadsword and the Beast",
@@ -15838,7 +15904,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Under Wraps",
@@ -15876,7 +15942,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Crest of a Knave",
@@ -15925,7 +15991,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Rock Island",
@@ -15975,7 +16041,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Catfish Rising",
@@ -16026,9 +16092,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Steve Bailey",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "J-Tull Dot Com",
@@ -16096,9 +16168,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Unnur Birna",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Curious Ruminant",
@@ -16493,9 +16571,29 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Paul Cosh",
+       "roles": [
+        "brass",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Visconti",
+       "roles": [
+        "flute or recorder",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Chris Thomas",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Three Friends",
@@ -16545,9 +16643,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Calvin Shulman",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Octopus",
@@ -16645,7 +16749,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Power and the Glory",
@@ -16690,7 +16794,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Free Hand",
@@ -16779,7 +16883,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Missing Piece",
@@ -16824,7 +16928,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Giant for a Day!",
@@ -16868,7 +16972,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Civilian",
@@ -16913,7 +17017,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -17268,7 +17372,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Least We Can Do Is Wave to Each Other",
@@ -17324,7 +17428,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "H to He, Who Am the Only One",
@@ -17374,7 +17478,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Pawn Hearts",
@@ -17458,7 +17562,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Still Life",
@@ -17498,7 +17602,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "World Record",
@@ -17538,7 +17642,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Quiet Zone/The Pleasure Dome",
@@ -17622,7 +17726,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Trisector",
@@ -18093,7 +18197,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Illusion",
@@ -18166,7 +18270,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Prologue",
@@ -18264,7 +18368,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Turn of the Cards",
@@ -18307,7 +18411,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Scheherazade and Other Stories",
@@ -18393,7 +18497,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "A Song for All Seasons",
@@ -18436,7 +18540,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Azure d'Or",
@@ -18479,7 +18583,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Camera Camera",
@@ -18522,7 +18626,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Time-Line",
@@ -19404,15 +19508,21 @@
        ]
       },
       {
-       "name": "Rick Wakeman",
-       "roles": [
-        "keyboards"
-       ]
-      },
-      {
        "name": "Claire Deniz",
        "roles": [
         "cello"
+       ]
+      },
+      {
+       "name": "Tony Visconti",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Rick Wakeman",
+       "roles": [
+        "keyboards"
        ]
       },
       {
@@ -19420,9 +19530,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Bjarne Rostvold",
+       "roles": [
+        "drums"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Just a Collection of Antiques and Curios",
@@ -19464,7 +19580,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "From the Witchwood",
@@ -19506,7 +19622,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Grave New World",
@@ -19546,9 +19662,21 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Trevor Lucas",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Anne Collins",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bursting at the Seams",
@@ -19594,7 +19722,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "All Our Own Work",
@@ -19626,9 +19754,21 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Ken Gudmand",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Cy Nicklin",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Hero and Heroine",
@@ -19670,9 +19810,15 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Claire Deniz",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ghosts",
@@ -19714,9 +19860,15 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Claire Deniz",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Nomadness",
@@ -19791,7 +19943,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Don't Say Goodbye",
@@ -20284,9 +20436,16 @@
         "guitar",
         "vocals"
        ]
+      },
+      {
+       "name": "Norman Smith",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "More",
@@ -20387,7 +20546,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Obscured by Clouds",
@@ -20579,7 +20738,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Wall",
@@ -20723,9 +20882,9 @@
        ]
       },
       {
-       "name": "Raphael Ravenscroft",
+       "name": "Ray Cooper",
        "roles": [
-        "saxophone or woodwind"
+        "percussion"
        ]
       },
       {
@@ -20733,9 +20892,27 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Raphael Ravenscroft",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Doreen Chanter",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Irene Chanter",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "A Momentary Lapse of Reason",
@@ -22301,7 +22478,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Quark, Strangeness and Charm",
@@ -22345,7 +22522,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "25 Years On",
@@ -22433,7 +22610,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Sonic Attack",
@@ -22476,7 +22653,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Church of Hawkwind",
@@ -23012,7 +23189,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Valentyne Suite",
@@ -23838,7 +24015,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bedside Manners Are Extra",
@@ -23874,7 +24051,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Spyglass Guest",
@@ -23957,9 +24134,27 @@
         "bass",
         "guitar"
        ]
+      },
+      {
+       "name": "Barry Morgan",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Ann Simmons",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jill MacIntosh",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Large Afternoon",
@@ -24132,7 +24327,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "One of a Kind",
@@ -24218,7 +24413,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -24675,7 +24870,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Mirage",
@@ -24715,7 +24910,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Snow Goose",
@@ -24801,7 +24996,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Rain Dances",
@@ -25029,9 +25224,27 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Chris Green",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Gasper Lawal",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Herbie Flowers",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Single Factor",
@@ -25733,7 +25946,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "A Salty Dog",
@@ -25780,9 +25993,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "John \"Kellogs\" Kalinowski",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Home",
@@ -25825,7 +26044,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Broken Barricades",
@@ -25865,7 +26084,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Grand Hotel",
@@ -25912,9 +26131,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Christiane Legrand",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Exotic Birds and Fruit",
@@ -26023,7 +26248,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Prodigal Stranger",
@@ -26622,7 +26847,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In Search of the Lost Chord",
@@ -26666,7 +26891,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "On the Threshold of a Dream",
@@ -26744,7 +26969,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Octave",
@@ -71674,7 +71899,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Crime of the Century",
@@ -71776,7 +72001,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Even in the Quietest Moments...",
