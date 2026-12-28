@@ -144,9 +144,93 @@
         "guitar",
         "keyboards"
        ]
+      },
+      {
+       "name": "Ted Barker",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Cliff Hardy",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Raymond Cohen",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Gerry Fields",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Kelly Isaccs",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Boris Pecker",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "William Reid",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "G. Salisbury",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "John Coulling",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Rebecca Patten",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Alan Ford",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Charles Tunnell",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Mike Hill",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nicky Hopkins",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -1432,9 +1516,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Tim Faulkner",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -1848,7 +1938,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Nice",
@@ -2247,9 +2337,27 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Ron Aspery",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Colin Hodgkinson",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Graham Smith (harmonica)",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Love Beach",
@@ -2305,7 +2413,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Black Moon",
@@ -3944,20 +4052,7 @@
        ]
       },
       {
-       "name": "Michael Sturgis",
-       "roles": [
-        "drums"
-       ]
-      },
-      {
        "name": "Steve Howe",
-       "roles": [
-        "guitar"
-       ],
-       "touring_or_session": true
-      },
-      {
-       "name": "Keith More",
        "roles": [
         "guitar"
        ],
@@ -3974,9 +4069,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Anthony Glynne",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Nigel Glockler",
+       "roles": [
+        "drums"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Aria",
@@ -4032,9 +4139,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Hugh McDowell",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Omega",
@@ -5776,9 +5889,16 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "David Foster",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Yes Album",
@@ -6681,9 +6801,15 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Gerard Johnson",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Quest",
@@ -6966,7 +7092,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Out of Our Hands",
@@ -6999,7 +7125,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Flash Featuring Ray Bennett & Colin Carter",
@@ -7120,7 +7246,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "White Lady",
@@ -7157,9 +7283,90 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Bryn Haworth",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Barry Bailey",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Allen Toussaint",
+       "roles": [
+        "keyboards",
+        "percussion",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Carl Blouin",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Alvin Thomas",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Lester Caliste",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "John Lango",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Mercedes Davis",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Joan Harmon",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Teresipa Henry",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Bobby Montgomery",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jessie Smith",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -7836,9 +8043,46 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Dick Morrissey",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "David Coker",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sally Grace",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Dennis Clarke",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Claire Hamill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Carol Kenyon",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Private Collection",
@@ -8420,9 +8664,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Chris Stewart",
+       "roles": [
+        "drums"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Trespass",
@@ -16556,7 +16806,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Present",
@@ -17683,9 +17933,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Paul Samwell-Smith",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Enchanted Caress",
@@ -19330,9 +19586,15 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Stéphane Grappelli",
+       "roles": [
+        "violin"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Animals",
@@ -22007,7 +22269,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Living in Fear",
@@ -22036,7 +22298,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -22186,7 +22448,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Electric Savage",
@@ -22219,7 +22481,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "War Dance",
@@ -22252,7 +22514,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -23770,9 +24032,23 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Terry Carleton",
+       "roles": [
+        "drums",
+        "percussion",
+        "vocals"
+       ]
+      },
+      {
+       "name": "JR Johnston",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -35492,7 +35768,46 @@
     {
      "title": "Darwin!",
      "year": 1972,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Francesco Di Giacomo",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Vittorio Nocenzi",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Gianni Nocenzi",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Marcello Todaro",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Renato D'Angelo",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Pierluigi Calderoni",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Io sono nato libero",
@@ -39541,25 +39856,50 @@
        ]
       },
       {
-       "name": "Michel Graillier",
-       "roles": [
-        "keyboards"
-       ]
-      },
-      {
-       "name": "Gérard Bikialo",
-       "roles": [
-        "keyboards"
-       ]
-      },
-      {
        "name": "René Garber",
        "roles": [
         "saxophone or woodwind"
        ]
+      },
+      {
+       "name": "Muriel Streisfield",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Evelyne Razymovski",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Michele Saulnier",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Doris Reinhardt",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Teddy Lasry",
+       "roles": [
+        "brass",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Jean-Luc Manderlier",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ẁurdah Ïtah",

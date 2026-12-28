@@ -1,6 +1,6 @@
 # band id lines start with ">"; then  title prefix | recording date (minus 1900) | +guest/roles -absent   or   =full list   | v if checked
 >ggf
-The Cheerful|67.9
+The Cheerful|67.9|+Ted Barker/t +Cliff Hardy/t +Raymond Cohen/n +Gerry Fields/n +Kelly Isaccs/n +Boris Pecker/n +William Reid/n +G. Salisbury/n +John Coulling/n +Rebecca Patten/n +Alan Ford/c +Charles Tunnell/c +Mike Hill/k +Nicky Hopkins/k|v
 >crimson
 In the Court|69.6||v
 In the Wake|70.2|+Gordon Haskell/v +Keith Tippett/k|v
@@ -14,12 +14,12 @@ Beat|82.2||v
 Three|84.0||v
 Thrak|94.8||v
 The Constru|100.1||v
-The Power|102.9
+The Power|102.9|+Tim Faulkner/v|v
 >mcgiles
 McDonald|70.4|+Steve Winwood/k +Michael Blakesley/t|v
 >nice
 The Thoughts|67.8||v
-Ars|68.85|+Malcolm Langstaff/g
+Ars|68.85|+Malcolm Langstaff/g|v
 Nice|69.5||v
 Five|69.8
 Elegy|69.98||v
@@ -30,9 +30,9 @@ Pictures|71.2||v
 Trilogy|72.0||v
 Brain|73.6||v
 Works Volume 1|76.8|+Joe Walsh/gv|v
-Works Volume 2|76.8
+Works Volume 2|76.8|+Ron Aspery/s +Colin Hodgkinson/b +Graham Smith (harmonica)/x|v
 Love|78.3||v
-Emerson, Lake & Powell|85.9
+Emerson, Lake & Powell|85.9||v
 Black|91.8||v
 In the Hot|94.3|+Bill Wray/v +Paula Mattioli/v +Kristen Olsen/v +Tim Pierce/g +Richard Baker/e +Brian Foraker/e +Keith Wechsler/e +Fred White/v +Ricky Nelson/v +Lynn B. Davis/v +Linda McCrary/v|v
 >three
@@ -49,8 +49,8 @@ Nice|73.3||v
 Asia|81.7||v
 Alpha|83.2||v
 Astra|85.3||v
-Aqua|91.7|+Carl Palmer/d +Simon Phillips/d
-Phoenix|107.9
+Aqua|91.7|-Michael Sturgis -Keith More +Carl Palmer/d +Simon Phillips/d +Anthony Glynne/g +Nigel Glockler/d|v
+Phoenix|107.9|+Hugh McDowell/c|v
 Omega|110.1||v
 XXX|112.2||v
 Gravitas|113.9|+Katinka Kleijn/c|v
@@ -62,7 +62,7 @@ Night|79.4||v
 Synd|104.9||v
 >yes
 Yes|69.4||v
-Time and|69.95
+Time and|69.95|+David Foster/vg|v
 The Yes Album|70.9|+Colin Goldring/f|v
 Fragile|71.7||v
 Close|72.4||v
@@ -81,25 +81,25 @@ Open|97.6|+Steve Porcaro/k|v
 The Ladder|99.4|+Randy Raine-Reusch/xp +Rhys Fulber/e +Tom Keenlyside/fs +Derry Burns/t +Rod Murray/t +Tom Colclough/s +Neil Nicholson/t|v
 Magnification|101.3|-Tom Brislin|v
 Fly|111.3|+Trevor Horn/v +Oliver Wakeman/k
-Heaven|114.1
+Heaven|114.1|+Gerard Johnson/k|v
 The Quest|121.0||v
 Mirror|122.7||v
 >flash
 Flash|71.9||v
-In the|72.6|-Tony Kaye
-Out|73.4|-Tony Kaye
+In the|72.6|-Tony Kaye|v
+Out|73.4|-Tony Kaye|v
 >badger
-One|72.95
-White|74.2
+One|72.95||v
+White|74.2|+Jeff Beck/g +Bryn Haworth/g +Barry Bailey/g +Allen Toussaint/kpv +Carl Blouin/sf +Alvin Thomas/s +Lester Caliste/t +John Lango/t +Mercedes Davis/v +Joan Harmon/v +Teresipa Henry/v +Bobby Montgomery/v +Jessie Smith/v|v
 >refugee
 Refugee|74.1||v
 >abwh
 Anderson|88.95|+Matt Clifford/k +Milton McDonald/g +Francis Dunnery/v +Deborah Anderson/v +Tessa Niles/v +Carol Kenyon/v|v
 >jonvangelis
 Short|79.5|+Raphael Preston/g|v
-The Friends|81.3
+The Friends|81.3|+Dick Morrissey/sf +David Coker/v +Sally Grace/v +Dennis Clarke/s +Claire Hamill/v +Carol Kenyon/v|v
 >genesis
-From|68.7
+From|68.7|+Chris Stewart/d|v
 Trespass|70.5||v
 Nursery|71.6||v
 Foxtrot|72.7||v
@@ -205,7 +205,7 @@ Pawn|71.6|+Robert Fripp/g|v
 Godbluff|75.5
 Still|75.9
 World|76.4
-The Quiet|77.4|+David Jackson/s
+The Quiet|77.4|+David Jackson/s|v
 Present|105.2
 >renaissance
 Renaissance|69.7
@@ -222,7 +222,7 @@ Time-L|83.2
 Grandine|112.7|+Ian Anderson/f +John Wetton/v +David J. Keyes/b +Jason Hart/k
 >illusion
 Out|77.3||v
-Illusion|78.1
+Illusion|78.1|+Paul Samwell-Smith/v|v
 Enchanted|79.1|+Chas Cronk/b +Tony Fernandez/d +Keith Relf/vg|v
 >strawbs
 Strawbs|69.0
@@ -241,7 +241,7 @@ A Saucer|68.1
 Atom|70.5|+Ron Geesin/x
 Meddle|71.5
 The Dark|72.9|+Dick Parry/s +Clare Torry/v +Doris Troy/v +Lesley Duncan/v +Liza Strike/v +Barry St. John/v|v
-Wish|75.4|+Dick Parry/s +Roy Harper/v +Venetta Fields/v +Carlena Williams/v
+Wish|75.4|+Dick Parry/s +Roy Harper/v +Venetta Fields/v +Carlena Williams/v +Stéphane Grappelli/n|v
 Animals|76.7
 The Wall|79.6|+Bob Ezrin/kp +Michael Kamen/k +Jeff Porcaro/d +Joe Porcaro/d +Bruce Johnston/v +Toni Tennille/v +Vicki Brown/v +Clare Torry/v +Jim Haas/v +Frank Marocco/x
 The Final|82.9|+Michael Kamen/k +Andy Bown/k +Raphael Ravenscroft/s +Andy Newmark/d
@@ -264,12 +264,12 @@ Valentyne|69.6
 Daughter|70.72|+Mark Clarke/b +Barbara Thompson/s
 Colosseum|71.3
 >tempest
-Tempest|72.9
-Living|73.8
+Tempest|72.9||v
+Living|73.8||v
 >colosseum2
-Strange|76.1
-Electric|77.1
-War|77.6
+Strange|76.1||v
+Electric|77.1||v
+War|77.6||v
 >greenslade
 Greenslade|72.95
 Bedside|73.7
@@ -290,7 +290,7 @@ I Can|79.6|+Phil Collins/p +Rupert Hine/v
 Nude|80.95|-Kit Watkins +Duncan Mackay/k +Jan Schelhaas/k
 The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d
 Stationary|84.1|+Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/b
-A Nod|102.0
+A Nod|102.0|+Terry Carleton/dpv +JR Johnston/v|v
 >procol
 Procol Harum|67.55
 Shine|68.4
@@ -449,7 +449,7 @@ Signals|82.4|+Ben Mink/n
 Power|85.4|+Andy Richards/k
 Hold|87.2|+Andy Richards/k +Aimee Mann/v
 >magma
-Mëkanïk|73.3
+Mëkanïk|73.3|-Michel Graillier -Gérard Bikialo +Muriel Streisfield/v +Evelyne Razymovski/v +Michele Saulnier/v +Doris Reinhardt/v +Teddy Lasry/tf +Jean-Luc Manderlier/k|v
 >aphrodite
 666|71.05|+Irene Papas/v +Harris Halkitis/sb +Michel Ripoche/st
 >cluster
@@ -574,3 +574,5 @@ Loud Hailer|116.2|=Jeff Beck/g, Carmen Vandenberg/g, Rosie Bones/v, Davide Solla
 >dreamtheater
 Images and Words|91.88|+Jay Beckenstein/s|v
 Metropolis Pt. 2: Scenes from a Memory|99.2|+Theresa Thomason/v +Terry Brown/v +David Bottrill/v +Mary Canty/v +Shelia Slappy/v +Mary Smith/v +Jeanette Smith/v +Clarence Burke Jr./v +Carol Cyrus/v +Dale Scott/v|v
+>banco
+Darwin!|72.5||v
