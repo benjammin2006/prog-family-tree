@@ -3622,7 +3622,31 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1442597581"
-     }
+     },
+     "performers": [
+      {
+       "name": "Vincent Crane",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Du Cann",
+       "roles": [
+        "guitar",
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Preston Heyman",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Headline News",
@@ -5014,7 +5038,43 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1150140376"
-     }
+     },
+     "performers": [
+      {
+       "name": "Clive Bayley",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Bob Hagger",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Tony Kaye",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "Hugo Barré",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Secret",
@@ -5022,7 +5082,46 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1317530641"
-     }
+     },
+     "performers": [
+      {
+       "name": "Clive Bayley",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugo Barré",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Max Hunt",
+       "roles": [
+        "keyboards",
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Bob Hagger",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Peter Banks",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -5251,7 +5350,59 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1078345047"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Nardelli",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Simon Åkesson",
+       "roles": [
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Petter Sandström",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Pontus Åkesson",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Johan Westerlund",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Tobias Lundgren",
+       "roles": [
+        "vocals",
+        "drums"
+       ]
+      },
+      {
+       "name": "Jonas Reingold",
+       "roles": [
+        "guitar",
+        "bass",
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -7460,7 +7611,45 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/642035555"
-     }
+     },
+     "performers": [
+      {
+       "name": "Ray Bennett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "bass",
+        "keyboards",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Colin Carter",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rick Daugherty",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Mark Pardy",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Paul Pace",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -8266,12 +8455,68 @@
     {
      "title": "Circa HQ",
      "year": 2009,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Kaye",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jimmy Haun",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jay Schellen",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "And So On",
      "year": 2011,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Kaye",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Johnny Bruhns",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Ronnie Ciago",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Valley of the Windmill",
@@ -8279,7 +8524,37 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1108439638"
-     }
+     },
+     "performers": [
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Kaye",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Scott Connor",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rick Tierney",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -11379,7 +11654,113 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056429704"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "keyboards",
+        "percussion",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards",
+        "percussion",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Rui Mota",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Sérgio Lima",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ian Mosley",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Waldemar Falcão",
+       "roles": [
+        "flute or recorder",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Fernando Moura",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ronaldo Diamante",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Clive Stevens",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Kim Poor",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sidinho Moreira",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Junior Homrich",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jaburu",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Peninha",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Zizinho",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Baca",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Momentum",
@@ -11387,7 +11768,23 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1727619108"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Guitar Noir",
@@ -11403,7 +11800,71 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1577267260"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Doug Sinclair",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Julian Colbeck",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dave Ball (bass)",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jerry Peal",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Chapman",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Pete Long",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "John Lee",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Matt Dunkley",
+       "roles": [
+        "brass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Genesis Revisited",
@@ -11440,7 +11901,22 @@
     {
      "title": "Sketches of Satie",
      "year": 2000,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "To Watch the Storms",
@@ -11630,7 +12106,95 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1571380115"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Nad Sylvan",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jonas Reingold",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Craig Blundell",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Phil Ehart",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Nick D'Virgilio",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Durga McBroom",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lorelei McBroom",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Sodirkhon Ubaidulloev",
+       "roles": [
+        "other"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Circus and the Nightwhale",
@@ -11639,7 +12203,83 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1715891274",
       "spotify": "https://open.spotify.com/album/40oW7mVcb7BlaICfrQGMTW"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Nad Sylvan",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jonas Reingold",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Craig Blundell",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick D'Virgilio",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Benedict Fenner",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -20155,7 +20795,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1605586460",
       "spotify": "https://open.spotify.com/album/6iwO7dk8buAkCAhqM0GjDr"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tony Fernandez",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dave Bainbridge",
+       "roles": [
+        "keyboards",
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Settlement",
@@ -20164,7 +20840,62 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1549224657",
       "spotify": "https://open.spotify.com/album/4LPYThTAADhFJJ83HFxJNC"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Tony Fernandez",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dave Bainbridge",
+       "roles": [
+        "keyboards",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Ford",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Cathryn Craig",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Schalk Joubert",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Magic of It All",
@@ -20173,7 +20904,90 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1689765170",
       "spotify": "https://open.spotify.com/album/6xyvfC8EozMwDW7n6PW1U5"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Blue Weaver",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Ford",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mauritz Lotz",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Schalk Joubert",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Kevin Gibson",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Byron Abrahams",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Jonno Sweetman",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Marzia Barry",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Simangele Mashazi",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Luna Paige",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Cathryn Craig",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nicola Tee",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -23213,7 +24027,44 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1577364917",
       "spotify": "https://open.spotify.com/album/61G2b38KVlMXWfNC4gyFpF"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "bass",
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Mel Rogers",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Trixie Smith",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Future Never Waits",
@@ -23798,7 +24649,54 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1498969214"
-     }
+     },
+     "performers": [
+      {
+       "name": "Jon Hiseman",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dave Greenslade",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Clem Clempson",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mark Clarke",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Farlowe",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Barbara Thompson",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Ana Gracey",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Restoration",
@@ -24589,7 +25487,35 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1715052572"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Greenslade",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Reeves",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "John Young",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Cozens",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -25828,7 +26754,42 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/491146638"
-     }
+     },
+     "performers": [
+      {
+       "name": "Andrew Latimer",
+       "roles": [
+        "guitar",
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Colin Bass",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Ton Scherpenzeel",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Dave Stewart (drums)",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Barry Phillips",
+       "roles": [
+        "cello"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "A Nod and a Wink",
@@ -27070,7 +28031,45 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1444035772",
       "spotify": "https://open.spotify.com/album/1QeT4BP25w79AQU2bKEfjg"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kevin McAlea",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Colin Browne",
+       "roles": [
+        "guitar",
+        "bass",
+        "keyboards",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Ring of Changes",
@@ -27121,7 +28120,54 @@
     {
      "title": "Victims of Circumstance",
      "year": 1984,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Bias Boshell",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Stevie Lange",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Vicki Brown",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Joy Yates",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Face to Face",
@@ -27131,7 +28177,72 @@
     {
      "title": "Welcome to the Show",
      "year": 1990,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ritchie Close",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Steve Pigott",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ian Wilson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Steve Butler",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Andy Hamilton",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Darrin Tidsey",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Mike Hehir",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Caught in the Light",
@@ -27140,7 +28251,42 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1442673264",
       "spotify": "https://open.spotify.com/album/44UmNhK4Yr8fJSYto3rn6Z"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kevin McAlea",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Darrin Tidsey",
+       "roles": [
+        "electronics"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "River of Dreams",
@@ -68526,7 +69672,8 @@
       {
        "name": "Mel Collins",
        "roles": [
-        "saxophone or woodwind"
+        "saxophone or woodwind",
+        "flute or recorder"
        ]
       },
       {
@@ -68538,23 +69685,30 @@
       {
        "name": "Richard Barbieri",
        "roles": [
-        "keyboards"
+        "electronics"
        ]
       },
       {
        "name": "Steve Jansen",
        "roles": [
-        "drums"
+        "percussion"
        ]
       },
       {
        "name": "Chris Maitland",
        "roles": [
-        "drums"
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Silas Maitland",
+       "roles": [
+        "bass"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Wild Opera",
@@ -83467,9 +84621,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Gustav Nygren",
+       "roles": [
+        "saxophone or woodwind"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [

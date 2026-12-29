@@ -45,6 +45,7 @@ Death|70.8||v
 In Hearing|71.35||v
 Made|72.3|+Bill Smith/b
 Nice|73.3||v
+Atomic Rooster|80.5|=Vincent Crane/k, John Du Cann/gbv, Preston Heyman/dp|v
 >asia
 Asia|81.7||v
 Alpha|83.2||v
@@ -60,6 +61,7 @@ Danger|79.1||v
 Night|79.4||v
 >syn
 Synd|104.9||v
+Trustworks|115.0|=Steve Nardelli/v, Simon Åkesson/vk, Petter Sandström/vg, Pontus Åkesson/vg, Johan Westerlund/vb, Tobias Lundgren/vd, Jonas Reingold/gbk|v
 >yes
 Yes|69.4||v
 Time and|69.95|+David Foster/vg|v
@@ -88,6 +90,7 @@ Mirror|122.7||v
 Flash|71.9||v
 In the|72.6|-Tony Kaye|v
 Out|73.4|-Tony Kaye|v
+Flash Featuring Ray Bennett & Colin Carter|113.0|=Ray Bennett/gvbkp, Colin Carter/vg, Rick Daugherty/k, Mark Pardy/d, Paul Pace/d|v
 >badger
 One|72.95||v
 White|74.2|+Jeff Beck/g +Bryn Haworth/g +Barry Bailey/g +Allen Toussaint/kpv +Carl Blouin/sf +Alvin Thomas/s +Lester Caliste/t +John Lango/t +Mercedes Davis/v +Joan Harmon/v +Teresipa Henry/v +Bobby Montgomery/v +Jessie Smith/v|v
@@ -132,6 +135,12 @@ Cured|81.2|=Steve Hackett/gvb, Nick Magnus/k, John Hackett/fk, Bimbo Acock/s|v
 Highly|82.7
 Out of|109.3|+Chris Squire/b +Anthony Phillips/g
 Beyond|111.4|+Chris Squire/b
+Till We Have Faces|83.9|=Steve Hackett/gkpv, Nick Magnus/kpe, Rui Mota/d, Sérgio Lima/d, Ian Mosley/dp, Waldemar Falcão/fp, Fernando Moura/k, Ronaldo Diamante/b, Clive Stevens/s, Kim Poor/v, Sidinho Moreira/p, Junior Homrich/p, Jaburu/p, Peninha/p, Zizinho/p, Baca/p|v
+Momentum|87.9|=Steve Hackett/gk, John Hackett/f|v
+Blues with a Feeling|94.5|=Steve Hackett/gv, Doug Sinclair/b, Julian Colbeck/k, Hugo Degenhardt/d, Dave Ball (bass)/b, Jerry Peal/k, John Chapman/s, Pete Long/s, John Lee/t, Matt Dunkley/t|v
+Sketches of Satie|100.3|=Steve Hackett/g, John Hackett/f|v
+Surrender of Silence|121.3|+Phil Ehart/d +Nick D'Virgilio/d +Amanda Lehmann/v +Durga McBroom/v +Lorelei McBroom/v +Christine Townsend/n +Malik Mansurov/x +Sodirkhon Ubaidulloev/x|v
+The Circus and the Nightwhale|123.0|+Amanda Lehmann/v +Nick D'Virgilio/d +Hugo Degenhardt/d +Benedict Fenner/k +Malik Mansurov/x +John Hackett/f|v
 >gtr
 GTR|85.8
 >roxy
@@ -239,6 +248,9 @@ Ghosts|74.7|+Claire Deniz/c|v
 Deadlines|78.0|-Brian Willoughby -Andy Richards +Dave Lambert/gv +Robert Kirby/k +John Mealing/k|v
 Deep Cuts|76.2|+Rupert Holmes/ks|v
 Burning for You|77.2||v
+The Ferryman's Curse|117.5||v
+Settlement|120.5|+John Ford/vg +Cathryn Craig/v +Schalk Joubert/b|v
+The Magic of It All|122.72|=Dave Cousins/vg, Blue Weaver/k, John Ford/v, Mauritz Lotz/g, Schalk Joubert/b, Kevin Gibson/dp, Byron Abrahams/s, Jonno Sweetman/d, Marzia Barry/v, Simangele Mashazi/v, Luna Paige/v, Cathryn Craig/v, Nicola Tee/v|v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
@@ -271,11 +283,13 @@ Electric Tepee|92.2||v
 It Is the Business of the Future to Be Dangerous|93.2||v
 Distant Horizons|97.29||v
 Into the Woods|116.5||v
+Somnia|121.3|=Dave Brock/vgk, Richard Chadwick/d, Magnus Martin/bvk, Mel Rogers/v, Trixie Smith/v|v
 >colosseum
 Those|68.95|+Jim Roche/g +Henry Lowther/t|v
 Valentyne|69.6
 Daughter|70.72|+Mark Clarke/b +Barbara Thompson/s
 Colosseum|71.3
+Time on Our Side|113.9|+Ana Gracey/v|v
 >tempest
 Tempest|72.9||v
 Living|73.8||v
@@ -288,6 +302,7 @@ Greenslade|72.95||v
 Bedside|73.7||v
 Spyglass|74.5|+Clem Clempson/g +Andy Roberts/g
 Time|75.1|+Barry Morgan/p +Ann Simmons/v +Jill MacIntosh/v|v
+Large Afternoon|100.3|-John Trotter +Chris Cozens/d|v
 >bruford
 Feels|77.6|+John Goodsall/g +Kenny Wheeler/t|v
 One|79.1
@@ -304,6 +319,7 @@ Nude|80.95|+Duncan Mackay/k +Jan Schelhaas/k +Chris Green/c +Gasper Lawal/p +Her
 The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d
 Stationary|84.1|+Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/b
 A Nod|102.0|+Terry Carleton/dpv +JR Johnston/v|v
+Rajaz|99.5|+Barry Phillips/c|v
 >procol
 Procol Harum|67.55
 Shine|68.4||v
@@ -515,7 +531,7 @@ Fear|106.9|+Alex Lifeson/g +Robert Fripp/g|v
 In Absentia|102.25|+Aviv Geffen/v|v
 >noman
 Loveblows|92.5|+Richard Barbieri/k +Mick Karn/b +Steve Jansen/d
-Flowermouth|93.7|+Robert Fripp/g +Mel Collins/s +Ian Carr/t +Richard Barbieri/k +Steve Jansen/d +Chris Maitland/d
+Flowermouth|93.8|+Robert Fripp/g +Mel Collins/sf +Ian Carr/t +Richard Barbieri/e +Steve Jansen/p +Chris Maitland/dp +Silas Maitland/b|v
 Returning|100.6|+Theo Travis/s +Colin Edwin/b +Ian Carr/t +Steve Jansen/d
 Schoolyard|107.6|+Theo Travis/sf +Peter Chilvers/e +Colin Edwin/b +Rick Edwards/p +Marianne De Chastelaine/c +Pat Mastelotto/dp +Fabrice Lefebvre/x +Andrew Booker/pe +Bruce Kaphan/g +Pete Morgan/b +Gavin Harrison/d|v
 Love You|119.0|+Adam Holzman/k
@@ -534,7 +550,7 @@ The Last|124.1|+Ian Anderson/vf +Joey Tempest/v +Mia Westlund/x +Mirjam Åkerfel
 >pineapple
 Your|116.2|+John Helliwell/s +Geoffrey Richardson/n +Darran Charles/g
 >anekdoten
-Until|114.6|+Theo Travis/f +Per Wiberg/k +Marty Willson-Piper/g
+Until|114.6|+Theo Travis/f +Per Wiberg/k +Marty Willson-Piper/g +Gustav Nygren/s|v
 >marsvolta
 De-|102.9|=Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Jon Theodore/d, Ikey Owens/k, Jeremy Ward/e, Flea/b, John Frusciante/g, Lenny Castro/p
 >heldon
@@ -600,3 +616,14 @@ Metropolis Pt. 2: Scenes from a Memory|99.2|+Theresa Thomason/v +Terry Brown/v +
 Darwin!|72.5||v
 >bjh
 Ring of Changes|83.12|+Bias Boshell/x +Kevin McAlea/k +Henry Morris/v|v
+Turn of the Tide|80.95|+Kevin McAlea/k +Colin Browne/gbkv|v
+Victims of Circumstance|83.85|+Bias Boshell/k +Stevie Lange/v +Vicki Brown/v +Joy Yates/v|v
+Welcome to the Show|89.45|+Ritchie Close/k +Steve Pigott/k +Ian Wilson/v +Steve Butler/v +Andy Hamilton/s +Darrin Tidsey/e +Mike Hehir/g|v
+Caught in the Light|93.1|+Kevin McAlea/k +Darrin Tidsey/e|v
+>circa
+Circa HQ|108.75||v
+And So On|111.3||v
+Valley of the Windmill|116.2||v
+>mabel
+New Way of Life|114.7|=Clive Bayley/gv, Bob Hagger/d, Tony Kaye/k, Billy Sherwood/kb, Hugo Barré/bv|v
+The Secret|117.5|=Clive Bayley/vgk, Hugo Barré/bv, Max Hunt/kgv, Bob Hagger/dp, Peter Banks/g|v
