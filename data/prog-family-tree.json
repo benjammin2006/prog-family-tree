@@ -7369,7 +7369,40 @@
      "links": {
       "apple_music": "https://music.apple.com/album/6813146856",
       "spotify": "https://open.spotify.com/album/6naxNXC4T3Kb7kAENiQ3eB"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Howe",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jon Davison",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jay Schellen",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -8717,7 +8750,28 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1442848498",
       "spotify": "https://open.spotify.com/album/1qi65TrtdSDtJMi2qR4yyX"
-     }
+     },
+     "performers": [
+      {
+       "name": "Jon Anderson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Vangelis",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Dick Morrissey",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Page of Life",
@@ -10402,7 +10456,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Product",
@@ -10454,9 +10508,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Morris Pert",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Do They Hurt?",
@@ -10579,7 +10639,10 @@
       {
        "name": "Franz Pusch",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "percussion",
+        "bass",
+        "vocals"
        ]
       },
       {
@@ -10587,9 +10650,21 @@
        "roles": [
         "percussion"
        ]
+      },
+      {
+       "name": "Danny Wilding",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Ronnie Ciago",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -13395,9 +13470,39 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Jimmy Maelen",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Neil Jason",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Rick Marotta",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Paul Carrack",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Kermit Moore",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -14016,7 +14121,42 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1774541332",
       "spotify": "https://open.spotify.com/album/5KlxVQrxfXom4ttbE6trkc"
-     }
+     },
+     "performers": [
+      {
+       "name": "Sonja Kristina",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Darryl Way",
+       "roles": [
+        "violin",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Francis Monkman",
+       "roles": [
+        "keyboards",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Florian Pilkington-Miksa",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rob Martin",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Second Album",
@@ -14060,7 +14200,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Phantasmagoria",
@@ -14102,9 +14242,87 @@
         "bass",
         "vocals"
        ]
+      },
+      {
+       "name": "Annie Stewart",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Crispian Steele-Perkins",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Paul Cosh (Curved Air)",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "James Watson",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "George Parnaby",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Chris Pyne",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Alan Gout",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "David Purser",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Steve Saunders",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Frank Ricotti",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Mal Linwood-Ross",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Colin Caldwell",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jean Akers",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Air Cut",
@@ -14245,7 +14463,46 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/843620008"
-     }
+     },
+     "performers": [
+      {
+       "name": "Sonja Kristina",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Florian Pilkington-Miksa",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Chris Harris",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Paul Sax",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Robert Norton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Kirby Gregory",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -14861,7 +15118,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "A Song for Me",
@@ -14999,7 +15256,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bandstand",
@@ -15907,9 +16164,15 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Dee Palmer",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Stand Up",
@@ -16452,9 +16715,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Francis Wilson",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "A",
@@ -16757,7 +17026,80 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1749114175",
       "spotify": "https://open.spotify.com/album/61Kce0Cr0sNIfoNxUyAgxu"
-     }
+     },
+     "performers": [
+      {
+       "name": "Ian Anderson",
+       "roles": [
+        "vocals",
+        "flute or recorder",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Martin Barre",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Doane Perry",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Andrew Giddings",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jonathan Noyce",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "James Duncan",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Dave Pegg",
+       "roles": [
+        "bass",
+        "other"
+       ]
+      },
+      {
+       "name": "Gábor Csonka",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Péter Szilágyi",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Gyula Benkő",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "András Sturcz",
+       "roles": [
+        "cello"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Zealot Gene",
@@ -16766,7 +17108,48 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1590404272",
       "spotify": "https://open.spotify.com/album/2stNMfjktG7XPoCmfKACOC"
-     }
+     },
+     "performers": [
+      {
+       "name": "Ian Anderson",
+       "roles": [
+        "vocals",
+        "flute or recorder",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John O'Hara",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "David Goodier",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Scott Hammond",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Joe Parrish",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Florian Opahle",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "RökFlöte",
@@ -16858,9 +17241,23 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Andrew Giddings",
+       "roles": [
+        "keyboards",
+        "other"
+       ]
+      },
+      {
+       "name": "James Duncan",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -18449,7 +18846,31 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1595572914",
       "spotify": "https://open.spotify.com/album/01LFb74Y88Genbyf7myvTD"
-     }
+     },
+     "performers": [
+      {
+       "name": "Peter Hammill",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugh Banton",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "Guy Evans",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -20730,7 +21151,54 @@
     {
      "title": "Ringing Down the Years",
      "year": 1991,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Brian Willoughby",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Richard Hudson",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rod Demick",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Chris Parren",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Hooper",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Cathy Lesurf",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Heartbreak Hill",
@@ -20761,7 +21229,96 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1605585066",
       "spotify": "https://open.spotify.com/album/0fZyKVa9m1qCePATEkMFoG"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John Hawken",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Chris While",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Julie Matthews",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Adam Wakeman",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Robert Kirby",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Michael Humphrey",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Paul Robson",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Jonathan Welch",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Rebecca Gilliver",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Nick Worters",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Broken Hearted Bride",
@@ -20769,7 +21326,102 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1605584258"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John Hawken",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ian Cutler",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Steve Grant",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Vince Martyn",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gordon May",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Tophill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Howard Werth",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sophie Morish",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Charlotte Tophill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Elizabeth Tophill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Frances Tophill",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Dancing to the Devil's Beat",

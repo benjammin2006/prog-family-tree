@@ -86,6 +86,7 @@ Fly|111.3|+Trevor Horn/v +Oliver Wakeman/k
 Heaven|114.1|+Gerard Johnson/k|v
 The Quest|121.0||v
 Mirror|122.7||v
+Aurora|125.5||v
 >flash
 Flash|71.9||v
 In the|72.6|-Tony Kaye|v
@@ -101,6 +102,7 @@ Anderson|88.95|+Matt Clifford/k +Milton McDonald/g +Francis Dunnery/v +Deborah A
 >jonvangelis
 Short|79.5|+Raphael Preston/g|v
 The Friends|81.3|+Dick Morrissey/sf +David Coker/v +Sally Grace/v +Dennis Clarke/s +Claire Hamill/v +Carol Kenyon/v|v
+Private Collection|83.0|+Dick Morrissey/s|v
 >genesis
 From|68.7|+Chris Stewart/d|v
 Trespass|70.5||v
@@ -121,11 +123,11 @@ Calling|97.3||v
 Unorthodox|75.75|+Jack Lancaster/s|v
 Moroccan|76.9||v
 Livestock|77.5||v
-Masques|78.5|-Mike Miller
-Product|79.4
+Masques|78.5|-Mike Miller|v
+Product|79.4|+Morris Pert/p|v
 Do They|79.4
 X-Comm|92.3|+Danny Wilding/f -Pierre Moerlen|v
-Manifest|96.5|-Pierre Moerlen +Franz Pusch/k +Marc Wagnon/p
+Manifest|96.5|-Pierre Moerlen +Franz Pusch/kpbv +Marc Wagnon/p +Danny Wilding/f +Ronnie Ciago/p|v
 >hackett
 Voyage|75.5|=Steve Hackett/gvk, Mike Rutherford/bg, Phil Collins/dv, John Hackett/fk, John Acock/k, Sally Oldfield/v, Percy Jones/b, John Gustafson/b, Robin Miller/s, Nigel Warren-Green/c|v
 Please|78.0|=Steve Hackett/gvk, John Hackett/fk, John Acock/k, Chester Thompson/dp, Phil Ehart/dp, Steve Walsh/v, Tom Fowler/b, Graham Smith/n, Dave LeBolt/k, Randy Crawford/v, Richie Havens/v
@@ -151,30 +153,32 @@ Country|74.6|-Sal Maida|v
 Siren|75.6|-John Wetton -Rick Wills|v
 Manifesto|78.9|+Alan Spenner/b
 Flesh|80.1|
-Avalon|82.0|+Yanick Étienne/v +Fonzi Thornton/v
+Avalon|82.0|+Yanick Étienne/v +Fonzi Thornton/v +Jimmy Maelen/p +Neil Jason/b +Rick Marotta/d +Paul Carrack/k +Kermit Moore/c|v
 >e801
 801|76.7||v
 Listen|77.4|=Phil Manzanera/gk, Bill MacCormick/bv, Paul Thompson/d, Simon Ainley/v, Dave Skinner/k, Brian Eno/e, Eddie Jobson/kn, Mel Collins/s, Francis Monkman/k, Kevin Godley/v, Lol Creme/v, Tim Finn/v, Eddie Rayner/k
 >curvedair
-Second|71.3
-Phantas|72.2
+Second|71.3||v
+Phantas|72.2|+Annie Stewart/f +Crispian Steele-Perkins/t +Paul Cosh (Curved Air)/t +James Watson/t +George Parnaby/t +Chris Pyne/t +Alan Gout/t +David Purser/t +Steve Saunders/t +Frank Ricotti/p +Mal Linwood-Ross/p +Colin Caldwell/p +Jean Akers/p|v
 Air Cut|73.2||v
 Midnight|75.5
 Airborne|76.4|+Alex Richman/k
+Air Conditioning|70.55|-Ian Eyre +Rob Martin/b|v
+North Star|114.1||v
 >wolf
 Canis|73.2|+Ian McDonald/kp|v
 Saturation|73.7||v
 Night|74.3||v
 >family
 Music|68.2
-Family|68.9|+Nicky Hopkins/k
+Family|68.9|+Nicky Hopkins/k|v
 A Song|69.95
 Anyway|70.7||v
-Fearless|71.6
+Fearless|71.6||v
 Bandstand|72.3|+Linda Lewis/v|v
 It's|73.2
 >tull
-This|68.6
+This|68.6|+Dee Palmer/t|v
 Stand|69.3|+Andy Johns/b|v
 Benefit|70.1|+John Evan/k|v
 Aqualung|71.0||v
@@ -185,7 +189,7 @@ Minstrel|75.4|+Rita Eddowes/n +Elizabeth Edwards/n +Patrick Halling/n +Bridget P
 Too Old|75.97|+Maddy Prior/v +Angela Allen/v
 Songs|76.9||v
 Heavy|77.95|+Darryl Way/n|v
-Stormwatch|79.4
+Stormwatch|79.4|+Francis Wilson/v|v
 A|80.6||v
 The Broad|82.2||v
 Under|84.3|-Paul Burgess|v
@@ -193,7 +197,9 @@ Crest|87.2|-Peter-John Vettese +Gerry Conway/d +Ric Sanders/n|v
 Rock|89.3|+Peter-John Vettese/k|v
 Roots|95.2|+Steve Bailey/b|v
 RökF|122.9|+Unnur Birna/v|v
-Curious|124.8
+Curious|124.8|+Andrew Giddings/kx +James Duncan/dp|v
+The Jethro Tull Christmas Album|103.5|+James Duncan/dp +Dave Pegg/bx +Gábor Csonka/n +Péter Szilágyi/n +Gyula Benkő/n +András Sturcz/c|v
+The Zealot Gene|121.4|+Florian Opahle/g|v
 >giant
 Gentle|70.6
 Acquiring|71.2|+Paul Cosh/tk +Tony Visconti/fp +Chris Thomas/e|v
@@ -218,6 +224,7 @@ The Quiet|77.4|+David Jackson/s|v
 Present|105.2||v
 Trisector|107.54||v
 A Grounding in Numbers|110.29||v
+Do Not Disturb|116.0||v
 >renaissance
 Renaissance|69.7||v
 Illusion|70.5|+Michael Dunford/g +Terry Crowe/v +Terry Slade/d +Neil Korner/b +Don Shin/k|v
@@ -251,6 +258,9 @@ Burning for You|77.2||v
 The Ferryman's Curse|117.5||v
 Settlement|120.5|+John Ford/vg +Cathryn Craig/v +Schalk Joubert/b|v
 The Magic of It All|122.72|=Dave Cousins/vg, Blue Weaver/k, John Ford/v, Mauritz Lotz/g, Schalk Joubert/b, Kevin Gibson/dp, Byron Abrahams/s, Jonno Sweetman/d, Marzia Barry/v, Simangele Mashazi/v, Luna Paige/v, Cathryn Craig/v, Nicola Tee/v|v
+Ringing Down the Years|90.3|+Tony Hooper/vg +Cathy Lesurf/v|v
+Déjà Fou|104.37|-Tony Fernandez -Oliver Wakeman +Chris While/v +Julie Matthews/v +Adam Wakeman/k +Robert Kirby/t +Michael Humphrey/n +Paul Robson/n +Jonathan Welch/n +Rebecca Gilliver/c +Nick Worters/b|v
+The Broken Hearted Bride|108.4|-Tony Fernandez -Oliver Wakeman +Ian Cutler/n +Steve Grant/v +Vince Martyn/v +Gordon May/v +Chris Tophill/v +Howard Werth/v +Sophie Morish/v +Charlotte Tophill/v +Elizabeth Tophill/v +Frances Tophill/v|v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
