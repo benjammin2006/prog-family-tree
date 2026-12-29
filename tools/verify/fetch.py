@@ -90,7 +90,8 @@ def pick(b,a,pages):
     if best is None or q>best[0]: best=(q,p,t,s)
   return best
 def titles(b,a):
-  t=a[1]; n=b['n']; return [t,f'{t} (album)',f'{t} ({n} album)']
+  # "Steve Hackett band" on the map is plain "Steve Hackett" in Wikipedia's titles
+  t=a[1]; n=re.sub(r' band$','',b['n']); return [t,f'{t} (album)',f'{t} ({n} album)',f'{t} ({a[0]} album)']
 def found(lang,b,a,pages):
   got=pick(b,a,pages)
   if not got: return None
@@ -110,7 +111,7 @@ def query(lang,**q):
     if d.get('batchcomplete') or 'continue' not in d: return list(P.values())
     more=d['continue']
 def run(todo):
-  """Guess page titles for 15 albums per request, then search one by one for the rest."""
+  """Guess page titles for 12 albums per request, then search one by one for the rest."""
   path=lambda b,a:os.path.join(OUT,'pages',slug(b,a)+'.json')
   new=[z for z in todo if not os.path.exists(path(*z))]; best={}
   def better(k,x):
@@ -123,8 +124,8 @@ def run(todo):
   ok=lambda z:best.get(slug(*z),{}).get('status')=='ok'
   for lang,Z in langs.items():
     Z=[z for z in Z if not ok(z)]
-    for i in range(0,len(Z),15):
-      g=Z[i:i+15]; T=list(dict.fromkeys(t for z in g for t in titles(*z) if not re.search(r'[\[\]{}|#<>]',t)))
+    for i in range(0,len(Z),12):
+      g=Z[i:i+12]; T=list(dict.fromkeys(t for z in g for t in titles(*z) if not re.search(r'[\[\]{}|#<>]',t)))
       pages=query(lang,titles='|'.join(T),redirects='1')
       for z in g:
         better(slug(*z),found(lang,*z,pages))

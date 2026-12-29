@@ -36,6 +36,8 @@ for t,w in(('congas on "Late Song"',True),('congas on "Real Song"',False),('cong
   ok(compare.reissue('Zebedee Quillfeather',dict(text='* Zebedee Quillfeather – '+t,bonus=(['late song'],6)))==w,'bonus-track rule: '+t)
 W='{{Track listing\n| title1 = Real Song\n}}\n===Bonus tracks===\n{{Track listing\n| title2 = Late Song\n| title3 = Real Song\n}}\n==Personnel=='
 ok(fetch.bonus(W)==(['late song'],1),f'bonus titles are read from the page: {fetch.bonus(W)}')
+T=fetch.titles(dict(n='Steve Hackett band'),[1984,'Till We Have Faces']); ok('Till We Have Faces (Steve Hackett album)' in T,f'a map name ending in "band" is tried without it: {T}')
+T=fetch.titles(dict(n='Atomic Rooster'),[1980,'Atomic Rooster']); ok('Atomic Rooster (1980 album)' in T and 12*len(T)<=50,f'titles with a year are tried, within the limit of 50 per request: {T}')
 calls=[]; real=fetch.api
 def fake(lang,**q): calls.append(q); return dict(batchcomplete=len(calls)>1,query=dict(pages=[dict(title=f'P{len(calls)}',revisions=[1])]),**{'continue':dict(gsroffset=6)})
 fetch.api=fake; ok(len(fetch.query('en'))==2 and len(calls)==2,'a search stops after its first batch of results'); fetch.api=real
