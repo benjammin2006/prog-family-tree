@@ -207,6 +207,8 @@ Still|75.9||v
 World|76.4||v
 The Quiet|77.4|+David Jackson/s|v
 Present|105.2||v
+Trisector|107.54||v
+A Grounding in Numbers|110.29||v
 >renaissance
 Renaissance|69.7||v
 Illusion|70.5|+Michael Dunford/g +Terry Crowe/v +Terry Slade/d +Neil Korner/b +Don Shin/k|v
@@ -235,6 +237,8 @@ All Our|67.6|+Ken Gudmand/d +Cy Nicklin/x|v
 Hero and|73.9|+Claire Deniz/c|v
 Ghosts|74.7|+Claire Deniz/c|v
 Deadlines|78.0|-Brian Willoughby -Andy Richards +Dave Lambert/gv +Robert Kirby/k +John Mealing/k|v
+Deep Cuts|76.2|+Rupert Holmes/ks|v
+Burning for You|77.2||v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
@@ -247,6 +251,8 @@ The Wall|79.6|+Bob Ezrin/kp +Michael Kamen/k +Jeff Porcaro/d +Joe Porcaro/d +Bru
 The Final|82.9|+Michael Kamen/k +Andy Bown/k +Ray Cooper/p +Andy Newmark/d +Raphael Ravenscroft/s +Doreen Chanter/v +Irene Chanter/v|v
 A Moment|87.1|+Tony Levin/b +Jon Carin/k +Carmine Appice/d +Jim Keltner/d +Tim Renwick/g +Scott Page/s +Patrick Leonard/k +Bob Ezrin/k
 The Division|93.9|+Guy Pratt/b +Jon Carin/k +Dick Parry/s +Tim Renwick/g +Gary Wallis/dp +Michael Kamen/k +Durga McBroom/v +Sam Brown/v +Carol Kenyon/v
+Ummagumma|69.12|+Lindy Mason/f|v
+Obscured by Clouds|72.21||v
 >hawkwind
 Hawkwind|70.3
 In Search|71.5
@@ -258,6 +264,13 @@ Quark|77.2||v
 25|78.6
 Levitation|80.6||v
 Sonic|81.5|-Nik Turner +Michael Moorcock/v|v
+Choose Your Masques|82.5||v
+The Xenon Codex|88.17||v
+Space Bandits|90.38||v
+Electric Tepee|92.2||v
+It Is the Business of the Future to Be Dangerous|93.2||v
+Distant Horizons|97.29||v
+Into the Woods|116.5||v
 >colosseum
 Those|68.95|+Jim Roche/g +Henry Lowther/t|v
 Valentyne|69.6
@@ -300,12 +313,21 @@ Broken|71.1||v
 Grand|72.9|+Christiane Legrand/v|v
 Exotic|74.1
 Something|76.9||v
+Procol's Ninth|75.2||v
+The Well's on Fire|103.2|+Roger Taylor/v|v
+Novum|116.88||v
 >moodies
 Days|67.8||v
 In Search|68.4||v
 Seventh|72.5||v
 Octave|78.0
 Long|80.8
+The Magnificent Moodies|65|+Elaine Caswell/p|v
+On the Threshold of a Dream|69.04|+Pete Jackson/p|v
+To Our Children's Children's Children|69.54||v
+A Question of Balance|70.25||v
+Every Good Boy Deserves Favour|71.04||v
+The Present|82.58||v
 >supertramp
 Supertramp|70.45
 Indelibly|71.3||v
@@ -498,17 +520,17 @@ Returning|100.6|+Theo Travis/s +Colin Edwin/b +Ian Carr/t +Steve Jansen/d
 Schoolyard|107.6|+Theo Travis/sf +Peter Chilvers/e +Colin Edwin/b +Rick Edwards/p +Marianne De Chastelaine/c +Pat Mastelotto/dp +Fabrice Lefebvre/x +Andrew Booker/pe +Bruce Kaphan/g +Pete Morgan/b +Gavin Harrison/d|v
 Love You|119.0|+Adam Holzman/k
 >swilson
-Insurgentes|108.5|=Steven Wilson/gvk, Gavin Harrison/d, Tony Levin/b, Jordan Rudess/k, Theo Travis/sf, Clodagh Simonds/v, Michiyo Yagi/x, Sand Snowman/g
+Insurgentes|108.5|=Steven Wilson/gvk, Gavin Harrison/dp, Tony Levin/b, Mike Outram/g, Dirk Serries/g, Jordan Rudess/k, Clodagh Simonds/v, Sand Snowman/gf, Theo Travis/sf, Michiyo Yagi/x|v
 Grace|111.2|=Steven Wilson/gvk, Nick Beggs/b, Tony Levin/b, Trey Gunn/b, Pat Mastelotto/d, Nic France/d, Steve Hackett/g, Jordan Rudess/k, Theo Travis/sf, Markus Reuter/g
 The Raven|112.8|+Jakko Jakszyk/v +Alan Parsons/g
-Hand|114.8|=Steven Wilson/gvkb, Nick Beggs/b, Adam Holzman/k, Guthrie Govan/g, Marco Minnemann/d, Dave Gregory/g, Chad Wackerman/d, Theo Travis/s, Ninet Tayeb/v
+Hand|114.8|=Steven Wilson/gvkb, Guthrie Govan/g, Nick Beggs/b, Adam Holzman/k, Marco Minnemann/d, Dave Gregory/g, Chad Wackerman/d, Ninet Tayeb/v, Theo Travis/s, Katherine Begley/v, Leo Blair/v|v
 >stormcorrosion
 Storm|111.5|+Ben Castle/s
 >opeth
 Blackwater|100.7|+Steven Wilson/kvg +Markus Lindberg/p|v
-Deliver|102.6|+Steven Wilson/kvg
-Damnation|102.6|+Steven Wilson/kvg
-The Last|124.1|+Ian Anderson/vf +Joey Tempest/v
+Deliver|102.6|+Steven Wilson/kvg|v
+Damnation|102.6|+Steven Wilson/kvg|v
+The Last|124.1|+Ian Anderson/vf +Joey Tempest/v +Mia Westlund/x +Mirjam Åkerfeldt/v|v
 >pineapple
 Your|116.2|+John Helliwell/s +Geoffrey Richardson/n +Darran Charles/g
 >anekdoten
@@ -542,13 +564,13 @@ A Blueprint|93.4|+Steve Rothery/g|v
 >planetx
 Quantum|106.8|+Allan Holdsworth/g +Jimmy Johnson/b|v
 >queensryche
-Hear|96.9|+David Ragsdale/n
+Hear|96.9|+Matt Rollings/k +Steve Nathan/k +David Ragsdale/n|v
 >ozric
 Spirals|103.9|+Steve Hillage/g +Miquette Giraudy/k +Merv Pepler/d +Brandi Wynne/b|v
 >tangent
 To Follow|124.1|=Andy Tillison/kgbdv|v
 >opeth
-Pale|113.95|+Steven Wilson/v
+Pale|113.95|+Steven Wilson/v|v
 >mogul
 Mogul|70.9|+Brian Auger/k|v
 >armageddon
@@ -576,3 +598,5 @@ Images and Words|91.88|+Jay Beckenstein/s|v
 Metropolis Pt. 2: Scenes from a Memory|99.2|+Theresa Thomason/v +Terry Brown/v +David Bottrill/v +Mary Canty/v +Shelia Slappy/v +Mary Smith/v +Jeanette Smith/v +Clarence Burke Jr./v +Carol Cyrus/v +Dale Scott/v|v
 >banco
 Darwin!|72.5||v
+>bjh
+Ring of Changes|83.12|+Bias Boshell/x +Kevin McAlea/k +Henry Morris/v|v

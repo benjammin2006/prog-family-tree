@@ -17734,7 +17734,31 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/714839281"
-     }
+     },
+     "performers": [
+      {
+       "name": "Peter Hammill",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugh Banton",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "Guy Evans",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "A Grounding in Numbers",
@@ -17743,7 +17767,31 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1595584106",
       "spotify": "https://open.spotify.com/album/79CiLtVmOGu3Dhd39Mzme1"
-     }
+     },
+     "performers": [
+      {
+       "name": "Peter Hammill",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugh Banton",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "Guy Evans",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "ALT",
@@ -19885,7 +19933,55 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1605584898"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Robert Kirby",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Mealing",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rupert Holmes",
+       "roles": [
+        "keyboards",
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Burning for You",
@@ -19893,7 +19989,48 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1605584620"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Robert Kirby",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Mealing",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Deadlines",
@@ -20462,7 +20599,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1065978159",
       "spotify": "https://open.spotify.com/album/3IPhWIXHOAhS2npnq6FiCG"
-     }
+     },
+     "performers": [
+      {
+       "name": "Roger Waters",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Richard Wright",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Mason",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "David Gilmour",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lindy Mason",
+       "roles": [
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Atom Heart Mother",
@@ -20555,7 +20728,37 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1065975350",
       "spotify": "https://open.spotify.com/album/3HZKOTmpigZcWHxACjENyh"
-     }
+     },
+     "performers": [
+      {
+       "name": "Roger Waters",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Richard Wright",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Mason",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "David Gilmour",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Dark Side of the Moon",
@@ -22670,7 +22873,43 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1617150805"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Harvey Bainbridge",
+       "roles": [
+        "bass",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Huw Lloyd-Langton",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Martin Griffin",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Nik Turner",
+       "roles": [
+        "saxophone or woodwind",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Chronicle of the Black Sword",
@@ -22686,7 +22925,41 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/375218310"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Harvey Bainbridge",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Huw Lloyd-Langton",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Danny Thompson Jr.",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Space Bandits",
@@ -22695,7 +22968,47 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1615467657",
       "spotify": "https://open.spotify.com/album/1nPRyAvJdQoC9sNQ7mHTo2"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Harvey Bainbridge",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Simon House",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Bridget Wishart",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Electric Tepee",
@@ -22704,7 +23017,31 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1615463258",
       "spotify": "https://open.spotify.com/album/4406HnmnkC2GVR4vmNFf4o"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "It Is the Business of the Future to Be Dangerous",
@@ -22713,7 +23050,31 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1615482604",
       "spotify": "https://open.spotify.com/album/3a4qnuttrjSF7Vpkv9EBDs"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Alien 4",
@@ -22730,7 +23091,37 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1617147707"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ron Tree",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Jerry Richards",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Take Me to Your Leader",
@@ -22768,7 +23159,43 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1487566931"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mr Dibs",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Haz Wheaton",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "keyboards",
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "All Aboard the Skylark",
@@ -26198,7 +26625,48 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1564116387",
       "spotify": "https://open.spotify.com/album/4ISMC1GM8YuJ343AaHpBSL"
-     }
+     },
+     "performers": [
+      {
+       "name": "Gary Brooker",
+       "roles": [
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Keith Reid",
+       "roles": [
+        "lyrics"
+       ]
+      },
+      {
+       "name": "Chris Copping",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "B.J. Wilson",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Alan Cartwright",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mick Grabham",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Something Magic",
@@ -26266,7 +26734,53 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1491838300",
       "spotify": "https://open.spotify.com/album/1HMHQwoE4nPgYNj4quONfA"
-     }
+     },
+     "performers": [
+      {
+       "name": "Gary Brooker",
+       "roles": [
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Keith Reid",
+       "roles": [
+        "lyrics"
+       ]
+      },
+      {
+       "name": "Matthew Fisher",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Geoff Whitehorn",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Matt Pegg",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mark Brzezicki",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Roger Taylor",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Novum",
@@ -26275,7 +26789,41 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1440905598",
       "spotify": "https://open.spotify.com/album/0QLH4bwdOOTHmYYAaMB4hh"
-     }
+     },
+     "performers": [
+      {
+       "name": "Gary Brooker",
+       "roles": [
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Geoff Whitehorn",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Matt Pegg",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Josh Phillips",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Geoff Dunn",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -26527,7 +27075,48 @@
     {
      "title": "Ring of Changes",
      "year": 1983,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Bias Boshell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Kevin McAlea",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Henry Morris",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Victims of Circumstance",
@@ -26802,7 +27391,48 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1624951244",
       "spotify": "https://open.spotify.com/album/4ZkCm5weexDnp11imivYiq"
-     }
+     },
+     "performers": [
+      {
+       "name": "Denny Laine",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Clint Warwick",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mike Pinder",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Elaine Caswell",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Days of Future Passed",
@@ -26899,7 +27529,49 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1440520782"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mike Pinder",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Pete Jackson",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "To Our Children's Children's Children",
@@ -26907,7 +27579,43 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1443083612"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mike Pinder",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "A Question of Balance",
@@ -26915,7 +27623,43 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1440731756"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mike Pinder",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Every Good Boy Deserves Favour",
@@ -26924,7 +27668,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1440765484",
       "spotify": "https://open.spotify.com/album/0kmbfs4yxvWj8VXxg6y8H4"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mike Pinder",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Seventh Sojourn",
@@ -27067,7 +27847,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1452264875",
       "spotify": "https://open.spotify.com/album/5MS4T8KMWqYKhRLiRGciIZ"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Patrick Moraz",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Other Side of Life",
@@ -68279,7 +69095,8 @@
       {
        "name": "Gavin Harrison",
        "roles": [
-        "drums"
+        "drums",
+        "percussion"
        ]
       },
       {
@@ -68289,9 +69106,34 @@
        ]
       },
       {
+       "name": "Mike Outram",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dirk Serries",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
        "name": "Jordan Rudess",
        "roles": [
         "keyboards"
+       ]
+      },
+      {
+       "name": "Clodagh Simonds",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sand Snowman",
+       "roles": [
+        "guitar",
+        "flute or recorder"
        ]
       },
       {
@@ -68302,25 +69144,13 @@
        ]
       },
       {
-       "name": "Clodagh Simonds",
-       "roles": [
-        "vocals"
-       ]
-      },
-      {
        "name": "Michiyo Yagi",
        "roles": [
         "other"
        ]
-      },
-      {
-       "name": "Sand Snowman",
-       "roles": [
-        "guitar"
-       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Grace for Drowning",
@@ -68481,6 +69311,12 @@
        ]
       },
       {
+       "name": "Guthrie Govan",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
        "name": "Nick Beggs",
        "roles": [
         "bass"
@@ -68490,12 +69326,6 @@
        "name": "Adam Holzman",
        "roles": [
         "keyboards"
-       ]
-      },
-      {
-       "name": "Guthrie Govan",
-       "roles": [
-        "guitar"
        ]
       },
       {
@@ -68517,19 +69347,31 @@
        ]
       },
       {
+       "name": "Ninet Tayeb",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
        "name": "Theo Travis",
        "roles": [
         "saxophone or woodwind"
        ]
       },
       {
-       "name": "Ninet Tayeb",
+       "name": "Katherine Begley",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Leo Blair",
        "roles": [
         "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "To the Bone",
@@ -69202,7 +70044,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Damnation",
@@ -69247,7 +70089,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ghost Reveries",
@@ -69325,7 +70167,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Sorceress",
@@ -69399,9 +70241,21 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Mia Westlund",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Mirjam Åkerfeldt",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -81702,13 +82556,25 @@
        ]
       },
       {
+       "name": "Matt Rollings",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Steve Nathan",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
        "name": "David Ragsdale",
        "roles": [
         "violin"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Q2K",
