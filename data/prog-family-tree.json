@@ -4299,17 +4299,109 @@
     {
      "title": "Aria",
      "year": 1994,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Payne",
+       "roles": [
+        "vocals",
+        "bass",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Al Pitrelli",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Michael Sturgis",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Arena",
      "year": 1996,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Payne",
+       "roles": [
+        "vocals",
+        "bass",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Michael Sturgis",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Aziz Ibrahim",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Elliott Randall",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Hotei Tomoyasu",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Luís Jardim",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Rare",
      "year": 1999,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Payne",
+       "roles": [
+        "guitar",
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Aura",
@@ -4322,7 +4414,60 @@
      "type": "studio",
      "links": {
       "spotify": "https://open.spotify.com/album/64KHC7FiqZE3BwNSACk6AG"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Payne",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Guthrie Govan",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Chris Slade",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kim Nielsen Parsons",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Billy Sherwood",
+       "roles": [
+        "guitar",
+        "bass"
+       ]
+      },
+      {
+       "name": "Ant Glynne (Asia)",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jay Schellen",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Phoenix",
@@ -6836,24 +6981,133 @@
       {
        "name": "Jonathan Elias",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "vocals"
        ]
       },
       {
        "name": "Jimmy Haun",
        "roles": [
-        "guitar"
+        "guitar",
+        "bass"
        ]
       },
       {
        "name": "Billy Sherwood",
        "roles": [
+        "bass",
+        "keyboards",
         "guitar",
-        "bass"
+        "electronics",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Allan Schwartzberg",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Gary Barlough",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jerry Bennett",
+       "roles": [
+        "keyboards",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jim Crichton",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Pauline Cheng",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gary Falcone",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Deborah Anderson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ian Lloyd",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tommy Funderburk",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sherman Foote",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Brian Foraker (Yes)",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Chris Fosdick",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rory Kaplan",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Alex Lasarenko",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Steve Porcaro",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Michael Sherwood",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Danny Vaughn",
+       "roles": [
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Talk",
@@ -11721,7 +11975,30 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1727619177"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder",
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Till We Have Faces",
@@ -11867,7 +12144,48 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056491007"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Julian Colbeck",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Dave Ball (bass)",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Aron Friedman",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Billy Budis",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Blues with a Feeling",
@@ -11947,7 +12265,165 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056484022"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "other",
+        "percussion"
+       ]
+      },
+      {
+       "name": "John Wetton",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Paul Carrack",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Colin Blunstone",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Will Bates",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Ian McDonald",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Spats King",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Julian Colbeck",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Ben Fenner",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Jerry Peal",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Aron Friedman",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Tony Levin",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Alphonso Johnson",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Pino Palladino",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Bill Bruford",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Chester Thompson",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Tarquin Bombast",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Richard Macphail",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jeanne Downs",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Richard Wayler",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "A Midsummer Night's Dream",
@@ -11963,7 +12439,106 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056493851"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "keyboards",
+        "violin",
+        "other",
+        "percussion",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Billy Budis",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Julian Colbeck",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jim Diamond",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ben Fenner",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Bob Fenner",
+       "roles": [
+        "guitar",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Aron Friedman",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "bass",
+        "drums",
+        "flute or recorder",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Ian McDonald",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Jerry Peal",
+       "roles": [
+        "percussion",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Doug Sinclair",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "John Wetton",
+       "roles": [
+        "electronics"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Feedback 86",
@@ -11999,7 +12574,71 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056428977"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Terry Gregory",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Ian McDonald",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Jeanne Downs",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sarah Wilson",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Howard Gott",
+       "roles": [
+        "violin"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Wild Orchids",
@@ -12007,7 +12646,83 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056448658"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Richard Stewart",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Colin Clague",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Chris Redgate",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Tribute",
@@ -12130,9 +12845,40 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Richard Stewart",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Genesis Revisited II",
@@ -12140,7 +12886,225 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1045612806"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mikael Åkerfeldt",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nad Sylvan",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nik Kershaw",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Conrad Keely",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Francis Dunnery",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Steven Wilson",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jakko Jakszyk",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Roine Stolt",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Steve Rothery",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Ferenc Kovács",
+       "roles": [
+        "brass",
+        "violin",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Attila Égerházi",
+       "roles": [
+        "guitar",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Zoltán Kovács",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tamás Barabás",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Szilárd Banai",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Simon Collins",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Dave Kerzner",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Neal Morse",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jo Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "John Wetton",
+       "roles": [
+        "bass",
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Phil Mulford",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Nick Beggs",
+       "roles": [
+        "bass",
+        "other"
+       ]
+      },
+      {
+       "name": "Lee Pomeroy",
+       "roles": [
+        "bass",
+        "other"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums",
+        "percussion",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jeremy Stacey",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rachel Ford",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Wolflight",
@@ -12148,7 +13112,88 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1049159943"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "other",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Nick Beggs",
+       "roles": [
+        "bass",
+        "other"
+       ]
+      },
+      {
+       "name": "Chris Squire",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Hugo Degenhardt",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "other"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jo Hackett",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Sara Kovács",
+       "roles": [
+        "other"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Night Siren",
@@ -12156,7 +13201,137 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1195960884"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Kobi Farhi",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mīrā ‘Awaḍ",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick D'Virgilio",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Gulli Briem",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Benedict Fenner",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Leslie-Miriam Bennett",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nad Sylvan",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jo Hackett",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder",
+        "other"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Troy Donockley",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Ferenc Kovács",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Sara Kovács",
+       "roles": [
+        "other"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "At the Edge of Light",
@@ -12165,7 +13340,126 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1441686344",
       "spotify": "https://open.spotify.com/album/7E8EnFJk2SgdCNF9oJAckS"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "bass",
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Durga McBroom",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lorelei McBroom",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick D'Virgilio",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Sheema Mukherjee",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Jonas Reingold",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Paul Stillwell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Gulli Briem",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder",
+        "other"
+       ]
+      },
+      {
+       "name": "Amanda Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Gary O'Toole",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Benedict Fenner",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Under a Mediterranean Sky",
@@ -12173,7 +13467,61 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1538874964"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Roger King",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Rob Townsend (sax)",
+       "roles": [
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Franck Avril",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Malik Mansurov",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Arsen Petrosyan",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Surrender of Silence",
@@ -13344,20 +14692,44 @@
        "touring_or_session": true
       },
       {
-       "name": "Dave Skinner",
-       "roles": [
-        "keyboards"
-       ],
-       "touring_or_session": true
-      },
-      {
        "name": "Alan Spenner",
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Richard Tee",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Steve Ferrone",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Rick Marotta",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Melissa Manchester",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Luther Vandross",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Flesh + Blood",
@@ -13406,9 +14778,40 @@
         "bass"
        ],
        "touring_or_session": true
+      },
+      {
+       "name": "Paul Carrack",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Allan Schwartzberg",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Gary Tibbs",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Neil Jason",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Avalon",
@@ -21220,7 +22623,109 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1437404340"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Brian Willoughby",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Blue Weaver",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Rod Demick",
+       "roles": [
+        "bass",
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass",
+        "vocals",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Richard Hudson",
+       "roles": [
+        "drums",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Tony Fernandez",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mary Hopkin",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Cathryn Craig",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry Cassidy",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jana Heller",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Roy Hill",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tommy Lundy",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Déjà Fou",
@@ -22760,7 +24265,139 @@
      "links": {
       "apple_music": "https://music.apple.com/album/919600058",
       "spotify": "https://open.spotify.com/album/0fXAlQ9wTG2glNJvZEkBZc"
-     }
+     },
+     "performers": [
+      {
+       "name": "David Gilmour",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Mason",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Richard Wright",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Guy Pratt",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Bob Ezrin",
+       "roles": [
+        "bass",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Andy Jackson",
+       "roles": [
+        "bass",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Jon Carin",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Damon Iddins",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Anthony Moore",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Gilad Atzmon",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Durga McBroom",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Louise Marshall",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sarah Brown",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Stephen Hawking",
+       "roles": [
+        "electronics"
+       ]
+      },
+      {
+       "name": "Chantal Leverton",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Victoria Lyon",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Helen Nash",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Honor Watson",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Youth",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Eddie Bander",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Michael Rendall",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -23872,9 +25509,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Dick Taylor",
+       "roles": [
+        "guitar"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "In Search of Space",
@@ -23925,7 +25568,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Doremi Fasol Latido",
@@ -23977,7 +25620,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Hall of the Mountain Grill",
@@ -24089,7 +25732,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Astounding Sounds, Amazing Music",
@@ -24234,9 +25877,27 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Simon House",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Henry Lowther",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Les McClure",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Levitation",
@@ -24383,7 +26044,47 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1743951104"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Harvey Bainbridge",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Huw Lloyd-Langton",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Danny Thompson Jr.",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dave Charles",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Xenon Codex",

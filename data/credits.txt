@@ -55,6 +55,10 @@ Phoenix|107.9|+Hugh McDowell/c|v
 Omega|110.1||v
 XXX|112.2||v
 Gravitas|113.9|+Katinka Kleijn/c|v
+Aria|94.0|=John Payne/vbg, Geoff Downes/k, Al Pitrelli/g, Michael Sturgis/d|v
+Arena|95.5|=John Payne/vbg, Geoff Downes/k, Michael Sturgis/d, Aziz Ibrahim/g, Elliott Randall/g, Hotei Tomoyasu/g, Luís Jardim/p|v
+Rare|99.0|=Geoff Downes/k, John Payne/gb|v
+Silent Nation|104.3|+Kim Nielsen Parsons/b +Billy Sherwood/gb +Ant Glynne (Asia)/g +Jay Schellen/d|v
 >uk
 U.K.|78.0||v
 Danger|79.1||v
@@ -75,7 +79,7 @@ Tormato|78.4||v
 Drama|80.4||v
 90125|83.35|+Trevor Horn/v +Graham Preskett/n
 Big|87.0|+Lee Thornburg/t +Nick Lane/t +Greg Smith/t +Jimmy Zavala/tx|v
-Union|91.1|+Tony Levin/b +Jonathan Elias/k +Jimmy Haun/g +Billy Sherwood/gb
+Union|91.1|+Tony Levin/b +Jonathan Elias/kv +Jimmy Haun/gb +Billy Sherwood/bkgev +Allan Schwartzberg/p +Gary Barlough/k +Jerry Bennett/kp +Jim Crichton/k +Pauline Cheng/v +Gary Falcone/v +Deborah Anderson/v +Ian Lloyd/v +Tommy Funderburk/v +Sherman Foote/k +Brian Foraker (Yes)/e +Chris Fosdick/k +Rory Kaplan/e +Alex Lasarenko/k +Steve Porcaro/ke +Michael Sherwood/v +Danny Vaughn/v|v
 Talk|93.8|-Billy Sherwood|v
 Keys to Ascension|96.3||v
 Keys to Ascension 2|96.9||v
@@ -136,13 +140,24 @@ Defector|80.2||v
 Cured|81.2|=Steve Hackett/gvb, Nick Magnus/k, John Hackett/fk, Bimbo Acock/s|v
 Highly|82.7
 Out of|109.3|+Chris Squire/b +Anthony Phillips/g
-Beyond|111.4|+Chris Squire/b
+Beyond|111.4|+Chris Squire/b +Simon Phillips/d +John Hackett/fv +Dick Driver/b +Richard Stewart/c +Christine Townsend/n|v
 Till We Have Faces|83.9|=Steve Hackett/gkpv, Nick Magnus/kpe, Rui Mota/d, Sérgio Lima/d, Ian Mosley/dp, Waldemar Falcão/fp, Fernando Moura/k, Ronaldo Diamante/b, Clive Stevens/s, Kim Poor/v, Sidinho Moreira/p, Junior Homrich/p, Jaburu/p, Peninha/p, Zizinho/p, Baca/p|v
 Momentum|87.9|=Steve Hackett/gk, John Hackett/f|v
 Blues with a Feeling|94.5|=Steve Hackett/gv, Doug Sinclair/b, Julian Colbeck/k, Hugo Degenhardt/d, Dave Ball (bass)/b, Jerry Peal/k, John Chapman/s, Pete Long/s, John Lee/t, Matt Dunkley/t|v
 Sketches of Satie|100.3|=Steve Hackett/g, John Hackett/f|v
 Surrender of Silence|121.3|+Phil Ehart/d +Nick D'Virgilio/d +Amanda Lehmann/v +Durga McBroom/v +Lorelei McBroom/v +Christine Townsend/n +Malik Mansurov/x +Sodirkhon Ubaidulloev/x|v
 The Circus and the Nightwhale|123.0|+Amanda Lehmann/v +Nick D'Virgilio/d +Hugo Degenhardt/d +Benedict Fenner/k +Malik Mansurov/x +John Hackett/f|v
+The Night Siren|116.5|=Steve Hackett/gvx, Kobi Farhi/v, Mīrā ‘Awaḍ/v, Nick D'Virgilio/d, Malik Mansurov/x, Gulli Briem/dp, Roger King/ke, Benedict Fenner/ke, Leslie-Miriam Bennett/k, Nad Sylvan/v, Jo Hackett/v, Gary O'Toole/d, Rob Townsend (sax)/sfx, Amanda Lehmann/v, Christine Townsend/n, Dick Driver/b, Troy Donockley/x, John Hackett/f, Ferenc Kovács/t, Sara Kovács/x|v
+Genesis Revisited|95.9|=Steve Hackett/gvxp, John Wetton/vb, Paul Carrack/v, Colin Blunstone/v, John Hackett/f, Will Bates/s, Ian McDonald/sf, Spats King/p, Julian Colbeck/k, Roger King/ke, Ben Fenner/ke, Nick Magnus/ke, Jerry Peal/ke, Aron Friedman/ke, Tony Levin/b, Alphonso Johnson/b, Pino Palladino/b, Bill Bruford/dp, Chester Thompson/d, Hugo Degenhardt/d, Tarquin Bombast/d, Richard Macphail/v, Jeanne Downs/v, Richard Wayler/v|v
+Darktown|99.0|=Steve Hackett/gvknxpe, Billy Budis/c, Julian Colbeck/k, Hugo Degenhardt/d, Jim Diamond/v, Ben Fenner/k, Bob Fenner/gf, Aron Friedman/k, John Hackett/f, Roger King/kbdfs, Ian McDonald/s, Jerry Peal/ps, Doug Sinclair/b, John Wetton/e|v
+To Watch the Storms|103.2|+John Hackett/f +Ian McDonald/s +Jeanne Downs/v +Sarah Wilson/c +Howard Gott/n|v
+Wild Orchids|106.2|=Steve Hackett/gvx, Roger King/keg, John Hackett/fg, Rob Townsend (sax)/sf, Gary O'Toole/dv, Nick Magnus/k, Christine Townsend/n, Richard Stewart/c, Dick Driver/b, Colin Clague/t, Chris Redgate/s|v
+Genesis Revisited II|112.2|=Steve Hackett/gv, Mikael Åkerfeldt/v, Nad Sylvan/v, Nik Kershaw/v, Conrad Keely/v, Amanda Lehmann/gv, Francis Dunnery/gv, Steven Wilson/gv, Jakko Jakszyk/gv, Roine Stolt/g, Steve Rothery/g, Ferenc Kovács/tnv, Attila Égerházi/gp, Zoltán Kovács/k, Tamás Barabás/b, Szilárd Banai/d, Roger King/k, Simon Collins/kv, Dave Kerzner/k, Nick Magnus/k, Neal Morse/kv, Jo Lehmann/v, Dick Driver/b, John Wetton/bgv, Phil Mulford/b, Nick Beggs/bx, Lee Pomeroy/bx, Gary O'Toole/dpv, Jeremy Stacey/d, Rachel Ford/c, Christine Townsend/n, John Hackett/f, Rob Townsend (sax)/sf|v
+Wolflight|114.2|=Steve Hackett/gvxp, Roger King/ke, Nick Beggs/bx, Chris Squire/b, Gary O'Toole/d, Hugo Degenhardt/d, Rob Townsend (sax)/sx, Christine Townsend/n, Amanda Lehmann/v, Jo Hackett/v, Malik Mansurov/x, Sara Kovács/x|v
+At the Edge of Light|118.5|=Steve Hackett/gbvx, Durga McBroom/v, Lorelei McBroom/v, Nick D'Virgilio/d, Simon Phillips/d, Sheema Mukherjee/x, Malik Mansurov/x, Jonas Reingold/b, Paul Stillwell/x, Gulli Briem/dp, Rob Townsend (sax)/sfx, Amanda Lehmann/v, John Hackett/f, Gary O'Toole/d, Roger King/ke, Benedict Fenner/ke, Dick Driver/b, Christine Townsend/n|v
+Under a Mediterranean Sky|120.5|=Steve Hackett/gx, Roger King/ke, John Hackett/f, Rob Townsend (sax)/sf, Franck Avril/s, Malik Mansurov/x, Arsen Petrosyan/x, Christine Townsend/n|v
+Bay of Kings|82.8|=Steve Hackett/gk, Nick Magnus/k, John Hackett/fk|v
+Guitar Noir|93.1|+Aron Friedman/ke +Billy Budis/v|v
 >gtr
 GTR|85.8
 >roxy
@@ -151,8 +166,8 @@ For Your|73.1|-Rik Kenton|v
 Stranded|73.7|+Chris Laurence/b +Chris Thomas/b -Sal Maida|v
 Country|74.6|-Sal Maida|v
 Siren|75.6|-John Wetton -Rick Wills|v
-Manifesto|78.9|+Alan Spenner/b
-Flesh|80.1|
+Manifesto|78.9|-Dave Skinner +Alan Spenner/b +Richard Tee/k +Steve Ferrone/dp +Rick Marotta/d +Melissa Manchester/v +Luther Vandross/v|v
+Flesh|80.1|+Paul Carrack/k +Allan Schwartzberg/dp +Simon Phillips/p +Gary Tibbs/b +Neil Jason/b|v
 Avalon|82.0|+Yanick Étienne/v +Fonzi Thornton/v +Jimmy Maelen/p +Neil Jason/b +Rick Marotta/d +Paul Carrack/k +Kermit Moore/c|v
 >e801
 801|76.7||v
@@ -261,6 +276,7 @@ The Magic of It All|122.72|=Dave Cousins/vg, Blue Weaver/k, John Ford/v, Mauritz
 Ringing Down the Years|90.3|+Tony Hooper/vg +Cathy Lesurf/v|v
 Déjà Fou|104.37|-Tony Fernandez -Oliver Wakeman +Chris While/v +Julie Matthews/v +Adam Wakeman/k +Robert Kirby/t +Michael Humphrey/n +Paul Robson/n +Jonathan Welch/n +Rebecca Gilliver/c +Nick Worters/b|v
 The Broken Hearted Bride|108.4|-Tony Fernandez -Oliver Wakeman +Ian Cutler/n +Steve Grant/v +Vince Martyn/v +Gordon May/v +Chris Tophill/v +Howard Werth/v +Sophie Morish/v +Charlotte Tophill/v +Elizabeth Tophill/v +Frances Tophill/v|v
+Blue Angel|102.8|=Dave Cousins/vgk, Brian Willoughby/g, Dave Lambert/gv, Blue Weaver/ke, Rod Demick/bvx, Chas Cronk/bve, Richard Hudson/dv, Rod Coombes/d, Tony Fernandez/d, Mary Hopkin/v, Cathryn Craig/v, Terry Cassidy/v, Jana Heller/v, Roy Hill/v, Tommy Lundy/v|v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
@@ -275,15 +291,16 @@ A Moment|87.1|+Tony Levin/b +Jon Carin/k +Carmine Appice/d +Jim Keltner/d +Tim R
 The Division|93.9|+Guy Pratt/b +Jon Carin/k +Dick Parry/s +Tim Renwick/g +Gary Wallis/dp +Michael Kamen/k +Durga McBroom/v +Sam Brown/v +Carol Kenyon/v
 Ummagumma|69.12|+Lindy Mason/f|v
 Obscured by Clouds|72.21||v
+The Endless River|114.3|+Richard Wright/k +Guy Pratt/b +Bob Ezrin/bk +Andy Jackson/be +Jon Carin/k +Damon Iddins/k +Anthony Moore/k +Gilad Atzmon/s +Durga McBroom/v +Louise Marshall/v +Sarah Brown/v +Stephen Hawking/e +Chantal Leverton/n +Victoria Lyon/n +Helen Nash/c +Honor Watson/n +Youth/k +Eddie Bander/k +Michael Rendall/k|v
 >hawkwind
-Hawkwind|70.3
-In Search|71.5
-Doremi|72.8|-Robert Calvert
+Hawkwind|70.3|+Dick Taylor/g|v
+In Search|71.5||v
+Doremi|72.8|-Robert Calvert|v
 Hall|74.1
-Warrior|75.25|+Michael Moorcock/v
+Warrior|75.25|+Michael Moorcock/v|v
 Astounding|76.3||v
 Quark|77.2||v
-25|78.6
+25|78.6|+Simon House/n +Henry Lowther/t +Les McClure/v|v
 Levitation|80.6||v
 Sonic|81.5|-Nik Turner +Michael Moorcock/v|v
 Choose Your Masques|82.5||v
@@ -294,6 +311,7 @@ It Is the Business of the Future to Be Dangerous|93.2||v
 Distant Horizons|97.29||v
 Into the Woods|116.5||v
 Somnia|121.3|=Dave Brock/vgk, Richard Chadwick/d, Magnus Martin/bvk, Mel Rogers/v, Trixie Smith/v|v
+The Chronicle of the Black Sword|85.7|+Dave Charles/p|v
 >colosseum
 Those|68.95|+Jim Roche/g +Henry Lowther/t|v
 Valentyne|69.6
