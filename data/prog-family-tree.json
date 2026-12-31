@@ -3576,9 +3576,21 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Doris Troy",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Liza Strike (Atomic Rooster)",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Nice 'n' Greasy",
@@ -3651,7 +3663,62 @@
     {
      "title": "Headline News",
      "year": 1983,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Vincent Crane",
+       "roles": [
+        "vocals",
+        "keyboards",
+        "bass",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Paul Hammond",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "David Gilmour",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Mizarolli",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Bernie Tormé",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tareena Craze",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jean Crane",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jon Field (Atomic Rooster)",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Circle the Sun",
@@ -3660,7 +3727,40 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1836891787",
       "spotify": "https://open.spotify.com/album/1SAJUx39xi5kVwIsEZtolX"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Bolton",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Adrian Gautrey",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Shug Millidge",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Paul Everett",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Phil Wilson",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -12546,7 +12646,62 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1056485276"
-     }
+     },
+     "performers": [
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar",
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Brian May",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Pete Trewavas",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards",
+        "drums"
+       ]
+      },
+      {
+       "name": "Ian Mosley",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Bonnie Tyler",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Thompson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry Pack",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Sketches of Satie",
@@ -13904,16 +14059,9 @@
        "roles": [
         "drums"
        ]
-      },
-      {
-       "name": "Matt Clifford",
-       "roles": [
-        "keyboards"
-       ],
-       "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -15803,14 +15951,25 @@
        ]
       },
       {
-       "name": "Tony Reeves",
+       "name": "John G. Perry",
        "roles": [
-        "bass",
+        "bass"
+       ]
+      },
+      {
+       "name": "Peter Wood (Curved Air)",
+       "roles": [
         "keyboards"
+       ]
+      },
+      {
+       "name": "Derek Damain",
+       "roles": [
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Airborne",
@@ -20831,7 +20990,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Ashes Are Burning",
@@ -20966,7 +21125,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Novella",
@@ -21169,19 +21328,49 @@
        ]
       },
       {
-       "name": "Mike Taylor",
+       "name": "Peter Gosling",
        "roles": [
         "keyboards"
        ]
       },
       {
-       "name": "Gavin Harrison",
+       "name": "Peter Barron",
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Nick Magnus",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Eddie Hardin",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ian Mosley",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Bimbo Acock (Renaissance)",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Dave Thomson",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Tuscany",
@@ -21190,7 +21379,58 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1741362951",
       "spotify": "https://open.spotify.com/album/21S9cE39BlwxKp0cECtLjr"
-     }
+     },
+     "performers": [
+      {
+       "name": "Annie Haslam",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Michael Dunford",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry Sullivan",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Mickey Simmonds",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "John Tout",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Roy Wood",
+       "roles": [
+        "bass",
+        "keyboards",
+        "vocals",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Alex Caird",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Grandine il Vento",
@@ -21244,9 +21484,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Tom Brislin",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -21986,9 +22232,27 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "John Paul Jones",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Nicky Hopkins",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Wilson",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Dragonfly",
@@ -22389,7 +22653,82 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1443733860",
       "spotify": "https://open.spotify.com/album/7Df8sasgLer1b3zbdtW2Wz"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums",
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Mealing",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Carr",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jack Emblow",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Tommy Eyre",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Lumley-Saville",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rick Wakeman",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tom Allom",
+       "roles": [
+        "other"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Deep Cuts",
@@ -22610,7 +22949,58 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1515523936",
       "spotify": "https://open.spotify.com/album/4ULMB6d1Htthme0IS3D1jl"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Fernandez",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Andy Richards",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Jo Partridge",
+       "roles": [
+        "guitar",
+        "other",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Miller Anderson",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Baroque & Roll",
@@ -25673,7 +26063,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Warrior on the Edge of Time",
@@ -25992,7 +26382,58 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1615471137",
       "spotify": "https://open.spotify.com/album/4XuawCjL8YG7jj4hsd3MFK"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "guitar",
+        "bass",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Huw Lloyd-Langton",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Harvey Bainbridge",
+       "roles": [
+        "bass",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Martin Griffin",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Marc Sperhawk",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Capt Al Bodi",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kris Tait",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Choose Your Masques",
@@ -26250,7 +26691,44 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1617141040",
       "spotify": "https://open.spotify.com/album/7oFQHRqAFRMYFsJVPOOra4"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ron Tree",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Jerry Richards",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Distant Horizons",
@@ -26293,7 +26771,74 @@
     {
      "title": "Take Me to Your Leader",
      "year": 2005,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Alan Davey",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jason Stuart",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "James Clemas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Matthew Wright",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jez Huggett",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Simon House",
+       "roles": [
+        "keyboards",
+        "violin"
+       ]
+      },
+      {
+       "name": "Arthur Brown",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lene Lovich",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Blood of the Earth",
@@ -26302,7 +26847,50 @@
      "links": {
       "apple_music": "https://music.apple.com/album/381397132",
       "spotify": "https://open.spotify.com/album/3DjVRL7RG1bH0TLTQEoCO9"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mr Dibs",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tim Blake",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Niall Hone",
+       "roles": [
+        "bass",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Matthew Wright",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Onward",
@@ -26310,7 +26898,50 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/514576872"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mr Dibs",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tim Blake",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Niall Hone",
+       "roles": [
+        "bass",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Huw Lloyd-Langton",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Machine Stops",
@@ -26318,7 +26949,51 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1487567007"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Mr Dibs",
+       "roles": [
+        "vocals",
+        "bass"
+       ]
+      },
+      {
+       "name": "Niall Hone",
+       "roles": [
+        "bass",
+        "other"
+       ]
+      },
+      {
+       "name": "Dead Fred",
+       "roles": [
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Haz Wheaton",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Into the Woods",
@@ -26371,7 +27046,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1478752718",
       "spotify": "https://open.spotify.com/album/5X94wx1KkDdmBBXd4yYsRi"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "keyboards",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Niall Hone",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Michal Sosna",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Somnia",
@@ -26426,7 +27137,44 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1675328438",
       "spotify": "https://open.spotify.com/album/4rB4D3HcbBC3VusMHCIUmw"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "guitar",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Doug MacKinnon",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Thighpaulsandra",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Stories from Time and Space",
@@ -26435,7 +27183,50 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1732698756",
       "spotify": "https://open.spotify.com/album/5Iu6IjH9ODoCrrSuNyerKu"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "guitar",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Doug MacKinnon",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Thighpaulsandra",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Michal Sosna",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "There Is No Space for Us",
@@ -26444,7 +27235,44 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1799083386",
       "spotify": "https://open.spotify.com/album/5SehN27m83krzTq07ZiCjL"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Brock",
+       "roles": [
+        "vocals",
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Richard Chadwick",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Magnus Martin",
+       "roles": [
+        "guitar",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Doug MacKinnon",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Thighpaulsandra",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -26861,14 +27689,60 @@
         "guitar",
         "vocals"
        ]
+      },
+      {
+       "name": "Barbara Thompson",
+       "roles": [
+        "flute or recorder"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Grass Is Greener",
      "year": 1970,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jon Hiseman",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dick Heckstall-Smith",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Dave Greenslade",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Reeves",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Clem Clempson",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "James Litherland",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Daughter of Time",
@@ -26926,11 +27800,13 @@
       {
        "name": "Barbara Thompson",
        "roles": [
-        "saxophone or woodwind"
+        "saxophone or woodwind",
+        "flute or recorder",
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Colosseum Live",
@@ -26976,7 +27852,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bread & Circuses",
@@ -26985,7 +27861,60 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1498811207",
       "spotify": "https://open.spotify.com/album/3uDh0eYPPqMuu2hvvombXj"
-     }
+     },
+     "performers": [
+      {
+       "name": "Jon Hiseman",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Dick Heckstall-Smith",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Dave Greenslade",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Clem Clempson",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mark Clarke",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Farlowe",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris \"Snake\" Davis",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Dave O'Higgins",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Tomorrow's Blues",
@@ -27775,9 +28704,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Graham Smith",
+       "roles": [
+        "violin"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Time and Tide",
@@ -28066,9 +29001,27 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Eddie Jobson",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Anthea Norman Taylor",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sam Alder",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Gradually Going Tornado",
@@ -28751,7 +29704,7 @@
       {
        "name": "Brian Eno",
        "roles": [
-        "electronics"
+        "keyboards"
        ]
       },
       {
@@ -28765,9 +29718,15 @@
        "roles": [
         "brass"
        ]
+      },
+      {
+       "name": "Fiona Hibbert",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Breathless",
@@ -28818,9 +29777,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Jan Schelhaas",
+       "roles": [
+        "keyboards"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "I Can See Your House from Here",
@@ -28867,6 +29832,12 @@
        "touring_or_session": true
       },
       {
+       "name": "Jan Schelhaas",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
        "name": "Phil Collins",
        "roles": [
         "percussion"
@@ -28879,7 +29850,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Nude",
@@ -29019,9 +29990,33 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Haydn Bendall",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Francis Monkman",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tristan Fry",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jack Emblow",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Stationary Traveller",
@@ -29038,12 +30033,6 @@
         "guitar",
         "flute or recorder",
         "vocals"
-       ]
-      },
-      {
-       "name": "Colin Bass",
-       "roles": [
-        "bass"
        ]
       },
       {
@@ -29079,11 +30068,12 @@
       {
        "name": "David Paton",
        "roles": [
-        "bass"
+        "bass",
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Dust and Dreams",
@@ -29091,7 +30081,86 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/457825616"
-     }
+     },
+     "performers": [
+      {
+       "name": "Andrew Latimer",
+       "roles": [
+        "guitar",
+        "flute or recorder",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Colin Bass",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Ton Scherpenzeel",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Paul Burgess",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Don Harriss",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Christopher Bock",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kim Venaas",
+       "roles": [
+        "other",
+        "percussion"
+       ]
+      },
+      {
+       "name": "David Paton",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mae McKenna",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "John Burton",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "James SK Wān",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Neil Panton",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Harbour of Tears",
@@ -29099,7 +30168,88 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/460055894"
-     }
+     },
+     "performers": [
+      {
+       "name": "Andrew Latimer",
+       "roles": [
+        "guitar",
+        "flute or recorder",
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Colin Bass",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mickey Simmonds",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Xepoleas",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "David Paton",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mae McKenna",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Neil Panton",
+       "roles": [
+        "saxophone or woodwind",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Barry Phillips",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "John Burton",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "James SK Wān",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Karen Bentley",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Anita Stoneham",
+       "roles": [
+        "violin"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Rajaz",
@@ -29636,9 +30786,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Ray Royer",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Bill Eyden",
+       "roles": [
+        "drums"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Shine On Brightly",
@@ -29928,9 +31090,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "B.J. Cole",
+       "roles": [
+        "guitar"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Procol's Ninth",
@@ -30039,7 +31207,78 @@
      "links": {
       "apple_music": "https://music.apple.com/album/337948588",
       "spotify": "https://open.spotify.com/album/4zsL3F8oPWPUkkUXgkPwXi"
-     }
+     },
+     "performers": [
+      {
+       "name": "Gary Brooker",
+       "roles": [
+        "vocals",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Keith Reid",
+       "roles": [
+        "lyrics"
+       ]
+      },
+      {
+       "name": "Matthew Fisher",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Robin Trower",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Bronze",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Mark Brzezicki",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jerry Stevenson",
+       "roles": [
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Henry Spinetti",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Steve Lange",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Maggie Ryder",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Miriam Stockley",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Well's on Fire",
@@ -30297,7 +31536,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1773365225",
       "spotify": "https://open.spotify.com/album/0VlgPppxcX4TqFFO9MQm1Q"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "James Litherland",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Once Again",
@@ -30306,7 +31581,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1776909419",
       "spotify": "https://open.spotify.com/album/2BOPA7iU2FlxsBJzzNOd3f"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Alan Parsons",
+       "roles": [
+        "other"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Barclay James Harvest and Other Short Stories",
@@ -30315,7 +31626,37 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1774724305",
       "spotify": "https://open.spotify.com/album/6sWP6u683NimACX745PmUj"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Baby James Harvest",
@@ -30324,7 +31665,37 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1773364855",
       "spotify": "https://open.spotify.com/album/6qzIvdGNqBkDn6AStqs8rF"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Everyone Is Everybody Else",

@@ -43,9 +43,11 @@ The Crazy|68.2|+John Marshall/d|v
 Atomic Roo|69.9||v
 Death|70.8||v
 In Hearing|71.35||v
-Made|72.3|+Bill Smith/b
+Made|72.3|+Bill Smith/b +Doris Troy/v +Liza Strike (Atomic Rooster)/v|v
 Nice|73.3||v
 Atomic Rooster|80.5|=Vincent Crane/k, John Du Cann/gbv, Preston Heyman/dp|v
+Headline News|83.0|=Vincent Crane/vkbp, Paul Hammond/dp, David Gilmour/g, John Mizarolli/g, Bernie Tormé/g, Tareena Craze/v, Jean Crane/v, Jon Field (Atomic Rooster)/p|v
+Circle the Sun|125.3|+Phil Wilson/p|v
 >asia
 Asia|81.7||v
 Alpha|83.2||v
@@ -158,8 +160,9 @@ At the Edge of Light|118.5|=Steve Hackett/gbvx, Durga McBroom/v, Lorelei McBroom
 Under a Mediterranean Sky|120.5|=Steve Hackett/gx, Roger King/ke, John Hackett/f, Rob Townsend (sax)/sf, Franck Avril/s, Malik Mansurov/x, Arsen Petrosyan/x, Christine Townsend/n|v
 Bay of Kings|82.8|=Steve Hackett/gk, Nick Magnus/k, John Hackett/fk|v
 Guitar Noir|93.1|+Aron Friedman/ke +Billy Budis/v|v
+Feedback 86|99.5|=Steve Hackett/gvx, Brian May/gv, Pete Trewavas/b, Nick Magnus/kd, Ian Mosley/d, Bonnie Tyler/v, Chris Thompson/v, Terry Pack/b|v
 >gtr
-GTR|85.8
+GTR|85.8|-Matt Clifford|v
 >roxy
 Roxy|72.2||v
 For Your|73.1|-Rik Kenton|v
@@ -176,7 +179,7 @@ Listen|77.4|=Phil Manzanera/gk, Bill MacCormick/bv, Paul Thompson/d, Simon Ainle
 Second|71.3||v
 Phantas|72.2|+Annie Stewart/f +Crispian Steele-Perkins/t +Paul Cosh (Curved Air)/t +James Watson/t +George Parnaby/t +Chris Pyne/t +Alan Gout/t +David Purser/t +Steve Saunders/t +Frank Ricotti/p +Mal Linwood-Ross/p +Colin Caldwell/p +Jean Akers/p|v
 Air Cut|73.2||v
-Midnight|75.5
+Midnight|75.5|-Tony Reeves +John G. Perry/b +Peter Wood (Curved Air)/k +Derek Damain/v|v
 Airborne|76.4|+Alex Richman/k
 Air Conditioning|70.55|-Ian Eyre +Rob Martin/b|v
 North Star|114.1||v
@@ -243,22 +246,23 @@ Do Not Disturb|116.0||v
 >renaissance
 Renaissance|69.7||v
 Illusion|70.5|+Michael Dunford/g +Terry Crowe/v +Terry Slade/d +Neil Korner/b +Don Shin/k|v
-Prologue|72.5|+Francis Monkman/e
+Prologue|72.5|+Francis Monkman/e|v
 Ashes|73.5|+Andy Powell (Wishbone Ash)/g|v
 Turn|74.2||v
-Schehe|75.4
+Schehe|75.4||v
 Novella|76.7||v
 A Song|78.2||v
 Azure|79.2||v
 Camera|81.5||v
-Time-L|83.2
-Grandine|112.7|+Ian Anderson/f +John Wetton/v +David J. Keyes/b +Jason Hart/k
+Time-L|82.6|+Nick Magnus/k +Eddie Hardin/k +Ian Mosley/d +Bimbo Acock (Renaissance)/s +Dave Thomson/t|v
+Grandine|112.7|+Ian Anderson/f +John Wetton/v +David J. Keyes/b +Jason Hart/k +Tom Brislin/k|v
+Tuscany|99.95|=Annie Haslam/v, Michael Dunford/gv, Terry Sullivan/dp, Mickey Simmonds/kv, John Tout/k, Roy Wood/bkvp, Alex Caird/b|v
 >illusion
 Out|77.3||v
 Illusion|78.1|+Paul Samwell-Smith/v|v
 Enchanted|79.1|+Chas Cronk/b +Tony Fernandez/d +Keith Relf/vg|v
 >strawbs
-Strawbs|69.0
+Strawbs|69.0|+John Paul Jones/b +Nicky Hopkins/k +Richard Wilson/v|v
 Dragonfly|69.9|+Claire Deniz/c +Tony Visconti/f +Rick Wakeman/k +Paul Brett/g +Bjarne Rostvold/d|v
 Just|70.5||v
 From|71.2||v
@@ -277,6 +281,8 @@ Ringing Down the Years|90.3|+Tony Hooper/vg +Cathy Lesurf/v|v
 Déjà Fou|104.37|-Tony Fernandez -Oliver Wakeman +Chris While/v +Julie Matthews/v +Adam Wakeman/k +Robert Kirby/t +Michael Humphrey/n +Paul Robson/n +Jonathan Welch/n +Rebecca Gilliver/c +Nick Worters/b|v
 The Broken Hearted Bride|108.4|-Tony Fernandez -Oliver Wakeman +Ian Cutler/n +Steve Grant/v +Vince Martyn/v +Gordon May/v +Chris Tophill/v +Howard Werth/v +Sophie Morish/v +Charlotte Tophill/v +Elizabeth Tophill/v +Frances Tophill/v|v
 Blue Angel|102.8|=Dave Cousins/vgk, Brian Willoughby/g, Dave Lambert/gv, Blue Weaver/ke, Rod Demick/bvx, Chas Cronk/bve, Richard Hudson/dv, Rod Coombes/d, Tony Fernandez/d, Mary Hopkin/v, Cathryn Craig/v, Terry Cassidy/v, Jana Heller/v, Roy Hill/v, Tommy Lundy/v|v
+Nomadness|75.5|=Dave Cousins/vgx, Dave Lambert/vg, Chas Cronk/bv, Rod Coombes/dvg, John Mealing/k, Tony Carr/p, Jack Emblow/x, Tommy Eyre/k, John Lumley-Saville/k, Rick Wakeman/k, Tom Allom/x|v
+Heartbreak Hill|94.5|=Dave Cousins/vg, Chas Cronk/bv, Tony Fernandez/dp, Andy Richards/k, Dave Lambert/g, Jo Partridge/gxv, Miller Anderson/gv|v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
@@ -296,7 +302,7 @@ The Endless River|114.3|+Richard Wright/k +Guy Pratt/b +Bob Ezrin/bk +Andy Jacks
 Hawkwind|70.3|+Dick Taylor/g|v
 In Search|71.5||v
 Doremi|72.8|-Robert Calvert|v
-Hall|74.1
+Hall|74.1||v
 Warrior|75.25|+Michael Moorcock/v|v
 Astounding|76.3||v
 Quark|77.2||v
@@ -312,12 +318,24 @@ Distant Horizons|97.29||v
 Into the Woods|116.5||v
 Somnia|121.3|=Dave Brock/vgk, Richard Chadwick/d, Magnus Martin/bvk, Mel Rogers/v, Trixie Smith/v|v
 The Chronicle of the Black Sword|85.7|+Dave Charles/p|v
+Church|81.95|=Dave Brock/gbkv, Huw Lloyd-Langton/gv, Harvey Bainbridge/bkv, Martin Griffin/d, Marc Sperhawk/b, Capt Al Bodi/d, Kris Tait/v|v
+Alien 4|95.5|+Alan Davey/bv|v
+Take Me to Your Leader|105.3|+James Clemas/k +Matthew Wright/v +Jez Huggett/s +Simon House/kn +Arthur Brown/v +Lene Lovich/v|v
+Blood of the Earth|110.0|+Matthew Wright/v|v
+Onward|111.8|+Huw Lloyd-Langton/g|v
+The Machine Stops|115.9|=Dave Brock/vgk, Richard Chadwick/d, Mr Dibs/vb, Niall Hone/bx, Dead Fred/vx, Haz Wheaton/b|v
+All Aboard the Skylark|119.5|-Tim Blake +Michal Sosna/s|v
+The Future Never Waits|123.0||v
+Stories from Time and Space|124.0|+Michal Sosna/s|v
+There Is No Space for Us|125.0||v
 >colosseum
 Those|68.95|+Jim Roche/g +Henry Lowther/t|v
-Valentyne|69.6
-Daughter|70.72|+Mark Clarke/b +Barbara Thompson/s
-Colosseum|71.3
+Valentyne|69.6|+Barbara Thompson/f|v
+Daughter|70.72|+Mark Clarke/b +Barbara Thompson/sfv|v
+Colosseum|71.3||v
 Time on Our Side|113.9|+Ana Gracey/v|v
+The Grass Is Greener|69.9|+James Litherland/v|v
+Bread & Circuses|97.0|+Chris "Snake" Davis/t +Dave O'Higgins/s|v
 >tempest
 Tempest|72.9||v
 Living|73.8||v
@@ -328,38 +346,41 @@ War|77.6||v
 >greenslade
 Greenslade|72.95||v
 Bedside|73.7||v
-Spyglass|74.5|+Clem Clempson/g +Andy Roberts/g
+Spyglass|74.5|+Clem Clempson/g +Andy Roberts/g +Graham Smith/n|v
 Time|75.1|+Barry Morgan/p +Ann Simmons/v +Jill MacIntosh/v|v
 Large Afternoon|100.3|-John Trotter +Chris Cozens/d|v
 >bruford
 Feels|77.6|+John Goodsall/g +Kenny Wheeler/t|v
-One|79.1
+One|79.1|+Eddie Jobson/n +Anthea Norman Taylor/v +Sam Alder/v|v
 Gradually|79.95|+Georgie Born/c +Barbara Gaskin/v +Amanda Parsons/v|v
 >camel
 Camel|72.6||v
 Mirage|73.9||v
 The Snow|75.2|+David Bedford/x
 Moon|76.1||v
-Rain|77.3|+Brian Eno/e +Martin Drover/t +Malcolm Griffiths/t
-Breath|78.5|+Dave Sinclair/k
-I Can|79.6|+Phil Collins/p +Rupert Hine/v
+Rain|77.3|+Brian Eno/k +Martin Drover/t +Malcolm Griffiths/t +Fiona Hibbert/x|v
+Breath|78.5|+Dave Sinclair/k +Jan Schelhaas/k|v
+I Can|79.6|+Jan Schelhaas/k +Phil Collins/p +Rupert Hine/v|v
 Nude|80.95|+Duncan Mackay/k +Jan Schelhaas/k +Chris Green/c +Gasper Lawal/p +Herbie Flowers/t -Kit Watkins|v
-The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d
-Stationary|84.1|+Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/b
+The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d +Haydn Bendall/k +Francis Monkman/k +Tristan Fry/p +Jack Emblow/x|v
+Stationary|84.1|-Colin Bass +Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/bv|v
 A Nod|102.0|+Terry Carleton/dpv +JR Johnston/v|v
 Rajaz|99.5|+Barry Phillips/c|v
+Dust and Dreams|91.0|=Andrew Latimer/gfkv, Colin Bass/b, Ton Scherpenzeel/k, Paul Burgess/d, Don Harriss/k, Christopher Bock/d, Kim Venaas/xp, David Paton/v, Mae McKenna/v, John Burton/t, James SK Wān/f, Neil Panton/s|v
+Harbour of Tears|95.0|=Andrew Latimer/gfkv, Colin Bass/bv, Mickey Simmonds/k, John Xepoleas/d, David Paton/bv, Mae McKenna/v, Neil Panton/sk, Barry Phillips/c, John Burton/t, James SK Wān/f, Karen Bentley/n, Anita Stoneham/n|v
 >procol
-Procol Harum|67.55
+Procol Harum|67.55|+Ray Royer/g +Bill Eyden/d|v
 Shine|68.4||v
 A Salty|69.2|+John "Kellogs" Kalinowski/x|v
 Home|70.2||v
 Broken|71.1||v
 Grand|72.9|+Christiane Legrand/v|v
-Exotic|74.1
+Exotic|74.1|+B.J. Cole/g|v
 Something|76.9||v
 Procol's Ninth|75.2||v
 The Well's on Fire|103.2|+Roger Taylor/v|v
 Novum|116.88||v
+The Prodigal Stranger|91.0|=Gary Brooker/vk, Keith Reid/w, Matthew Fisher/k, Robin Trower/g, Dave Bronze/b, Mark Brzezicki/d, Jerry Stevenson/gx, Henry Spinetti/d, Steve Lange/v, Maggie Ryder/v, Miriam Stockley/v|v
 >moodies
 Days|67.8||v
 In Search|68.4||v
@@ -648,6 +669,10 @@ Turn of the Tide|80.95|+Kevin McAlea/k +Colin Browne/gbkv|v
 Victims of Circumstance|83.85|+Bias Boshell/k +Stevie Lange/v +Vicki Brown/v +Joy Yates/v|v
 Welcome to the Show|89.45|+Ritchie Close/k +Steve Pigott/k +Ian Wilson/v +Steve Butler/v +Andy Hamilton/s +Darrin Tidsey/e +Mike Hehir/g|v
 Caught in the Light|93.1|+Kevin McAlea/k +Darrin Tidsey/e|v
+Barclay James Harvest|69.95|+James Litherland/g|v
+Once Again|70.8|+Alan Parsons/x|v
+Barclay James Harvest and Other Short Stories|71.6||v
+Baby James Harvest|72.7||v
 >circa
 Circa HQ|108.75||v
 And So On|111.3||v
