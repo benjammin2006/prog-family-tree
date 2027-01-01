@@ -52264,7 +52264,7 @@
     },
     {
      "title": "Only Chaos Is Real",
-     "year": 2000,
+     "year": 2001,
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1166721672"
@@ -52338,9 +52338,15 @@
         "lyrics",
         "vocals"
        ]
+      },
+      {
+       "name": "Philippe Laurent",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -75867,6 +75873,12 @@
        ]
       },
       {
+       "name": "Neil Rosengarden",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
        "name": "Katie Hagen",
        "roles": [
         "brass"
@@ -75910,6 +75922,12 @@
        ]
       },
       {
+       "name": "Aaron Marshall",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
        "name": "Rick Altizer",
        "roles": [
         "vocals"
@@ -75928,7 +75946,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "One",

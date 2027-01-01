@@ -105,7 +105,7 @@
   "year": "1980",
   "album": "The Turn of a Friendly Card",
   "why": [
-   "Who played saxophone on The Gold Bug? The band leaves the Paris player unnamed. See docs/needs-review.md"
+   "Who played saxophone on The Gold Bug and button accordion on Nothing Left to Lose? The band names neither Paris musician. See docs/needs-review.md"
   ],
   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384511306",
   "recorded": "1979–1980",
@@ -191,59 +191,11 @@
   }
  },
  {
-  "band": "nealmorse",
-  "year": "2003",
-  "album": "Testimony",
-  "why": [
-   "Check the studio booklet for Aaron Marshall and the spelling of the trumpet player’s first name. See docs/needs-review.md"
-  ],
-  "entry": {
-   "Neal Morse": "vkgb",
-   "Mike Portnoy": "d",
-   "Kerry Livgren": "g",
-   "Eric Brenton": "nf",
-   "Chris Carmichael": "nc",
-   "David Henry": "c",
-   "Jim Hoke": "s",
-   "Katie Hagen": "t",
-   "Mark Leniger": "s",
-   "Byron House": "b",
-   "Glenn Caruba": "p",
-   "Johnny Cox": "g",
-   "Jerry Guidroz": "pe",
-   "Pamela Ward": "v",
-   "Rick Altizer": "v",
-   "Terry White": "v",
-   "Gene Miller": "v"
-  }
- },
- {
   "band": "hillage",
   "year": "1982",
   "album": "And Not Or",
   "why": [
    "Did Allen and Howlett perform on the bonus LP or only write? Check the release date and album classification. See docs/needs-review.md"
   ]
- },
- {
-  "band": "heldon",
-  "year": "2000",
-  "album": "Only Chaos Is Real",
-  "why": [
-   "Check the first pressing for the release year and whether Philippe Laurent played on the studio version or only the live disc. See docs/needs-review.md"
-  ],
-  "entry": {
-   "Richard Pinhas": "ge",
-   "Antoine Paganotti": "d",
-   "Olivier Manchion": "b",
-   "Bernard Paganotti": "b",
-   "Benoît Widemann": "k",
-   "Alain Bellaïche": "g",
-   "Maurice G. Dantec": "wk",
-   "David Korn": "v",
-   "Duncan Nilsson": "g",
-   "Alain Ranval": "g",
-   "Norman Spinrad": "wv"
-  }
  }
 ]

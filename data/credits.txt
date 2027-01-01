@@ -601,7 +601,7 @@ The Underfall|109.4|+Jon Foyle/c +Rich Evans/t +Dave Desmond/t +Nick Stones/t +J
 Office|102.8|+Steven Wilson/v|v
 Blood|109.0|+Mikael Åkerfeldt/v +Tim Bowness/v|v
 >nealmorse
-Testimony|103.55|=Neal Morse/vkgb, Mike Portnoy/d, Kerry Livgren/g, Eric Brenton/nf, Chris Carmichael/nc, David Henry/c, Jim Hoke/s, Katie Hagen/t, Mark Leniger/s, Byron House/b, Glenn Caruba/p, Johnny Cox/g, Jerry Guidroz/pe, Pamela Ward/v, Rick Altizer/v, Terry White/v, Gene Miller/v
+Testimony|103.55|=Neal Morse/vkgb, Mike Portnoy/d, Kerry Livgren/g, Eric Brenton/nf, Chris Carmichael/nc, David Henry/c, Jim Hoke/s, Neil Rosengarden/t, Katie Hagen/t, Mark Leniger/s, Byron House/b, Glenn Caruba/p, Johnny Cox/g, Jerry Guidroz/pe, Pamela Ward/v, Aaron Marshall/v, Rick Altizer/v, Terry White/v, Gene Miller/v|v
 ?|105.4|+Jordan Rudess/k +Roine Stolt/g +Alan Morse/g +Steve Hackett/g +Mark Leniger/g +Chris Carmichael/nc +Michael Thurman/t +Rachel Rigdon/n +Jim Hoke/s +Debbie Bresee/v +Jay Dawson/x +Revonna Cooper/v +Amy Pippin/v +Wade Brown/v +Joey Pippin/v|v
 Momentum|112.3|=Neal Morse/gkv, Mike Portnoy/d, Randy George/b, Eric Gillette/v, Bill Hubauer/sfgk, Adson Sodré/g, Rick Altizer/v, Chris Carmichael/x, Paul Gilbert/g, Wil Morse/v|v
 >seawithin
@@ -638,7 +638,7 @@ Until|114.6|+Theo Travis/f +Per Wiberg/k +Marty Willson-Piper/g +Gustav Nygren/s
 >marsvolta
 De-Loused in the Comatorium|102.9|=Omar Rodríguez-López/g, Cedric Bixler-Zavala/v, Jon Theodore/d, Ikey Owens/k, Jeremy Ward/e, Flea/b, John Frusciante/gk, Lenny Castro/p, Justin Meldal-Johnsen/b|v
 >heldon
-Only Chaos Is Real|100.0|=Richard Pinhas/ge, Antoine Paganotti/d, Olivier Manchion/b, Bernard Paganotti/b, Benoît Widemann/k, Alain Bellaïche/g, Maurice G. Dantec/wk, David Korn/v, Duncan Nilsson/g, Alain Ranval/g, Norman Spinrad/wv
+Only Chaos Is Real|100.0|=Richard Pinhas/ge, Antoine Paganotti/d, Olivier Manchion/b, Bernard Paganotti/b, Benoît Widemann/k, Alain Bellaïche/g, Maurice G. Dantec/wk, David Korn/v, Duncan Nilsson/g, Alain Ranval/g, Norman Spinrad/wv, Philippe Laurent/e|v
 Stand By|78.6|=Richard Pinhas/gek, François Auger/dp, Patrick Gauthier/k, Didier Batard/b, Klaus Blasquiz/v, Didier Badez/e|v
 Électronique guérilla|74.0|=Richard Pinhas/ge, Georges Grünblatt/e, Patrick Gauthier/ke, Coco Roussel/d, Alain Renaud/g, Gilles Deleuze/v, Pierrot Roussel/b|v
 Allez-Téia|75.0|=Richard Pinhas/ge, Georges Grünblatt/gek, Alain Renaud/g, Alain Bellaïche/g|v
