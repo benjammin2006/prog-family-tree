@@ -21,7 +21,7 @@ McDonald|70.4|+Steve Winwood/k +Michael Blakesley/t|v
 The Thoughts|67.8||v
 Ars|68.85|+Malcolm Langstaff/g|v
 Nice|69.5||v
-Five|69.8
+Five|69.8|+Joe Harriott/s +Peter King/s +Chris Pyne/t +Alan Skidmore/s +Kenny Wheeler/t|v
 Elegy|69.98||v
 >elp
 Emerson, Lake & Palmer|70.7||v
@@ -61,6 +61,7 @@ Aria|94.0|=John Payne/vbg, Geoff Downes/k, Al Pitrelli/g, Michael Sturgis/d|v
 Arena|95.5|=John Payne/vbg, Geoff Downes/k, Michael Sturgis/d, Aziz Ibrahim/g, Elliott Randall/g, Hotei Tomoyasu/g, Luís Jardim/p|v
 Rare|99.0|=Geoff Downes/k, John Payne/gb|v
 Silent Nation|104.3|+Kim Nielsen Parsons/b +Billy Sherwood/gb +Ant Glynne (Asia)/g +Jay Schellen/d|v
+Indigo|126.0|+Steve Howe/g +Mike Portnoy/d|v
 >uk
 U.K.|78.0||v
 Danger|79.1||v
@@ -88,7 +89,7 @@ Keys to Ascension 2|96.9||v
 Open|97.6|+Steve Porcaro/k|v
 The Ladder|99.4|+Randy Raine-Reusch/xp +Rhys Fulber/e +Tom Keenlyside/fs +Derry Burns/t +Rod Murray/t +Tom Colclough/s +Neil Nicholson/t|v
 Magnification|101.3|-Tom Brislin|v
-Fly|111.3|+Trevor Horn/v +Oliver Wakeman/k
+Fly|111.3|+Trevor Horn/vg +Oliver Wakeman/k +Luís Jardim/p|v
 Heaven|114.1|+Gerard Johnson/k|v
 The Quest|121.0||v
 Mirror|122.7||v
@@ -109,6 +110,7 @@ Anderson|88.95|+Matt Clifford/k +Milton McDonald/g +Francis Dunnery/v +Deborah A
 Short|79.5|+Raphael Preston/g|v
 The Friends|81.3|+Dick Morrissey/sf +David Coker/v +Sally Grace/v +Dennis Clarke/s +Claire Hamill/v +Carol Kenyon/v|v
 Private Collection|83.0|+Dick Morrissey/s|v
+Page|91.0|+Rory Kaplan (Jon and Vangelis)/ke|v
 >genesis
 From|68.7|+Chris Stewart/d|v
 Trespass|70.5||v
@@ -218,8 +220,10 @@ RökF|122.9|+Unnur Birna/v|v
 Curious|124.8|+Andrew Giddings/kx +James Duncan/dp|v
 The Jethro Tull Christmas Album|103.5|+James Duncan/dp +Dave Pegg/bx +Gábor Csonka/n +Péter Szilágyi/n +Gyula Benkő/n +András Sturcz/c|v
 The Zealot Gene|121.4|+Florian Opahle/g|v
+Catfish|91.1|-Maartin Allcock +Andrew Giddings/k +Foss Patterson/k +John Bundrick/k +Matt Pegg/b +Scott Hunter/dp|v
+J-Tull|99.3|+Najma Akhtar/v|v
 >giant
-Gentle|70.6
+Gentle|70.6|+Paul Cosh/t +Claire Deniz (Gentle Giant)/c|v
 Acquiring|71.2|+Paul Cosh/tk +Tony Visconti/fp +Chris Thomas/e|v
 Three|71.9|+Calvin Shulman/v|v
 Octopus|72.6||v
@@ -385,14 +389,15 @@ The Prodigal Stranger|91.0|=Gary Brooker/vk, Keith Reid/w, Matthew Fisher/k, Rob
 Days|67.8||v
 In Search|68.4||v
 Seventh|72.5||v
-Octave|78.0
-Long|80.8
+Octave|78.0|+R. A. Martin/ts|v
+Long|80.8|+B.J. Cole/g +Dave Symonds/v|v
 The Magnificent Moodies|65|+Elaine Caswell/p|v
 On the Threshold of a Dream|69.04|+Pete Jackson/p|v
 To Our Children's Children's Children|69.54||v
 A Question of Balance|70.25||v
 Every Good Boy Deserves Favour|71.04||v
 The Present|82.58||v
+The Other|86.0||v
 >supertramp
 Supertramp|70.45
 Indelibly|71.3||v
@@ -445,7 +450,7 @@ L|76.5|=Steve Hillage/gv, Miquette Giraudy/kv, Kasim Sulton/b, Roger Powell/k, W
 Motivation|77.6|=Steve Hillage/gv, Reggie McBride/b, Malcolm Cecil/k, Miquette Giraudy/kv, Joe Blocker/d|v
 Green|78.1|=Steve Hillage/gv, Miquette Giraudy/kv, Curtis Robertson/b, Joe Blocker/d, Nick Mason/d|v
 >softmachine
-The Soft|68.3|-Andy Summers
+The Soft|68.3|-Andy Summers +Hugh Hopper/b|v
 Volume|69.15||v
 Third|70.3|+Lyn Dobson/sf +Nick Evans/t +Jimmy Hastings/sf +Rab Spall/n|v
 Fourth|70.8|+Roy Babbington/b +Mark Charig/t +Nick Evans/t +Jimmy Hastings/sf +Alan Skidmore/s|v
@@ -454,7 +459,7 @@ Six|72.9||v
 Seven|73.6|-Allan Holdsworth|v
 Bundles|74.5|+Ray Warleigh/f|v
 Softs|76.1|+Alan Wakeman/s|v
-Land|80.7|+John Taylor/k +Dick Morrissey/s +Alan Parker/g
+Land|80.7|+John Taylor/k +Dick Morrissey/s +Alan Parker/g +Stu Calver/v +John Perry (singer)/v +Tony Rivers/v|v
 Hidden|118.0|+Nick Utteridge/p|v
 Other|122.1|+Roy Babbington/b
 >wholeworld
@@ -464,38 +469,38 @@ Caravan|68.7|+Jimmy Hastings/f|v
 If I|70.3|+Jimmy Hastings/sf|v
 In the|71.0|+Jimmy Hastings/sf +John Beecham/t +Dave Grinsted/p|v
 Waterloo|72.0|+Lol Coxhill/s +Phil Miller/g +Jimmy Hastings/f +Mike Cotton/t +Barry Robinson/s|v
-For|73.6|+Jimmy Hastings/f
+For|73.6|+Jimmy Hastings/f +Rupert Hine/k +Frank Ricotti/p +Peter King/fs +Harry Klein/s +Tony Coe/s +Henry Lowther/t +Chris Pyne/t +Barry Robinson/f +Tom Whittle/s +Jill Pryor/v +Paul Buckmaster/c|v
 Cunning|75.1||v
 Blind|76.1|+Jimmy Hastings/fs|v
 >egg
 Egg|69.9||v
-The Polite|70.6
+The Polite|70.4|+Henry Lowther/t +Mike Davis/t +Bob Downes/s +Tony Roberts/s|v
 The Civil|74.7|+Lindsay Cooper/s +Tim Hodgkinson/s +Jeremy Baines/x +Amanda Parsons/v +Ann Rosenthal/v +Barbara Gaskin/v +Maurice Cambridge/s +Stephen Solloway/f +Chris Palmer/s|v
 >khan
-Space|72.2
+Space|72.2|-Val Stevens|v
 >matchingmole
 Matching Mole|71.97|+Dave MacRae/k|v
 Matching Mole's|72.6|+Brian Eno/e
 >quietsun
 Main|75.05|+Brian Eno/kex +Ian MacCormick/v|v
 >hatfield
-Hatfield|73.95|+Robert Wyatt/v +Geoff Leigh/sf +Jeremy Baines/x +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v
+Hatfield|73.95|+Robert Wyatt/v +Geoff Leigh/sf +Jeremy Baines/xf +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v +Didier Malherbe/s +Sam Ellidge/v +Cyrille Ayers/v|v
 The Rotters|75.1|+Jimmy Hastings/sf +Mont Campbell/t +Lindsay Cooper/s +Tim Hodgkinson/s +Amanda Parsons/v +Barbara Gaskin/v +Ann Rosenthal/v|v
 >gilgamesh
 Gilg|75.4|+Amanda Parsons/v
 >health
-National|77.3|+Alan Gowen/k +Amanda Parsons/v +Jimmy Hastings/sf
+National|77.3|+Alan Gowen/k +Amanda Parsons/v +Jimmy Hastings/sf +John Mitchell (National Health)/p|v
 Of Q|78.5|+Selwyn Baptiste/p +Rick Biddulph/b +Peter Blegvad/v +Georgie Born/c +Jimmy Hastings/sf +Phil Minton/tv +Paul Nieman/t +Keith Thompson/s|v
 D.S.|81.85|+Elton Dean/s +Ted Emmett/t +Barbara Gaskin/v +Jimmy Hastings/sf +Amanda Parsons/v +Richard Sinclair/v +Annie Whitehead/t|v
 >gong
 Camem|71.5|+Eddy Louiss/k +Konstantin Simonovitch/k|v
-Flying|72.95|+Steve Hillage/g
+Flying|72.95|=Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Christian Tritsch/g, Laurie Allan/d, Tim Blake/kv, Francis Moze/bk, Steve Hillage/g, Rachid Houari/p|v
 Angel|73.6
 You|74.5|+Benoît Moerlen/p +Mireille Bauer/p|v
 Shamal|75.95|+Miquette Giraudy/v +Sandy Colley/v|v
 Gazeuse|76.7||v
 Expresso|77.9|+Mick Taylor/g +Bon Lozaga/g +Darryl Way/n +François Causse/p|v
-2032|109.3
+2032|109.3|+Didier Malherbe/xsf +Yuji Katsui/n +Elliet Mackrell/n +Stefanie Petrik/v|v
 >moerlen
 Downwind|78.8|+Mike Oldfield/g +Steve Winwood/k +Mick Taylor/g +Didier Malherbe/s +Didier Lockwood/n
 Time|79.5|+Allan Holdsworth/g +Peter Lemer/k +Nico Ramsden/g
@@ -673,6 +678,11 @@ Barclay James Harvest|69.95|+James Litherland/g|v
 Once Again|70.8|+Alan Parsons/x|v
 Barclay James Harvest and Other Short Stories|71.6||v
 Baby James Harvest|72.7||v
+Everyone|74.2||v
+Time Hon|75.4||v
+Octoberon|76.55||v
+Gone|77.3||v
+Eyes|79.6|+Kevin McAlea/k +Alan Fawkes/s|v
 >circa
 Circa HQ|108.75||v
 And So On|111.3||v

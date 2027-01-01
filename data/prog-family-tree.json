@@ -2067,9 +2067,39 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Joe Harriott",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Peter King",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Chris Pyne",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Alan Skidmore",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Kenny Wheeler",
+       "roles": [
+        "brass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Elegy",
@@ -4735,7 +4765,47 @@
      "links": {
       "apple_music": "https://music.apple.com/album/6786070473",
       "spotify": "https://open.spotify.com/album/4QpGo7C1ZrpHGTcLzJd5Wr"
-     }
+     },
+     "performers": [
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Mitchell",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Harry Whitley",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Virgil Donati",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Steve Howe",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Mike Portnoy",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -7565,7 +7635,8 @@
       {
        "name": "Trevor Horn",
        "roles": [
-        "vocals"
+        "vocals",
+        "guitar"
        ]
       },
       {
@@ -7573,9 +7644,15 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Luís Jardim",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Heaven & Earth",
@@ -9130,7 +9207,29 @@
     {
      "title": "Page of Life",
      "year": 1991,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Jon Anderson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Vangelis",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rory Kaplan (Jon and Vangelis)",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      }
+     ],
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -18521,7 +18620,67 @@
      "links": {
       "apple_music": "https://music.apple.com/album/699835718",
       "spotify": "https://open.spotify.com/album/2XY9B5Es0EjKvIt2gq20nz"
-     }
+     },
+     "performers": [
+      {
+       "name": "Ian Anderson",
+       "roles": [
+        "vocals",
+        "flute or recorder",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Martin Barre",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Pegg",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Doane Perry",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Andrew Giddings",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Foss Patterson",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "John Bundrick",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Matt Pegg",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Scott Hunter",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Roots to Branches",
@@ -18579,7 +18738,48 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1749113498"
-     }
+     },
+     "performers": [
+      {
+       "name": "Ian Anderson",
+       "roles": [
+        "vocals",
+        "flute or recorder",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Martin Barre",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Doane Perry",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Andrew Giddings",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Jonathan Noyce",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Najma Akhtar",
+       "roles": [
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Jethro Tull Christmas Album",
@@ -19117,9 +19317,21 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Paul Cosh",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Claire Deniz (Gentle Giant)",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Acquiring the Taste",
@@ -31703,7 +31915,37 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1444061993"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Time Honoured Ghosts",
@@ -31711,7 +31953,37 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1443782657"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Octoberon",
@@ -31719,7 +31991,37 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1444075122"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Gone to Earth",
@@ -31728,7 +32030,37 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1443111586",
       "spotify": "https://open.spotify.com/album/0p6ZIhZDrDG73xK5zz74wO"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Woolly Wolstenholme",
+       "roles": [
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "XII",
@@ -31746,7 +32078,42 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1442343278",
       "spotify": "https://open.spotify.com/album/4RS5lJtz31lnry98NWAblc"
-     }
+     },
+     "performers": [
+      {
+       "name": "John Lees",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Holroyd",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Mel Pritchard",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Kevin McAlea",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alan Fawkes",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Turn of the Tide",
@@ -32661,9 +33028,16 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "R. A. Martin",
+       "roles": [
+        "brass",
+        "saxophone or woodwind"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Long Distance Voyager",
@@ -32706,9 +33080,21 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "B.J. Cole",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Dave Symonds",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Present",
@@ -32762,7 +33148,43 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1444220727",
       "spotify": "https://open.spotify.com/album/5dY18oz4mvg4ouRMz7oZTm"
-     }
+     },
+     "performers": [
+      {
+       "name": "Justin Hayward",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "John Lodge",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ray Thomas",
+       "roles": [
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Graeme Edge",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Patrick Moraz",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Sur la Mer",
@@ -33671,9 +34093,15 @@
         "bass",
         "vocals"
        ]
+      },
+      {
+       "name": "Hugh Hopper",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Volume Two",
@@ -34115,9 +34543,27 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Stu Calver",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "John Perry (singer)",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Rivers",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Soft Machine Legacy",
@@ -35179,9 +35625,76 @@
        "roles": [
         "flute or recorder"
        ]
+      },
+      {
+       "name": "Rupert Hine",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Frank Ricotti",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Peter King",
+       "roles": [
+        "flute or recorder",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Harry Klein",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Tony Coe",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Henry Lowther",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Chris Pyne",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Barry Robinson",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Tom Whittle",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Jill Pryor",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Paul Buckmaster",
+       "roles": [
+        "cello"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Cunning Stunts",
@@ -35776,9 +36289,33 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Henry Lowther",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Mike Davis",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Bob Downes",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Tony Roberts",
+       "roles": [
+        "saxophone or woodwind"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Civil Surface",
@@ -36084,16 +36621,9 @@
        "roles": [
         "keyboards"
        ]
-      },
-      {
-       "name": "Val Stevens",
-       "roles": [
-        "keyboards"
-       ],
-       "touring_or_session": true
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -36629,7 +37159,8 @@
       {
        "name": "Jeremy Baines",
        "roles": [
-        "other"
+        "other",
+        "flute or recorder"
        ]
       },
       {
@@ -36649,9 +37180,27 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Didier Malherbe",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Sam Ellidge",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Cyrille Ayers",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Rotters' Club",
@@ -37379,9 +37928,15 @@
         "saxophone or woodwind",
         "flute or recorder"
        ]
+      },
+      {
+       "name": "John Mitchell (National Health)",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Of Queues and Cures",
@@ -38854,7 +39409,7 @@
       {
        "name": "Christian Tritsch",
        "roles": [
-        "bass"
+        "guitar"
        ]
       },
       {
@@ -38866,13 +39421,15 @@
       {
        "name": "Tim Blake",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "vocals"
        ]
       },
       {
        "name": "Francis Moze",
        "roles": [
-        "bass"
+        "bass",
+        "keyboards"
        ]
       },
       {
@@ -38880,9 +39437,15 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Rachid Houari",
+       "roles": [
+        "percussion"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Angel's Egg",
@@ -39286,9 +39849,35 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Didier Malherbe",
+       "roles": [
+        "other",
+        "saxophone or woodwind",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Yuji Katsui",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Elliet Mackrell",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Stefanie Petrik",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "I See You",
