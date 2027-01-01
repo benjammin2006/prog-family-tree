@@ -630,7 +630,7 @@ Universi|115.3|+Mel Collins/sf +Arturo Vitale/s +Lino Vairetti/v
 >trip
 Now the|122.9|=Pino Sinnone/d, Andrea Ranfagni/v, Nico Di Palo/kv
 >galahad
-Quiet|117.1|+Neil Pepper/b +Karl Groom/gk +Roy Keyworth/g +Christina Booth/v +Sarah Bolter/fs +Louise Curtis/n|v
+Quiet|117.1|+Neil Pepper/b +Karl Groom/gk +Christina Booth/v +Sarah Bolter/fs +Louise Curtis/n|v
 >jadis
 No Fear|116.3|+Martin Orford/kfv
 More Questions|124.3|+Martin Orford/kfv
