@@ -87,3 +87,20 @@ The names both readers found have been checked against the page, so they don't n
 | `corrected` | The entry was changed to match the page | Yes |
 | `conflict` | Sources disagree. Leave the entry alone and explain in `docs/needs-review.md` | No |
 | `not_found` | No page listing the performers turned up | No |
+
+## Which performances count?
+
+Use the standard original album. Include a track labelled “bonus” if it was on that release, as with The King on [Blue Angel](https://www.strawbsweb.co.uk/albtrack/blue/blue.asp) and track 16 on [Indigo](https://musicbrainz.org/release/67db2b26-49a2-4f9e-a46b-afa321891a6e). Exclude regional extras, separate bonus discs and later additions. Keep compilations such as [Prognostic](https://www.strawbsweb.co.uk/albtrack/comps.asp) out of the studio album list.
+
+Count a conductor who led the recorded performance under `x`. Arranging, writing, producing or engineering alone does not qualify. A concert credit applies only to that performance.
+
+## Sources for lineup changes
+
+The dates below give the precision the sources support. Decimal boundaries in the data are approximate.
+
+- **Jeff Beck.** The [Jeff Beck Bulletin](https://yellowdeuce.com/new02.html) names Steve Barney in the house band on 12 September 2002. [Tokyo reports](https://y-staff.co.jp/archive/?p=12853) and the [31 January 2017 personnel list](https://www.beatnikgroove.com/?pid=159154972) place the Loud Hailer lineup in Japan.
+- **Curved Air.** [Music Week, 15 November 1975, page 18](https://www.worldradiohistory.com/UK/Music-Week/1975/Music-Week-1975-11-15.pdf#page=18) names Tony Reeves as the new bassist after Midnight Wire.
+- **Strawbs.** [The band's history](https://strawbsweb.co.uk/hist/hist4.asp) describes Tony Hooper's return in 1983 and departure after the 1993 anniversary shows.
+- **GTR.** [The band's history](https://en.wikipedia.org/wiki/GTR_(band)) dates Matt Clifford's touring role to 1986–87. [Billboard, 2 August 1986, page 25](https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1986/BB-1986-08-02.pdf#page=25) places him at the New York debut.
+- **Camel.** [The band's timeline](https://www.camelproductions.com/CamelTimeline1982_2K_v2.html) places Colin Bass's return after Stationary Traveller in 1984.
+- **Pierre Moerlen's Gong.** [The Gong archive](https://www.planetgong.co.uk/archives/articles/pierre-moerlens-gong.shtml) places the change from Ross Record to Bon Lozaga in autumn 1978 and Benoît Moerlen's departure in May 1979. [The recording credits](https://www.calyx-canterbury.fr/cantdisco/M.html) distinguish the players on the two 1979 albums.

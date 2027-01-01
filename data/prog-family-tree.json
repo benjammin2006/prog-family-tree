@@ -3614,7 +3614,7 @@
        ]
       },
       {
-       "name": "Liza Strike (Atomic Rooster)",
+       "name": "Liza Strike",
        "roles": [
         "vocals"
        ]
@@ -3742,7 +3742,7 @@
        ]
       },
       {
-       "name": "Jon Field (Atomic Rooster)",
+       "name": "Jon Field",
        "roles": [
         "percussion"
        ]
@@ -4412,7 +4412,7 @@
        ]
       },
       {
-       "name": "Anthony Glynne",
+       "name": "Ant Glynne",
        "roles": [
         "guitar"
        ]
@@ -4536,7 +4536,102 @@
     {
      "title": "Aura",
      "year": 2001,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "John Payne",
+       "roles": [
+        "vocals",
+        "bass",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Geoff Downes",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Neil Lockwood",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gary Liederman",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Guthrie Govan",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Michael Sturgis",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Luís Jardim",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Chris Slade",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Tony Levin",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Vinnie Colaiuta",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Steve Howe",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Ian Crichton",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Pat Thrall",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Elliott Randall",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Silent Nation",
@@ -4585,7 +4680,7 @@
        ]
       },
       {
-       "name": "Ant Glynne (Asia)",
+       "name": "Ant Glynne",
        "roles": [
         "guitar"
        ]
@@ -7008,9 +7103,15 @@
        "roles": [
         "violin"
        ]
+      },
+      {
+       "name": "Deepak Khazanchi",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Big Generator",
@@ -7234,7 +7335,7 @@
        ]
       },
       {
-       "name": "Brian Foraker (Yes)",
+       "name": "Brian Foraker",
        "roles": [
         "electronics"
        ]
@@ -9811,6 +9912,12 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "David Thomas",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
      "performers_checked": true
@@ -12138,7 +12245,9 @@
        "name": "Steve Hackett",
        "roles": [
         "guitar",
-        "vocals"
+        "vocals",
+        "bass",
+        "other"
        ]
       },
       {
@@ -12148,21 +12257,21 @@
        ]
       },
       {
-       "name": "John Hackett",
+       "name": "Ian Mosley",
        "roles": [
-        "flute or recorder"
+        "drums"
        ]
       },
       {
-       "name": "Chas Cronk",
+       "name": "Chris Lawrence",
        "roles": [
         "bass"
        ]
       },
       {
-       "name": "Ian Mosley",
+       "name": "Nigel Warren-Green",
        "roles": [
-        "drums"
+        "cello"
        ]
       }
      ],
@@ -13004,13 +13113,8 @@
       {
        "name": "Roger King",
        "roles": [
-        "keyboards"
-       ]
-      },
-      {
-       "name": "Gary O'Toole",
-       "roles": [
-        "drums"
+        "keyboards",
+        "electronics"
        ]
       },
       {
@@ -13022,13 +13126,13 @@
       {
        "name": "Nick Beggs",
        "roles": [
-        "bass"
+        "bass",
+        "other"
        ]
       },
       {
        "name": "Amanda Lehmann",
        "roles": [
-        "guitar",
         "vocals"
        ]
       },
@@ -13043,9 +13147,45 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Dick Driver",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Christine Townsend",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Ferenc Kovács",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "John Hackett",
+       "roles": [
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Jo Lehmann",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lauren King",
+       "roles": [
+        "vocals"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Beyond the Shrouded Horizon",
@@ -14035,6 +14175,42 @@
    "lineups": [
     {
      "start": 1985.1,
+     "end": 1986.0,
+     "members": [
+      {
+       "name": "Steve Howe",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Steve Hackett",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Max Bacon",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Phil Spalding",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Mover",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1986.0,
      "end": 1987.0,
      "members": [
       {
@@ -15322,34 +15498,22 @@
        ]
       },
       {
-       "name": "Paul Thompson",
-       "roles": [
-        "drums"
-       ]
-      },
-      {
        "name": "Simon Ainley",
        "roles": [
         "vocals"
        ]
       },
       {
-       "name": "Dave Skinner",
-       "roles": [
-        "keyboards"
-       ]
-      },
-      {
        "name": "Brian Eno",
        "roles": [
-        "electronics"
+        "electronics",
+        "keyboards"
        ]
       },
       {
        "name": "Eddie Jobson",
        "roles": [
-        "keyboards",
-        "violin"
+        "keyboards"
        ]
       },
       {
@@ -15367,13 +15531,15 @@
       {
        "name": "Kevin Godley",
        "roles": [
-        "vocals"
+        "vocals",
+        "percussion"
        ]
       },
       {
        "name": "Lol Creme",
        "roles": [
-        "vocals"
+        "vocals",
+        "other"
        ]
       },
       {
@@ -15387,9 +15553,54 @@
        "roles": [
         "keyboards"
        ]
+      },
+      {
+       "name": "Ian MacCormick",
+       "roles": [
+        "vocals",
+        "other"
+       ]
+      },
+      {
+       "name": "Billy Livsey",
+       "roles": [
+        "keyboards",
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Alan Lee",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "John White",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Rhett Davies",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Simon Phillips",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Dave Mattacks",
+       "roles": [
+        "drums"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "801 Manchester",
@@ -15565,6 +15776,36 @@
     },
     {
      "start": 1975.0,
+     "end": 1975.85,
+     "members": [
+      {
+       "name": "Sonja Kristina",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Darryl Way",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Mick Jacques",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Stewart Copeland",
+       "roles": [
+        "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1975.85,
      "end": 1976.9,
      "members": [
       {
@@ -15906,7 +16147,7 @@
        ]
       },
       {
-       "name": "Paul Cosh (Curved Air)",
+       "name": "Paul Cosh",
        "roles": [
         "brass"
        ]
@@ -16056,7 +16297,7 @@
        ]
       },
       {
-       "name": "Peter Wood (Curved Air)",
+       "name": "Peter Wood",
        "roles": [
         "keyboards"
        ]
@@ -16087,7 +16328,8 @@
       {
        "name": "Darryl Way",
        "roles": [
-        "violin"
+        "violin",
+        "keyboards"
        ]
       },
       {
@@ -16110,13 +16352,43 @@
        ]
       },
       {
-       "name": "Alex Richman",
+       "name": "Robin Lumley",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alan Skidmore",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Henry Lowther",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Frank Ricotti",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jack Emblow",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Bob Sargeant",
        "roles": [
         "keyboards"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "North Star",
@@ -16701,7 +16973,9 @@
       {
        "name": "Roger Chapman",
        "roles": [
-        "vocals"
+        "vocals",
+        "other",
+        "saxophone or woodwind"
        ]
       },
       {
@@ -16711,26 +16985,37 @@
        ]
       },
       {
-       "name": "Ric Grech",
+       "name": "Jim King",
        "roles": [
-        "bass",
-        "violin"
+        "saxophone or woodwind",
+        "vocals",
+        "other"
        ]
       },
       {
-       "name": "Jim King",
+       "name": "Ric Grech",
        "roles": [
-        "saxophone or woodwind"
+        "bass",
+        "vocals",
+        "violin",
+        "cello"
        ]
       },
       {
        "name": "Rob Townsend",
        "roles": [
-        "drums"
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Dave Mason",
+       "roles": [
+        "keyboards"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Family Entertainment",
@@ -16989,30 +17274,38 @@
       {
        "name": "Charlie Whitney",
        "roles": [
-        "guitar"
-       ]
-      },
-      {
-       "name": "Rob Townsend",
-       "roles": [
-        "drums"
-       ]
-      },
-      {
-       "name": "Jim Cregan",
-       "roles": [
-        "bass",
-        "guitar"
+        "guitar",
+        "other"
        ]
       },
       {
        "name": "Tony Ashton",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jim Cregan",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Rob Townsend",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Peter Hope-Evans",
+       "roles": [
+        "other"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": []
@@ -18182,8 +18475,10 @@
        "name": "Ian Anderson",
        "roles": [
         "vocals",
+        "guitar",
         "flute or recorder",
-        "guitar"
+        "other",
+        "percussion"
        ]
       },
       {
@@ -18199,15 +18494,25 @@
        ]
       },
       {
-       "name": "Barriemore Barlow",
+       "name": "John Glascock",
        "roles": [
-        "drums"
+        "bass",
+        "vocals"
        ]
       },
       {
-       "name": "John Glascock",
+       "name": "Barriemore Barlow",
        "roles": [
-        "bass"
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Dee Palmer",
+       "roles": [
+        "saxophone or woodwind",
+        "keyboards",
+        "other"
        ]
       },
       {
@@ -18223,7 +18528,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Songs from the Wood",
@@ -19325,7 +19630,7 @@
        ]
       },
       {
-       "name": "Claire Deniz (Gentle Giant)",
+       "name": "Claire Deniz",
        "roles": [
         "cello"
        ]
@@ -20611,7 +20916,30 @@
      "links": {
       "apple_music": "https://music.apple.com/album/1607147011",
       "spotify": "https://open.spotify.com/album/6Va0NiYLn0GDkXBn1KbkGl"
-     }
+     },
+     "performers": [
+      {
+       "name": "Peter Hammill",
+       "roles": [
+        "guitar",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Hugh Banton",
+       "roles": [
+        "keyboards",
+        "bass"
+       ]
+      },
+      {
+       "name": "Guy Evans",
+       "roles": [
+        "drums"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Do Not Disturb",
@@ -22256,6 +22584,50 @@
     },
     {
      "start": 1983.6,
+     "end": 1993.8,
+     "members": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Brian Willoughby",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Richard Hudson",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Rod Demick",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Chris Parren",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Tony Hooper",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1993.8,
      "end": 1998.9,
      "members": [
       {
@@ -23100,7 +23472,52 @@
     {
      "title": "Don't Say Goodbye",
      "year": 1987,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Tony Hooper",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Richard Hudson",
+       "roles": [
+        "drums",
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Brian Willoughby",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rod Demick",
+       "roles": [
+        "bass",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Chris Parren",
+       "roles": [
+        "keyboards"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Ringing Down the Years",
@@ -23217,7 +23634,61 @@
     {
      "title": "Baroque & Roll",
      "year": 2001,
-     "type": "studio"
+     "type": "studio",
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Brian Willoughby",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Howard Gott (Strawbs)",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Ruth Gottleib",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Sophie Sirotia",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Sarah Willson",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Andy Waterworth",
+       "roles": [
+        "bass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "Blue Angel",
@@ -23324,6 +23795,24 @@
        "name": "Tommy Lundy",
        "roles": [
         "vocals"
+       ]
+      },
+      {
+       "name": "Maddy Prior",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rick Kemp",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Andy Richards",
+       "roles": [
+        "keyboards"
        ]
       }
      ],
@@ -23536,16 +24025,71 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/327155630"
-     }
-    },
-    {
-     "title": "Prognostic",
-     "year": 2014,
-     "type": "studio",
-     "links": {
-      "apple_music": "https://music.apple.com/album/1605586973",
-      "spotify": "https://open.spotify.com/album/55PhOi4U6d2KPH4ckxPPqW"
-     }
+     },
+     "performers": [
+      {
+       "name": "Dave Cousins",
+       "roles": [
+        "vocals",
+        "guitar",
+        "other"
+       ]
+      },
+      {
+       "name": "Dave Lambert",
+       "roles": [
+        "vocals",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Chas Cronk",
+       "roles": [
+        "bass",
+        "vocals",
+        "guitar",
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Oliver Wakeman",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Rod Coombes",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Ian Cutler",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Vince Martin",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Stephen Mission",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Keith Deary",
+       "roles": [
+        "brass"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "The Ferryman's Curse",
@@ -24220,9 +24764,26 @@
      },
      "performers": [
       {
+       "name": "David Gilmour",
+       "roles": [
+        "guitar",
+        "bass",
+        "drums",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Nick Mason",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
        "name": "Roger Waters",
        "roles": [
         "bass",
+        "guitar",
         "vocals"
        ]
       },
@@ -24234,26 +24795,25 @@
        ]
       },
       {
-       "name": "Nick Mason",
+       "name": "Hafliði Hallgrímsson",
        "roles": [
-        "drums"
+        "cello"
        ]
       },
       {
-       "name": "David Gilmour",
+       "name": "Alan Styles",
        "roles": [
-        "guitar",
         "vocals"
        ]
       },
       {
-       "name": "Ron Geesin",
+       "name": "John Alldis",
        "roles": [
         "other"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Meddle",
@@ -24528,39 +25088,50 @@
       {
        "name": "Roger Waters",
        "roles": [
+        "vocals",
         "bass",
-        "vocals"
-       ]
-      },
-      {
-       "name": "Richard Wright",
-       "roles": [
-        "keyboards",
-        "vocals"
-       ]
-      },
-      {
-       "name": "Nick Mason",
-       "roles": [
-        "drums"
+        "guitar",
+        "keyboards"
        ]
       },
       {
        "name": "David Gilmour",
        "roles": [
         "guitar",
-        "vocals"
+        "vocals",
+        "bass",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Nick Mason",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Richard Wright",
+       "roles": [
+        "keyboards"
        ]
       },
       {
        "name": "Bob Ezrin",
        "roles": [
         "keyboards",
-        "percussion"
+        "vocals"
        ]
       },
       {
-       "name": "Michael Kamen",
+       "name": "James Guthrie",
+       "roles": [
+        "percussion",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Fred Mandel",
        "roles": [
         "keyboards"
        ]
@@ -24572,9 +25143,45 @@
        ]
       },
       {
+       "name": "Lee Ritenour",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Joe (Ron) di Blasi",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
        "name": "Joe Porcaro",
        "roles": [
         "drums"
+       ]
+      },
+      {
+       "name": "Bobbye Hall",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Frank Marocco",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Larry Williams",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Trevor Veitch",
+       "roles": [
+        "other"
        ]
       },
       {
@@ -24585,6 +25192,42 @@
       },
       {
        "name": "Toni Tennille",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Joe Chemay",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jon Joyce",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Stan Farber",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jim Haas",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Harry Waters",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Trudy Young",
        "roles": [
         "vocals"
        ]
@@ -24602,19 +25245,13 @@
        ]
       },
       {
-       "name": "Jim Haas",
+       "name": "Chris Fitzmorris",
        "roles": [
         "vocals"
        ]
-      },
-      {
-       "name": "Frank Marocco",
-       "roles": [
-        "other"
-       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Final Cut",
@@ -24702,16 +25339,18 @@
       {
        "name": "David Gilmour",
        "roles": [
+        "vocals",
         "guitar",
-        "bass",
         "keyboards",
-        "vocals"
+        "bass",
+        "electronics"
        ]
       },
       {
        "name": "Nick Mason",
        "roles": [
-        "drums"
+        "drums",
+        "vocals"
        ]
       },
       {
@@ -24719,13 +25358,14 @@
        "roles": [
         "keyboards",
         "vocals"
-       ],
-       "touring_or_session": true
+       ]
       },
       {
-       "name": "Tony Levin",
+       "name": "Bob Ezrin",
        "roles": [
-        "bass"
+        "keyboards",
+        "percussion",
+        "electronics"
        ]
       },
       {
@@ -24735,9 +25375,28 @@
        ]
       },
       {
-       "name": "Carmine Appice",
+       "name": "Patrick Leonard",
        "roles": [
-        "drums"
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Bill Payne",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Michael Landau",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Tony Levin",
+       "roles": [
+        "bass",
+        "other"
        ]
       },
       {
@@ -24747,9 +25406,27 @@
        ]
       },
       {
-       "name": "Tim Renwick",
+       "name": "Carmine Appice",
        "roles": [
-        "guitar"
+        "drums"
+       ]
+      },
+      {
+       "name": "Steve Forman",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Tom Scott",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "John Helliwell",
+       "roles": [
+        "saxophone or woodwind"
        ]
       },
       {
@@ -24759,19 +25436,31 @@
        ]
       },
       {
-       "name": "Patrick Leonard",
+       "name": "Darlene Koldenhoven",
        "roles": [
-        "keyboards"
+        "vocals"
        ]
       },
       {
-       "name": "Bob Ezrin",
+       "name": "Carmen Twillie",
        "roles": [
-        "keyboards"
+        "vocals"
+       ]
+      },
+      {
+       "name": "Phyllis St. James",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Donny Gerrard",
+       "roles": [
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Division Bell",
@@ -24785,14 +25474,18 @@
       {
        "name": "David Gilmour",
        "roles": [
+        "vocals",
         "guitar",
-        "vocals"
+        "bass",
+        "keyboards",
+        "electronics"
        ]
       },
       {
        "name": "Nick Mason",
        "roles": [
-        "drums"
+        "drums",
+        "percussion"
        ]
       },
       {
@@ -24811,7 +25504,8 @@
       {
        "name": "Jon Carin",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "electronics"
        ]
       },
       {
@@ -24829,13 +25523,14 @@
       {
        "name": "Gary Wallis",
        "roles": [
-        "drums",
-        "percussion"
+        "percussion",
+        "electronics"
        ]
       },
       {
-       "name": "Michael Kamen",
+       "name": "Bob Ezrin",
        "roles": [
+        "percussion",
         "keyboards"
        ]
       },
@@ -24856,9 +25551,27 @@
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Jackie Sheridan",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rebecca Leigh-White",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Stephen Hawking",
+       "roles": [
+        "electronics"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "The Endless River",
@@ -29510,7 +30223,7 @@
     },
     {
      "start": 1983.5,
-     "end": 1984.9,
+     "end": 1984.35,
      "members": [
       {
        "name": "Andrew Latimer",
@@ -29518,12 +30231,6 @@
         "guitar",
         "flute or recorder",
         "vocals"
-       ]
-      },
-      {
-       "name": "Colin Bass",
-       "roles": [
-        "bass"
        ]
       },
       {
@@ -29536,6 +30243,38 @@
        "name": "Paul Burgess",
        "roles": [
         "drums"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1984.35,
+     "end": 1984.9,
+     "members": [
+      {
+       "name": "Andrew Latimer",
+       "roles": [
+        "guitar",
+        "flute or recorder",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Ton Scherpenzeel",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Paul Burgess",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Colin Bass",
+       "roles": [
+        "bass"
        ]
       }
      ]
@@ -29801,33 +30540,26 @@
        ]
       },
       {
-       "name": "Andy Ward",
+       "name": "Peter Bardens",
        "roles": [
-        "drums"
+        "keyboards"
        ]
       },
       {
        "name": "Doug Ferguson",
        "roles": [
-        "bass",
-        "vocals"
+        "bass"
        ]
       },
       {
-       "name": "Peter Bardens",
+       "name": "Andy Ward",
        "roles": [
-        "keyboards",
-        "vocals"
-       ]
-      },
-      {
-       "name": "David Bedford",
-       "roles": [
-        "other"
+        "drums",
+        "percussion"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Moonmadness",
@@ -36755,8 +37487,7 @@
        "name": "Robert Wyatt",
        "roles": [
         "drums",
-        "vocals",
-        "keyboards"
+        "vocals"
        ]
       },
       {
@@ -36780,11 +37511,17 @@
       {
        "name": "Brian Eno",
        "roles": [
-        "electronics"
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Ruby Crystal",
+       "roles": [
+        "vocals"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     }
    ],
    "tours": [
@@ -39459,8 +40196,8 @@
       {
        "name": "Daevid Allen",
        "roles": [
-        "guitar",
-        "vocals"
+        "vocals",
+        "guitar"
        ]
       },
       {
@@ -39473,7 +40210,8 @@
        "name": "Didier Malherbe",
        "roles": [
         "saxophone or woodwind",
-        "flute or recorder"
+        "flute or recorder",
+        "vocals"
        ]
       },
       {
@@ -39485,7 +40223,8 @@
       {
        "name": "Tim Blake",
        "roles": [
-        "keyboards"
+        "keyboards",
+        "vocals"
        ]
       },
       {
@@ -39502,13 +40241,13 @@
        ]
       },
       {
-       "name": "Miquette Giraudy",
+       "name": "Mireille Bauer",
        "roles": [
-        "vocals"
+        "percussion"
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "You",
@@ -39936,7 +40675,7 @@
    "lineups": [
     {
      "start": 1978.6,
-     "end": 1981.9,
+     "end": 1978.8,
      "members": [
       {
        "name": "Pierre Moerlen",
@@ -39959,6 +40698,74 @@
       },
       {
        "name": "Benoît Moerlen",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "François Causse",
+       "roles": [
+        "percussion"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1978.8,
+     "end": 1979.35,
+     "members": [
+      {
+       "name": "Pierre Moerlen",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Hansford Rowe",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Benoît Moerlen",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "François Causse",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Bon Lozaga",
+       "roles": [
+        "guitar"
+       ]
+      }
+     ]
+    },
+    {
+     "start": 1979.35,
+     "end": 1981.9,
+     "members": [
+      {
+       "name": "Pierre Moerlen",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Hansford Rowe",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "François Causse",
        "roles": [
         "percussion"
        ]
@@ -40011,19 +40818,23 @@
        "name": "Pierre Moerlen",
        "roles": [
         "drums",
-        "percussion"
+        "percussion",
+        "keyboards",
+        "vocals"
        ]
       },
       {
        "name": "Hansford Rowe",
        "roles": [
-        "bass"
+        "bass",
+        "vocals"
        ]
       },
       {
        "name": "Ross Record",
        "roles": [
-        "guitar"
+        "guitar",
+        "vocals"
        ]
       },
       {
@@ -40033,15 +40844,18 @@
        ]
       },
       {
-       "name": "Bon Lozaga",
+       "name": "François Causse",
        "roles": [
-        "guitar"
+        "percussion"
        ]
       },
       {
        "name": "Mike Oldfield",
        "roles": [
-        "guitar"
+        "guitar",
+        "keyboards",
+        "bass",
+        "percussion"
        ]
       },
       {
@@ -40067,9 +40881,15 @@
        "roles": [
         "violin"
        ]
+      },
+      {
+       "name": "Terry Oldfield",
+       "roles": [
+        "flute or recorder"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Time Is the Key",
@@ -40084,25 +40904,16 @@
        "name": "Pierre Moerlen",
        "roles": [
         "drums",
-        "percussion"
+        "percussion",
+        "keyboards"
        ]
       },
       {
        "name": "Hansford Rowe",
        "roles": [
-        "bass"
-       ]
-      },
-      {
-       "name": "Ross Record",
-       "roles": [
-        "guitar"
-       ]
-      },
-      {
-       "name": "Benoît Moerlen",
-       "roles": [
-        "percussion"
+        "bass",
+        "guitar",
+        "keyboards"
        ]
       },
       {
@@ -40128,9 +40939,21 @@
        "roles": [
         "guitar"
        ]
+      },
+      {
+       "name": "Darryl Way",
+       "roles": [
+        "violin"
+       ]
+      },
+      {
+       "name": "Joe Kirby",
+       "roles": [
+        "bass"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Pierre Moerlen's Gong Live",
@@ -89556,6 +90379,12 @@
        "roles": [
         "bass"
        ]
+      },
+      {
+       "name": "Steve Barney",
+       "roles": [
+        "drums"
+       ]
       }
      ]
     },
@@ -89809,6 +90638,49 @@
     {
      "start": 2016.5,
      "end": 2016.75,
+     "members": [
+      {
+       "name": "Jeff Beck",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Carmen Vandenberg",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Rosie Bones",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rhonda Smith",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Jonathan Joseph",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Jimmy Hall",
+       "roles": [
+        "vocals"
+       ],
+       "touring_or_session": true
+      }
+     ]
+    },
+    {
+     "start": 2017.08,
+     "end": 2017.09,
      "members": [
       {
        "name": "Jeff Beck",

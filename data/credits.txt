@@ -43,16 +43,16 @@ The Crazy|68.2|+John Marshall/d|v
 Atomic Roo|69.9||v
 Death|70.8||v
 In Hearing|71.35||v
-Made|72.3|+Bill Smith/b +Doris Troy/v +Liza Strike (Atomic Rooster)/v|v
+Made|72.3|+Bill Smith/b +Doris Troy/v +Liza Strike/v|v
 Nice|73.3||v
 Atomic Rooster|80.5|=Vincent Crane/k, John Du Cann/gbv, Preston Heyman/dp|v
-Headline News|83.0|=Vincent Crane/vkbp, Paul Hammond/dp, David Gilmour/g, John Mizarolli/g, Bernie Tormé/g, Tareena Craze/v, Jean Crane/v, Jon Field (Atomic Rooster)/p|v
+Headline News|83.0|=Vincent Crane/vkbp, Paul Hammond/dp, David Gilmour/g, John Mizarolli/g, Bernie Tormé/g, Tareena Craze/v, Jean Crane/v, Jon Field/p|v
 Circle the Sun|125.3|+Phil Wilson/p|v
 >asia
 Asia|81.7||v
 Alpha|83.2||v
 Astra|85.3||v
-Aqua|91.7|-Michael Sturgis -Keith More +Carl Palmer/d +Simon Phillips/d +Anthony Glynne/g +Nigel Glockler/d|v
+Aqua|91.7|-Michael Sturgis -Keith More +Carl Palmer/d +Simon Phillips/d +Ant Glynne/g +Nigel Glockler/d|v
 Phoenix|107.9|+Hugh McDowell/c|v
 Omega|110.1||v
 XXX|112.2||v
@@ -60,7 +60,8 @@ Gravitas|113.9|+Katinka Kleijn/c|v
 Aria|94.0|=John Payne/vbg, Geoff Downes/k, Al Pitrelli/g, Michael Sturgis/d|v
 Arena|95.5|=John Payne/vbg, Geoff Downes/k, Michael Sturgis/d, Aziz Ibrahim/g, Elliott Randall/g, Hotei Tomoyasu/g, Luís Jardim/p|v
 Rare|99.0|=Geoff Downes/k, John Payne/gb|v
-Silent Nation|104.3|+Kim Nielsen Parsons/b +Billy Sherwood/gb +Ant Glynne (Asia)/g +Jay Schellen/d|v
+Aura|100.5|=John Payne/vbg, Geoff Downes/k, Neil Lockwood/v, Gary Liederman/b, Guthrie Govan/g, Michael Sturgis/d, Luís Jardim/p, Chris Slade/d, Tony Levin/b, Vinnie Colaiuta/d, Steve Howe/g, Ian Crichton/g, Simon Phillips/d, Pat Thrall/g, Elliott Randall/g|v
+Silent Nation|104.3|+Kim Nielsen Parsons/b +Billy Sherwood/gb +Ant Glynne/g +Jay Schellen/d|v
 Indigo|126.0|+Steve Howe/g +Mike Portnoy/d|v
 >uk
 U.K.|78.0||v
@@ -80,9 +81,9 @@ Relayer|74.8||v
 Going|77.0||v
 Tormato|78.4||v
 Drama|80.4||v
-90125|83.35|+Trevor Horn/v +Graham Preskett/n
+90125|83.35|+Trevor Horn/v +Graham Preskett/n +Deepak Khazanchi/x|v
 Big|87.0|+Lee Thornburg/t +Nick Lane/t +Greg Smith/t +Jimmy Zavala/tx|v
-Union|91.1|+Tony Levin/b +Jonathan Elias/kv +Jimmy Haun/gb +Billy Sherwood/bkgev +Allan Schwartzberg/p +Gary Barlough/k +Jerry Bennett/kp +Jim Crichton/k +Pauline Cheng/v +Gary Falcone/v +Deborah Anderson/v +Ian Lloyd/v +Tommy Funderburk/v +Sherman Foote/k +Brian Foraker (Yes)/e +Chris Fosdick/k +Rory Kaplan/e +Alex Lasarenko/k +Steve Porcaro/ke +Michael Sherwood/v +Danny Vaughn/v|v
+Union|91.1|+Tony Levin/b +Jonathan Elias/kv +Jimmy Haun/gb +Billy Sherwood/bkgev +Allan Schwartzberg/p +Gary Barlough/k +Jerry Bennett/kp +Jim Crichton/k +Pauline Cheng/v +Gary Falcone/v +Deborah Anderson/v +Ian Lloyd/v +Tommy Funderburk/v +Sherman Foote/k +Brian Foraker/e +Chris Fosdick/k +Rory Kaplan/e +Alex Lasarenko/k +Steve Porcaro/ke +Michael Sherwood/v +Danny Vaughn/v|v
 Talk|93.8|-Billy Sherwood|v
 Keys to Ascension|96.3||v
 Keys to Ascension 2|96.9||v
@@ -112,7 +113,7 @@ The Friends|81.3|+Dick Morrissey/sf +David Coker/v +Sally Grace/v +Dennis Clarke
 Private Collection|83.0|+Dick Morrissey/s|v
 Page|91.0|+Rory Kaplan (Jon and Vangelis)/ke|v
 >genesis
-From|68.7|+Chris Stewart/d|v
+From|68.7|+Chris Stewart/d +David Thomas/v|v
 Trespass|70.5||v
 Nursery|71.6||v
 Foxtrot|72.7||v
@@ -142,8 +143,8 @@ Please|78.0|=Steve Hackett/gvk, John Hackett/fk, John Acock/k, Chester Thompson/
 Spectral|79.1||v
 Defector|80.2||v
 Cured|81.2|=Steve Hackett/gvb, Nick Magnus/k, John Hackett/fk, Bimbo Acock/s|v
-Highly|82.7
-Out of|109.3|+Chris Squire/b +Anthony Phillips/g
+Highly|82.7|=Steve Hackett/gvbx, Nick Magnus/k, Ian Mosley/d, Chris Lawrence/b, Nigel Warren-Green/c
+Out of|109.3|=Steve Hackett/gv, Roger King/ke, Rob Townsend (sax)/s, Nick Beggs/bx, Amanda Lehmann/v, Chris Squire/b, Anthony Phillips/g, Dick Driver/b, Christine Townsend/n, Ferenc Kovács/n, John Hackett/f, Jo Lehmann/v, Lauren King/v|v
 Beyond|111.4|+Chris Squire/b +Simon Phillips/d +John Hackett/fv +Dick Driver/b +Richard Stewart/c +Christine Townsend/n|v
 Till We Have Faces|83.9|=Steve Hackett/gkpv, Nick Magnus/kpe, Rui Mota/d, Sérgio Lima/d, Ian Mosley/dp, Waldemar Falcão/fp, Fernando Moura/k, Ronaldo Diamante/b, Clive Stevens/s, Kim Poor/v, Sidinho Moreira/p, Junior Homrich/p, Jaburu/p, Peninha/p, Zizinho/p, Baca/p|v
 Momentum|87.9|=Steve Hackett/gk, John Hackett/f|v
@@ -164,7 +165,7 @@ Bay of Kings|82.8|=Steve Hackett/gk, Nick Magnus/k, John Hackett/fk|v
 Guitar Noir|93.1|+Aron Friedman/ke +Billy Budis/v|v
 Feedback 86|99.5|=Steve Hackett/gvx, Brian May/gv, Pete Trewavas/b, Nick Magnus/kd, Ian Mosley/d, Bonnie Tyler/v, Chris Thompson/v, Terry Pack/b|v
 >gtr
-GTR|85.8|-Matt Clifford|v
+GTR|85.8||v
 >roxy
 Roxy|72.2||v
 For Your|73.1|-Rik Kenton|v
@@ -176,13 +177,13 @@ Flesh|80.1|+Paul Carrack/k +Allan Schwartzberg/dp +Simon Phillips/p +Gary Tibbs/
 Avalon|82.0|+Yanick Étienne/v +Fonzi Thornton/v +Jimmy Maelen/p +Neil Jason/b +Rick Marotta/d +Paul Carrack/k +Kermit Moore/c|v
 >e801
 801|76.7||v
-Listen|77.4|=Phil Manzanera/gk, Bill MacCormick/bv, Paul Thompson/d, Simon Ainley/v, Dave Skinner/k, Brian Eno/e, Eddie Jobson/kn, Mel Collins/s, Francis Monkman/k, Kevin Godley/v, Lol Creme/v, Tim Finn/v, Eddie Rayner/k
+Listen|77.4|=Phil Manzanera/gk, Bill MacCormick/bv, Simon Ainley/v, Brian Eno/ek, Eddie Jobson/k, Mel Collins/s, Francis Monkman/k, Kevin Godley/vp, Lol Creme/vx, Tim Finn/v, Eddie Rayner/k, Ian MacCormick/vx, Billy Livsey/ks, Alan Lee/v, John White/t, Rhett Davies/k, Simon Phillips/dp, Dave Mattacks/d|v
 >curvedair
 Second|71.3||v
-Phantas|72.2|+Annie Stewart/f +Crispian Steele-Perkins/t +Paul Cosh (Curved Air)/t +James Watson/t +George Parnaby/t +Chris Pyne/t +Alan Gout/t +David Purser/t +Steve Saunders/t +Frank Ricotti/p +Mal Linwood-Ross/p +Colin Caldwell/p +Jean Akers/p|v
+Phantas|72.2|+Annie Stewart/f +Crispian Steele-Perkins/t +Paul Cosh/t +James Watson/t +George Parnaby/t +Chris Pyne/t +Alan Gout/t +David Purser/t +Steve Saunders/t +Frank Ricotti/p +Mal Linwood-Ross/p +Colin Caldwell/p +Jean Akers/p|v
 Air Cut|73.2||v
-Midnight|75.5|-Tony Reeves +John G. Perry/b +Peter Wood (Curved Air)/k +Derek Damain/v|v
-Airborne|76.4|+Alex Richman/k
+Midnight|75.5|+John G. Perry/b +Peter Wood/k +Derek Damain/v|v
+Airborne|76.4|=Sonja Kristina/v, Darryl Way/nk, Mick Jacques/g, Stewart Copeland/d, Tony Reeves/bk, Robin Lumley/k, Alan Skidmore/s, Henry Lowther/t, Frank Ricotti/p, Jack Emblow/x, Bob Sargeant/k|v
 Air Conditioning|70.55|-Ian Eyre +Rob Martin/b|v
 North Star|114.1||v
 >wolf
@@ -190,13 +191,13 @@ Canis|73.2|+Ian McDonald/kp|v
 Saturation|73.7||v
 Night|74.3||v
 >family
-Music|68.2
+Music|68.2|=Roger Chapman/vxs, Charlie Whitney/g, Jim King/svx, Ric Grech/bvnc, Rob Townsend/dp, Dave Mason/k|v
 Family|68.9|+Nicky Hopkins/k|v
 A Song|69.95
 Anyway|70.7||v
 Fearless|71.6||v
 Bandstand|72.3|+Linda Lewis/v|v
-It's|73.2
+It's|73.5|=Roger Chapman/v, Charlie Whitney/gx, Tony Ashton/kv, Jim Cregan/b, Rob Townsend/dp, Peter Hope-Evans/x|v
 >tull
 This|68.6|+Dee Palmer/t|v
 Stand|69.3|+Andy Johns/b|v
@@ -206,7 +207,7 @@ Thick|71.97||v
 A Passion|73.2||v
 War|74.2||v
 Minstrel|75.4|+Rita Eddowes/n +Elizabeth Edwards/n +Patrick Halling/n +Bridget Procter/n +Katharine Thulborn/c|v
-Too Old|75.97|+Maddy Prior/v +Angela Allen/v
+Too Old|75.97|=Ian Anderson/vgfxp, Martin Barre/g, John Evan/k, John Glascock/bv, Barriemore Barlow/dp, Dee Palmer/skx, Maddy Prior/v, Angela Allen/v|v
 Songs|76.9||v
 Heavy|77.95|+Darryl Way/n|v
 Stormwatch|79.4|+Francis Wilson/v|v
@@ -223,7 +224,7 @@ The Zealot Gene|121.4|+Florian Opahle/g|v
 Catfish|91.1|-Maartin Allcock +Andrew Giddings/k +Foss Patterson/k +John Bundrick/k +Matt Pegg/b +Scott Hunter/dp|v
 J-Tull|99.3|+Najma Akhtar/v|v
 >giant
-Gentle|70.6|+Paul Cosh/t +Claire Deniz (Gentle Giant)/c|v
+Gentle|70.6|+Paul Cosh/t +Claire Deniz/c|v
 Acquiring|71.2|+Paul Cosh/tk +Tony Visconti/fp +Chris Thomas/e|v
 Three|71.9|+Calvin Shulman/v|v
 Octopus|72.6||v
@@ -246,6 +247,7 @@ The Quiet|77.4|+David Jackson/s|v
 Present|105.2||v
 Trisector|107.54||v
 A Grounding in Numbers|110.29||v
+ALT|111.9|=Peter Hammill/gk, Hugh Banton/kb, Guy Evans/d|v
 Do Not Disturb|116.0||v
 >renaissance
 Renaissance|69.7||v
@@ -281,24 +283,27 @@ Burning for You|77.2||v
 The Ferryman's Curse|117.5||v
 Settlement|120.5|+John Ford/vg +Cathryn Craig/v +Schalk Joubert/b|v
 The Magic of It All|122.72|=Dave Cousins/vg, Blue Weaver/k, John Ford/v, Mauritz Lotz/g, Schalk Joubert/b, Kevin Gibson/dp, Byron Abrahams/s, Jonno Sweetman/d, Marzia Barry/v, Simangele Mashazi/v, Luna Paige/v, Cathryn Craig/v, Nicola Tee/v|v
-Ringing Down the Years|90.3|+Tony Hooper/vg +Cathy Lesurf/v|v
+Don't Say Goodbye|87.5|=Dave Cousins/vgx, Tony Hooper/vg, Richard Hudson/dvg, Brian Willoughby/g, Rod Demick/bv, Chris Parren/k|v
+Ringing Down the Years|90.3|+Cathy Lesurf/v|v
 Déjà Fou|104.37|-Tony Fernandez -Oliver Wakeman +Chris While/v +Julie Matthews/v +Adam Wakeman/k +Robert Kirby/t +Michael Humphrey/n +Paul Robson/n +Jonathan Welch/n +Rebecca Gilliver/c +Nick Worters/b|v
+Dancing to the Devil's Beat|109.35|=Dave Cousins/vgx, Dave Lambert/vg, Chas Cronk/bvgke, Oliver Wakeman/k, Rod Coombes/d, Ian Cutler/n, Vince Martin/x, Stephen Mission/t, Keith Deary/t|v
 The Broken Hearted Bride|108.4|-Tony Fernandez -Oliver Wakeman +Ian Cutler/n +Steve Grant/v +Vince Martyn/v +Gordon May/v +Chris Tophill/v +Howard Werth/v +Sophie Morish/v +Charlotte Tophill/v +Elizabeth Tophill/v +Frances Tophill/v|v
-Blue Angel|102.8|=Dave Cousins/vgk, Brian Willoughby/g, Dave Lambert/gv, Blue Weaver/ke, Rod Demick/bvx, Chas Cronk/bve, Richard Hudson/dv, Rod Coombes/d, Tony Fernandez/d, Mary Hopkin/v, Cathryn Craig/v, Terry Cassidy/v, Jana Heller/v, Roy Hill/v, Tommy Lundy/v|v
+Baroque & Roll|101.5|=Dave Cousins/vgx, Dave Lambert/vg, Brian Willoughby/g, Howard Gott (Strawbs)/n, Ruth Gottleib/n, Sophie Sirotia/n, Sarah Willson/c, Andy Waterworth/b|v
+Blue Angel|102.8|=Dave Cousins/vgk, Brian Willoughby/g, Dave Lambert/gv, Blue Weaver/ke, Rod Demick/bvx, Chas Cronk/bve, Richard Hudson/dv, Rod Coombes/d, Tony Fernandez/d, Mary Hopkin/v, Cathryn Craig/v, Terry Cassidy/v, Jana Heller/v, Roy Hill/v, Tommy Lundy/v, Maddy Prior/v, Rick Kemp/v, Andy Richards/k|v
 Nomadness|75.5|=Dave Cousins/vgx, Dave Lambert/vg, Chas Cronk/bv, Rod Coombes/dvg, John Mealing/k, Tony Carr/p, Jack Emblow/x, Tommy Eyre/k, John Lumley-Saville/k, Rick Wakeman/k, Tom Allom/x|v
 Heartbreak Hill|94.5|=Dave Cousins/vg, Chas Cronk/bv, Tony Fernandez/dp, Andy Richards/k, Dave Lambert/g, Jo Partridge/gxv, Miller Anderson/gv|v
 >floyd
 The Piper|67.4||v
 A Saucer|68.1|+Norman Smith/dv|v
-Atom|70.5|+Ron Geesin/x
+Atom|70.5|=David Gilmour/gbdv, Nick Mason/dp, Roger Waters/bgv, Richard Wright/kv, Hafliði Hallgrímsson/c, Alan Styles/v, John Alldis/x|v
 Meddle|71.5||v
 The Dark|72.9|+Dick Parry/s +Clare Torry/v +Doris Troy/v +Lesley Duncan/v +Liza Strike/v +Barry St. John/v|v
 Wish|75.4|+Dick Parry/s +Roy Harper/v +Venetta Fields/v +Carlena Williams/v +Stéphane Grappelli/n|v
 Animals|76.7||v
-The Wall|79.6|+Bob Ezrin/kp +Michael Kamen/k +Jeff Porcaro/d +Joe Porcaro/d +Bruce Johnston/v +Toni Tennille/v +Vicki Brown/v +Clare Torry/v +Jim Haas/v +Frank Marocco/x
+The Wall|79.6|=Roger Waters/vbgk, David Gilmour/gvbk, Nick Mason/dp, Richard Wright/k, Bob Ezrin/kv, James Guthrie/pk, Fred Mandel/k, Jeff Porcaro/d, Lee Ritenour/g, Joe (Ron) di Blasi/g, Joe Porcaro/d, Bobbye Hall/p, Frank Marocco/x, Larry Williams/s, Trevor Veitch/x, Bruce Johnston/v, Toni Tennille/v, Joe Chemay/v, Jon Joyce/v, Stan Farber/v, Jim Haas/v, Harry Waters/v, Trudy Young/v, Vicki Brown/v, Clare Torry/v, Chris Fitzmorris/v|v
 The Final|82.9|+Michael Kamen/k +Andy Bown/k +Ray Cooper/p +Andy Newmark/d +Raphael Ravenscroft/s +Doreen Chanter/v +Irene Chanter/v|v
-A Moment|87.1|+Tony Levin/b +Jon Carin/k +Carmine Appice/d +Jim Keltner/d +Tim Renwick/g +Scott Page/s +Patrick Leonard/k +Bob Ezrin/k
-The Division|93.9|+Guy Pratt/b +Jon Carin/k +Dick Parry/s +Tim Renwick/g +Gary Wallis/dp +Michael Kamen/k +Durga McBroom/v +Sam Brown/v +Carol Kenyon/v
+A Moment|87.1|=David Gilmour/vgkbe, Nick Mason/dv, Richard Wright/kv, Bob Ezrin/kpe, Jon Carin/k, Patrick Leonard/k, Bill Payne/k, Michael Landau/g, Tony Levin/bx, Jim Keltner/d, Carmine Appice/d, Steve Forman/p, Tom Scott/s, John Helliwell/s, Scott Page/s, Darlene Koldenhoven/v, Carmen Twillie/v, Phyllis St. James/v, Donny Gerrard/v|v
+The Division|93.9|=David Gilmour/vgbke, Nick Mason/dp, Richard Wright/kv, Guy Pratt/b, Jon Carin/ke, Dick Parry/s, Tim Renwick/g, Gary Wallis/pe, Bob Ezrin/pk, Durga McBroom/v, Sam Brown/v, Carol Kenyon/v, Jackie Sheridan/v, Rebecca Leigh-White/v, Stephen Hawking/e|v
 Ummagumma|69.12|+Lindy Mason/f|v
 Obscured by Clouds|72.21||v
 The Endless River|114.3|+Richard Wright/k +Guy Pratt/b +Bob Ezrin/bk +Andy Jackson/be +Jon Carin/k +Damon Iddins/k +Anthony Moore/k +Gilad Atzmon/s +Durga McBroom/v +Louise Marshall/v +Sarah Brown/v +Stephen Hawking/e +Chantal Leverton/n +Victoria Lyon/n +Helen Nash/c +Honor Watson/n +Youth/k +Eddie Bander/k +Michael Rendall/k|v
@@ -360,14 +365,14 @@ Gradually|79.95|+Georgie Born/c +Barbara Gaskin/v +Amanda Parsons/v|v
 >camel
 Camel|72.6||v
 Mirage|73.9||v
-The Snow|75.2|+David Bedford/x
+The Snow|75.2|=Andrew Latimer/gfv, Peter Bardens/k, Doug Ferguson/b, Andy Ward/dp|v
 Moon|76.1||v
 Rain|77.3|+Brian Eno/k +Martin Drover/t +Malcolm Griffiths/t +Fiona Hibbert/x|v
 Breath|78.5|+Dave Sinclair/k +Jan Schelhaas/k|v
 I Can|79.6|+Jan Schelhaas/k +Phil Collins/p +Rupert Hine/v|v
 Nude|80.95|+Duncan Mackay/k +Jan Schelhaas/k +Chris Green/c +Gasper Lawal/p +Herbie Flowers/t -Kit Watkins|v
 The Single|82.2|-Kit Watkins -Andy Dalby -Stuart Tosh +Anthony Phillips/gk +Peter Bardens/k +Duncan Mackay/k +Simon Phillips/d +Dave Mattacks/d +Graham Jarvis/d +Haydn Bendall/k +Francis Monkman/k +Tristan Fry/p +Jack Emblow/x|v
-Stationary|84.1|-Colin Bass +Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/bv|v
+Stationary|84.1|+Haydn Bendall/k +Chris Rainbow/v +Mel Collins/s +David Paton/bv|v
 A Nod|102.0|+Terry Carleton/dpv +JR Johnston/v|v
 Rajaz|99.5|+Barry Phillips/c|v
 Dust and Dreams|91.0|=Andrew Latimer/gfkv, Colin Bass/b, Ton Scherpenzeel/k, Paul Burgess/d, Don Harriss/k, Christopher Bock/d, Kim Venaas/xp, David Paton/v, Mae McKenna/v, John Burton/t, James SK Wān/f, Neil Panton/s|v
@@ -480,7 +485,7 @@ The Civil|74.7|+Lindsay Cooper/s +Tim Hodgkinson/s +Jeremy Baines/x +Amanda Pars
 Space|72.2|-Val Stevens|v
 >matchingmole
 Matching Mole|71.97|+Dave MacRae/k|v
-Matching Mole's|72.6|+Brian Eno/e
+Matching Mole's|72.6|=Robert Wyatt/dv, Phil Miller/g, Bill MacCormick/b, Dave MacRae/k, Brian Eno/k, Ruby Crystal/v|v
 >quietsun
 Main|75.05|+Brian Eno/kex +Ian MacCormick/v|v
 >hatfield
@@ -495,15 +500,15 @@ D.S.|81.85|+Elton Dean/s +Ted Emmett/t +Barbara Gaskin/v +Jimmy Hastings/sf +Ama
 >gong
 Camem|71.5|+Eddy Louiss/k +Konstantin Simonovitch/k|v
 Flying|72.95|=Daevid Allen/gv, Gilli Smyth/v, Didier Malherbe/sf, Christian Tritsch/g, Laurie Allan/d, Tim Blake/kv, Francis Moze/bk, Steve Hillage/g, Rachid Houari/p|v
-Angel|73.6
+Angel|73.6|=Daevid Allen/vg, Gilli Smyth/v, Didier Malherbe/sfv, Steve Hillage/g, Tim Blake/kv, Mike Howlett/b, Pierre Moerlen/dp, Mireille Bauer/p|v
 You|74.5|+Benoît Moerlen/p +Mireille Bauer/p|v
 Shamal|75.95|+Miquette Giraudy/v +Sandy Colley/v|v
 Gazeuse|76.7||v
 Expresso|77.9|+Mick Taylor/g +Bon Lozaga/g +Darryl Way/n +François Causse/p|v
 2032|109.3|+Didier Malherbe/xsf +Yuji Katsui/n +Elliet Mackrell/n +Stefanie Petrik/v|v
 >moerlen
-Downwind|78.8|+Mike Oldfield/g +Steve Winwood/k +Mick Taylor/g +Didier Malherbe/s +Didier Lockwood/n
-Time|79.5|+Allan Holdsworth/g +Peter Lemer/k +Nico Ramsden/g
+Downwind|78.7|=Pierre Moerlen/dpkv, Hansford Rowe/bv, Ross Record/gv, Benoît Moerlen/p, François Causse/p, Mike Oldfield/gkbp, Steve Winwood/k, Mick Taylor/g, Didier Malherbe/s, Didier Lockwood/n, Terry Oldfield/f|v
+Time|79.6|=Pierre Moerlen/dpk, Hansford Rowe/bgk, Bon Lozaga/g, Allan Holdsworth/g, Peter Lemer/k, Nico Ramsden/g, Darryl Way/n, Joe Kirby/b|v
 >nucleus
 Elastic|70.0||v
 We'll|70.7
