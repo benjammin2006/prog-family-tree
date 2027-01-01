@@ -16,9 +16,9 @@ The data was drafted with AI (Claude), then checked with AI against published so
 | What | Checked against a published source | Total |
 |---|---|---|
 | Band lineups | 92 | 179 |
-| Performer credits | 713 albums | 716 albums that have credits |
+| Performer credits | 794 albums | 803 albums that have credits |
 
-Another 946 albums are listed without performer credits.
+Another 859 albums are listed without performer credits.
 <!-- /counts -->
 
 Each band and album page shows its own status. Dates are to the nearest few months.

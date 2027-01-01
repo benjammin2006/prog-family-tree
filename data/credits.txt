@@ -5,7 +5,7 @@ The Cheerful|67.9|+Ted Barker/t +Cliff Hardy/t +Raymond Cohen/n +Gerry Fields/n 
 In the Court|69.6||v
 In the Wake|70.2|+Gordon Haskell/v +Keith Tippett/k|v
 Lizard|70.7|+Robin Miller/s +Mark Charig/t +Nick Evans/t +Keith Tippett/k +Jon Anderson/v|v
-Islands|71.6|+Keith Tippett/k +Robin Miller/s +Mark Charig/t +Paulina Lucas/v +Harry Miller/b +Wilf Gibson/n|v
+Islands|71.6|+Keith Tippett/k +Robin Miller/s +Mark Charig/t +Paulina Lucas/v +Harry Miller/b +Wilfred Gibson/n|v
 Larks|73.05||v
 Starless|74.05||v
 Red|74.52|+David Cross/n +Mel Collins/s +Ian McDonald/s +Robin Miller/s +Mark Charig/t|v
@@ -407,6 +407,9 @@ Every Good Boy Deserves Favour|71.04||v
 The Present|82.58||v
 The Other|86.0||v
 December|102.75|+Danilo Madonia/ke +Norda Mullen/f -Ray Thomas|v
+Sur la Mer|88.0|=Justin Hayward/vgke, John Lodge/vbke, Graeme Edge/dp, Patrick Moraz/k|v
+Keys of the Kingdom|91.1|=Justin Hayward/vg, John Lodge/vb, Ray Thomas/vf, Graeme Edge/dp, Patrick Moraz/k, Bias Boshell/ke, Paul Bliss/ke, Andy Duncan/d, Nigel Hitchcock/s, Jamie Talbot/s, Pete Beachill/t, Guy Barker/t|v
+Strange Times|98.7|=Justin Hayward/vg, John Lodge/vbg, Ray Thomas/vfp, Graeme Edge/dpv, Danilo Madonia/k|v
 >supertramp
 Supertramp|70.45|=Rick Davies/kvx, Roger Hodgson/bvgcf, Richard Palmer-James/gvxw, Robert Millar/dp|v
 Indelibly|71.3||v
@@ -416,6 +419,9 @@ Even|76.95||v
 Breakfast|78.7|+Slyde Hyde/t +Gary Mielke/e|v
 ...Famous|82.2|+Claire Diament/v +Ann Wilson/v +Nancy Wilson/v|v
 Brother Where You Bound|85.0|=Rick Davies/kv, John Helliwell/sp, Dougie Thomson/b, Bob Siebenberg/d, David Gilmour/g, Scott Gorham/g, Marty Walsh/g, Doug Wintz/t, Cha Cha/v, Brian Banks/e, Anthony Marinelli/e, Gary Chang/e, Scott Page/f|v
+Free as a Bird|87.0|=Rick Davies/kvp, John Helliwell/st, Dougie Thomson/b, Bob Siebenberg/dp, Mark Hart/kgv, Marty Walsh/gv, Lee Thornburg/t, Nick Lane/t, Scott Page/t, Lon Price/t, David Woodford/t, Steve Reid/p, Linda Foot/v, Lise Miller/v, Evan Rogers/v, Karyn White/v|v
+Some Things Never Change|96.7|=Rick Davies/kv, Mark Hart/gkv, John Helliwell/s, Cliff Hugo/b, Bob Siebenberg/d, Lee Thornburg/tv, Carl Verheyen/g, Tom Walsh/pd, Bob Danziger/x, Karen Lawrence/v, Kim Nail/v, Fred Mandel/g|v
+Slow Motion|102.0|=Rick Davies/kvx, John Helliwell/s, Lee Thornburg/tv, Carl Verheyen/g, Mark Hart/kvg, Cliff Hugo/b, Bob Siebenberg/d, Jesse Siebenberg/pv|v
 >oldfield
 Tubular Bells|73.2|+Vivian Stanshall/v +Steve Broughton/d +Jon Field/f +Lindsay L. Cooper/b +Mundy Ellis/v +Sally Oldfield/v|v
 Hergest|74.3|+June Whiting/s +Lindsay Cooper/s +Ted Hobart/t +Terry Oldfield/f +Chilli Charles/d +Clodagh Simonds/v +Sally Oldfield/v|v
@@ -433,6 +439,16 @@ Tr3s Lunas|102.0|=Mike Oldfield/gbk, Sally Oldfield/v, Jude Sim/v, Amar/v, Phili
 Light + Shade|105.1|=Mike Oldfield/gbke, Christopher von Deylen/bd|v
 Tubular Bells 2003|102.88|+John Cleese/x +Sally Oldfield/v|v
 Return to Ommadawn|116.17||v
+The Killing Fields|84.5|=Mike Oldfield/gke, Preston Heyman/p, Morris Pert/p, Eberhard Schoener/x|v
+Earth Moving|88.8|=Mike Oldfield/gkv, Max Bacon/v, Adrian Belew/vg, Nikki Bentley/v, Anita Hegerland/v, Carol Kenyon/v, Raphael Ravenscroft/s, Maggie Reilly/v, Phil Spalding/bv, Chris Thompson/v, Carl Wayne/v, Mark Williamson/v, Daniel Lazerus/kpvx, Bobby Valentino/n, Simon Gardner/t, Simon Clarke/s, Tim Sanders/s, Roddy Lorimer/t, Keith Murrell/v, Sonia Jones Morgan/v, Maggie Ryder (Oldfield)/v, Jackie Challenor/v, Lance Ellington/v, Paul Lee/v|v
+Amarok|89.95|=Mike Oldfield/gbkpxnvf, Janet Brown/v, Paddy Moloney/f, Clodagh Simonds/v, Bridget St John/v|v
+Tubular Bells II|92.0|=Mike Oldfield/gkbpxv, Alan Rickman/x, Sally Bradshaw/v, Eric Caudieux/e, Edie Lehmann/v, Susannah Melvoin/v, Jamie Muhoberac/ke, Steve Payne/b, John Robinson/d|v
+The Songs of Distant Earth|93.8|=Mike Oldfield/gke, Molly Oldfield/k, Eric Caudieux/e, Mark Rutherford/e, Sugar "J"/e, Pandit Dinesh/p, Cori Josias/v, Ella Harper/v, David Nickless/v, Roame/v|v
+Voyager|96.0|=Mike Oldfield/g, Máire Breatnach/n, Noel Eccles/p, Liam O'Flynn/x, Chris Apps/x, Roger Huth/x, Ian Macey/x, Bob MacIntosh/x, Seán Keane/n, Matt Molloy/f, John Myers/fn, Davy Spillane/xf, Henry Jackman/e, Robin Smith/x
+Tubular Bells III|97.7|=Mike Oldfield/gkbp, Amar/v, Rosa Cedrón/v, Cara Dillon/v, Heather Burnett/v, Clodagh Simonds/v, Francesca Robertson/v|v
+The Millennium Bell|99.5|=Mike Oldfield/g, Nicola Emmanuel/v, David Serame/v, Miriam Stockley/v, Camilla Darlow/v, Andrew Johnson/v, Gota Yashiki/dp, Martay/v, Pepsi Demacque/v, Greta Hegerland-Oldfield/v, Robyn Smith/x|v
+Music of the Spheres|107.46|=Mike Oldfield/g, Hayley Westenra/v, Lang Lang/k, Mary Carewe/v, Jacqueline Barron/v, Nicole Tibbels/v, Mae McKenna/v, Heather Cairncross/v, Sarah Eyden/v, Tristan Gurney/n, Jemma McCrisken/n, Amy Cardigan/n, Joanna McWeeney/n, Kotono Sato/n, Jeremy Morris/n, Miriam Teppich/n, Vladimir Naumov/n, Peter Camble-Kelly/n, Emma Parker/n, Sophie Appleton/n, Jenny Chang/n, Holly Maleham/n, David Lyon/n, Nicholas Levy/n, Joanna Watts/n, Lucy Hartley/n, Jo West/n, Elizabeth Neil/n, John Thorn/n, Rachel Robson/n, Edward Vanderspar/n, Emma Owens/n, Vincent Green/n, Olly Burton/n, Rachel Dyker/n, Sarah Chapman/n, Fay Sweet/n, Holly Butler/n, Jonny Byers/c, Chris Worsey/c, Verity Harding/c, Chris Fish/c, Lucy Payne/c, Morwenna Del Mar/c, Ben Trigg/c, Sian Hicks/b, Hugh Sparrow/b, Jeremy Watt/b, Kylie Davis/b, Frances Casey/b, Gareth Davies/f, Juliette Bausor/f, Roy Carter/s, Rosie Jenkins/s, Chris Richards/s, Nick Ellis/s, Steven Reay/s, Louise Chapman/s, Peter Francomb/t, Dave Tollington/t, Joe Walters/t, Evgeny Chebykin/t, Gareth Small/t, Edward Pascal/t, Tom Watson/t, James Adams/t, Rob Collinson/t, Alex Kidston/t, Steve Henderson/p, Gary Kettel/p, Paul Clarvis/p, Sam Walton/p, Neil Percy/p, Karl Jenkins/x
+Man on the Rocks|113.0|=Mike Oldfield/gbvk, Luke Spiller/v, John Robinson/d, Leland Sklar/b, Matt Rollings/k, Michael Thompson/g, Stephen Lipson/g, Davy Spillane/f, Paul Dooley/n, Bill Champlin/v, Alfie Silas Durio/v, Carmel Echols/v, Rochelle Gilliard/v, Judith Hill/v, Kirsten Joy/v, Jason Morales/v, Louis Price/v, Tiffany Smith/v|v
 >app
 Tales|75.9|=Alan Parsons/kevf, Eric Woolfson/kv, Ian Bairnson/g, David Paton/bgv, Stuart Tosh/dpv, Arthur Brown/v, John Miles/vg, Terry Sylvester/v, Francis Monkman/k, Andrew Powell/kx, Joe Puerta/b, Billy Lyall/kfp, Leonard Whiting/v, Burleigh Drummond/d, David Pack/g, Christopher North/k, Bob Howes/x, Jack Harris/v, Les Hurdle/b, David Katz/x, Jack Rothstein/x, Darryl Runswick/b, Laurence Juber/g, Kevin Peek/g, David Snell/x, John Leach/x, Hugo D'Alton/x, Jane Powell/v, Smokey Parsons/v
 I Robot|77.1|=David Paton/bgv, Stuart Tosh/dp, Ian Bairnson/gv, Eric Woolfson/kv, Alan Parsons/kegv, Duncan Mackay/k, John Wallace/t, B.J. Cole/g, Andrew Powell/kx, John Leach/x, Lenny Zakatek/v, Allan Clarke/v, Steve Harley/v, Jack Harris/v, Peter Straker/v, Jaki Whitren/v, Dave Townsend/v, Hilary Western/v, Tony Rivers/v, John Perry (singer)/v, Stu Calver/v, Bob Howes/x|v
@@ -455,6 +471,10 @@ A New World Record|76.54|+Mary Thomas/v +Patti Quatro/v +Brie Brandt/v +Addie Le
 Out of the Blue|77.5||v
 Discovery|79.25||v
 Secret Messages|83.04|+Dave Morgan/v|v
+On the Third Day|73.4|=Jeff Lynne/vg, Bev Bevan/dp, Richard Tandy/k, Mike de Albuquerque/bv, Mike Edwards/c, Mik Kaminski/n, Wilfred Gibson/n, Colin Walker/c, Marc Bolan/g|v
+Time|81.1|=Jeff Lynne/vgke, Bev Bevan/dp, Richard Tandy/keg, Kelly Groucutt/bv, Sandi Lynne/v, Rainer Pietsch/x
+Balance of Power|85.1|=Jeff Lynne/vgkbp, Bev Bevan/dpe, Richard Tandy/ke, Christian Schneider/s|v
+Zoom|100.8|=Jeff Lynne/vgbkcd, Richard Tandy/k, George Harrison/g, Ringo Starr/d, Marc Mann/g, Suzie Katayama/c, Roger Lebow/c, Dave Boruff/s, Laura Lynne/v, Rosie Vela/vx|v
 >heep
 Salisbury|70.75||v
 Look|71.6|+Manfred Mann/k +Ted Osei/p +Mac Tontoh/p +Loughty Amao/p|v
@@ -476,6 +496,11 @@ Wake the Sleeper|107.5||v
 Into the Wild|111.04||v
 Outsider|114.08||v
 Chaos & Colour|122.5||v
+...Very 'Eavy ...Very 'Umble|70.0|=David Byron/v, Mick Box/gv, Ken Hensley/kgv, Paul Newton/bv, Alex Napier/d, Nigel Olsson/dp, Colin Wood/k|v
+Head First|83.1|=Mick Box/gv, Lee Kerslake/dv, Bob Daisley/bv, John Sinclair/kv, Peter Goalby/v, Frank Ricotti/p|v
+Raging Silence|89.0|=Mick Box/gv, Lee Kerslake/dv, Trevor Bolder/bv, Phil Lanzon/kv, Bernie Shaw/v, Brett Morgan/d, Frank Ricotti/p
+Different World|90.5|=Mick Box/gv, Lee Kerslake/dv, Trevor Bolder/bv, Phil Lanzon/kv, Bernie Shaw/v, Brett Morgan/d, Danny Wood/x, Benny Marshall/x, Steve Pigott/e, Andrew Willoughby/x|v
+Living the Dream|118.0|=Mick Box/gv, Phil Lanzon/kv, Bernie Shaw/v, Russell Gilbrook/dp, Dave Rimmer/bv|v
 >purple
 Concerto|69.7||v
 Come|75.6||v
@@ -498,11 +523,17 @@ The Battle Rages On...|92.79||v
 Abandon|97.92||v
 Rapture of the Deep|105.33||v
 Infinite|116.5|+Bob Ezrin/kvp +Tommy Denander/g|v
+Now What?!|112.5|=Ian Gillan/v, Steve Morse/g, Roger Glover/b, Don Airey/k, Ian Paice/d, Jason Roller/g, Eric Darken/p, Mike Johnson/g, David Hamilton/k, Bob Ezrin/vp|v
+Whoosh!|120.0|=Ian Gillan/v, Steve Morse/g, Roger Glover/b, Ian Paice/d, Don Airey/k, Saam Hashemi/e, Ayana George/v, Tiffany Palmer/v, Bob Ezrin/pv, Alan Umstead/x|v
+Turning to Crime|121.0|=Ian Gillan/vp, Steve Morse/gv, Roger Glover/bkvp, Ian Paice/dp, Don Airey/k, Bob Ezrin/v, Leo Green/s, Matt Holland/t, Nicole Thalia/v, Marsha B. Morrison/v, Gina Forsyth/n, Bruce Daigrepont/x, Julian Shank/p|v
 >hillage
 Fish Rising|75.0|=Steve Hillage/vg, Miquette Giraudy/vk, Mike Howlett/b, Pierre Moerlen/dp, Tim Blake/kx, Didier Malherbe/sf, Lindsay Cooper/s, Dave Stewart/k|v
 L|76.45|=Steve Hillage/gvkx, Miquette Giraudy/vp, Roger Powell/k, Kasim Sulton/b, Willie Wilcox/d, Don Cherry/tvpx, Larry Karush/p, Sonja Malkine/x|v
 Motivation|77.6|=Steve Hillage/gv, Reggie McBride/b, Malcolm Cecil/k, Miquette Giraudy/kv, Joe Blocker/d|v
 Green|78.1|=Steve Hillage/gv, Miquette Giraudy/kv, Curtis Robertson/b, Joe Blocker/d, Nick Mason/d|v
+Open|79.62|=Steve Hillage/gkv, Miquette Giraudy/kv, Paul Francis/b, Andy Anderson/dp, Jean-Philippe Rykiel/k, Dave Stewart (guitar)/gv, Dave Stewart/k|v
+Rainbow Dome Musick|79.04|=Steve Hillage/gk, Miquette Giraudy/kep, Rupert Atwill/e|v
+For To Next|82.0|=Steve Hillage/gkve, Miquette Giraudy/vekp|v
 >softmachine
 The Soft|68.3|-Andy Summers +Hugh Hopper/b|v
 Volume|69.15||v
@@ -534,6 +565,10 @@ Paradise Filter|113.0|=Pye Hastings/gv, Geoffrey Richardson/gncxfv, Jan Schelhaa
 It's None of Your Business|121.5|=Pye Hastings/gv, Geoffrey Richardson/nxg, Jan Schelhaas/k, Mark Walker/d, Lee Pomeroy/b, Jimmy Hastings/f|v
 The Album|80.54||v
 The Battle of Hastings|95.33|+Jimmy Hastings/fs|v
+Better by Far|77.25|=Pye Hastings/vg, Geoffrey Richardson/ngfxv, Jan Schelhaas/kv, Dek Messecar/bv, Richard Coughlan/dp, Vicki Brown/v, Fiona Hibbert/x, Tony Visconti/fb|v
+Back to Front|81.95|=Pye Hastings/vg, Dave Sinclair/kv, Richard Sinclair/vbg, Richard Coughlan/dpv, Mel Collins/s|v
+Cool Water|94.0|=Pye Hastings/gv, Jan Schelhaas/k, Richard Sinclair/b, Richard Coughlan/dp, Rod Edwards/k, Jimmy Hastings/s, John Gustafson/b, Ian Mosley/d|v
+The Unauthorised Breakfast Item|103.0|=Pye Hastings/vg, Geoffrey Richardson/nxgv, Doug Boyle/g, Jan Schelhaas/kv, Jim Leverton/bv, Richard Coughlan/d, Jimmy Hastings/sf, Dave Sinclair/k, Simon Bentall/p, Ralph Cross/p|v
 >egg
 Egg|69.9||v
 The Polite|70.4|+Henry Lowther/t +Mike Davis/t +Bob Downes/s +Tony Roberts/s|v
@@ -564,12 +599,22 @@ Shamal|75.95|+Miquette Giraudy/v +Sandy Colley/v|v
 Gazeuse|76.7||v
 Expresso|77.9|+Mick Taylor/g +Bon Lozaga/g +Darryl Way/n +François Causse/p|v
 2032|109.3|+Didier Malherbe/xsf +Yuji Katsui/n +Elliet Mackrell/n +Stefanie Petrik/v|v
+Magick Brother|69.75|=Daevid Allen/gbv, Gilli Smyth/v, Didier Malherbe/fs, Rachid Houari/dp, Barre Phillips/b, Earl Freeman/bk, Burton Greene/k, Dieter Gewissler/b, Tasmin Smyth/v|v
+Shapeshifter|92.1|=Daevid Allen/gv, Graham Clark/nv, Shyamal Maitra/ped, Keith Bailey/bv, Didier Malherbe/skfx, Pip Pyle/dv, Charlelie Couture/v, Tom the Poet/v, Loy Ehrlich/kx, Mark Robson/kv|v
+Zero to Infinity|99.75|=Daevid Allen/gkve, Mike Howlett/bg, Didier Malherbe/sf, Gilli Smyth/v, Chris Taylor/pd, Theo Travis/kfse, Mark Robson/kv|v
+Acid Motherhood|104.0|=Daevid Allen/gv, Kawabata Makoto/gx, Josh Pollock/g, Cotton Casino/kv, Dharmawan Bradbridge/b, Orlando Allen/d, Gilli Smyth/v, Greg Sheehan/p, Kurt Schwitters/v|v
+I See You|114.0|=Orlando Allen/dv, Dave Sturt/be, Kavus Torabi/g, Fabio Golfetti/g, Ian East/sf, Daevid Allen/gv, Gilli Smyth/v|v
+Rejoice! I'm Dead!|116.3|=Ian East/sfpx, Fabio Golfetti/gv, Dave Sturt/bkvp, Kavus Torabi/vg, Graham Clark/n, Steve Hillage/g, Didier Malherbe/s, Daevid Allen/v, Chris Ellis/k, Cheb Nettles/dvp|v
+The Universe Also Collapses|119.0|=Ian East/sf, Fabio Golfetti/gv, Cheb Nettles/dkev, Dave Sturt/bkv, Kavus Torabi/vgk|v
+Unending Ascending|123.0|=Ian East/s, Fabio Golfetti/gv, Cheb Nettles/dv, Dave Sturt/bv, Kavus Torabi/vg, Saskia Maxwell/v, Frank Byng/p|v
+Bright Spirit|126.0|=Ian East/fs, Fabio Golfetti/gv, Cheb Nettles/dv, Dave Sturt/bv, Kavus Torabi/vg|v
 >moerlen
 Downwind|78.7|=Pierre Moerlen/dpkv, Hansford Rowe/bv, Ross Record/gv, Benoît Moerlen/p, François Causse/p, Mike Oldfield/gkbp, Steve Winwood/k, Mick Taylor/g, Didier Malherbe/s, Didier Lockwood/n, Terry Oldfield/f|v
 Time|79.6|=Pierre Moerlen/dpk, Hansford Rowe/bgk, Bon Lozaga/g, Allan Holdsworth/g, Peter Lemer/k, Nico Ramsden/g, Darryl Way/n, Joe Kirby/b|v
 Breakthrough|86.7|=Pierre Moerlen/dpvk, Hansford Rowe/b, Ake Zieden/g, Christer Rhedin/k, Lena Andersson/v, Nina Andersson/sv, Michael Zykla/x, Dag Westling/g|v
 Second Wind|88.7|=Pierre Moerlen/dk, Hansford Rowe/b, Ake Zieden/g, Benoît Moerlen/pk, Stefan Traub/pk, Frank Fischer/k, Alex Sanguinetti/d, Simon Pomara/p|v
 Pentanine|103.0|=Pierre Moerlen/dpe, Arkady Kuznetsov/g, Alexei Pleschunov/b, Meehail Ogorodov/kpfv, Alexander Lutsky/t|v
+Leave It Open|80.2|=Pierre Moerlen/dpkgb, Hansford Rowe/bgv, Bon Lozaga/g, François Causse/pd, Charlie Mariano/s, Demelza/p, Brian Holloway/g|v
 >nucleus
 Elastic|70.0||v
 We'll Talk About It Later|70.72|=Ian Carr/t, Karl Jenkins/sk, Brian Smith/sf, Chris Spedding/gvx, Jeff Clyne/b, John Marshall/dp|v
@@ -618,6 +663,19 @@ Hold|87.2|+Aimee Mann/v +Andy Richards/ke +Jim Burgess/e|v
 >magma
 Mëkanïk|73.3|-Michel Graillier -Gérard Bikialo +Muriel Streisfield/v +Evelyne Razymovski/v +Michele Saulnier/v +Doris Reinhardt/v +Teddy Lasry/tf +Jean-Luc Manderlier/k|v
 Félicité Thösz|112|+Sandrine Destefanis/v +Sylvie Fisichella/v +Marcus Linon/v|v
+Kobaïa|70.3|=Christian Vander/dv, Klaus Blasquiz/v, François Cahen/k, Claude Engel/gfv, Teddy Lasry/sf, Francis Moze/b, Richard Raux/sf, Alain Charlery/tp|v
+1001° Centigrades|71.27|=Christian Vander/vdp, Klaus Blasquiz/vp, Teddy Lasry/sfv, Louis Toesca/t, François Cahen/k, Francis Moze/b, Jeff Seffer/s|v
+Ẁurdah Ïtah|74.27|=Stella Vander/v, Klaus Blasquiz/vp, Jannick Top/b, Christian Vander/dkpv|v
+Köhntarkösz|74.35|=Klaus Blasquiz/vp, Stella Vander/v, Gérard Bikialo/k, Michel Graillier/k, Brian Godding/g, Jannick Top/bcvk, Christian Vander/dvkp|v
+Üdü Ẁüdü|76.41|=Christian Vander/dvkp, Jannick Top/bcvpk, Klaus Blasquiz/v, Stella Vander/v, Michel Graillier/k, Patrick Gauthier/k, Bernard Paganotti/bpv, Lucille Cullaz/v, Catherine Szpira/v, Alain Hatot/sf, Pierre Dutour/t, Liza Deluxe/v|v
+Attahk|77.76|=Tony Russo/t, Jacques Bolognesi/t, Christian Vander/dvpk, Klaus Blasquiz/v, Stella Vander/v, Liza Deluxe/v, Benoît Widemann/k, Guy Delacroix/b, René Garber/sv|v
+Merci|84.6|=Christian Vander/vkep, Stella Vander/v, Guy Khalifa/vfk, Liza Deluxe/v, Benoît Widemann/k, François Laizeau/dpe, Klaus Blasquiz/v, Simon Goubert/k, Christian Martinez/t, Michel Goldberg/s, Michel Gaucher/s, Alex Ferrand/v, Jean-Luc Chevalier/g, Patrick Gauthier/k, Paul Bayle/s, Michel Graillier/k, Steve Shehan/p, Marc Éliard/b, Jean-Pierre Fouquey/k, Philippe Slominski/t, Freddy Hovsepian/t, Christian Guizien/t, Denis Leloup/t, Jérôme Naulais/t, Maria Popkiewicz/v, Demis Visvikis/v, Arrigo Lorenzi/s, Robin Kenyatta/s, François Kokelaere/p|v
+K.A|103.95|=Christian Vander/dvp, Stella Vander/vp, Antoine Paganotti/v, Himiko Paganotti/v, Isabelle Feuillebois/v, James McGaw/g, Philippe Bussonnet/b, Emmanuel Borghi/k, Frédéric d'Oelsnitz/k|v
+Ëmëhntëhtt-Ré|108.68|=Christian Vander/dvkp, Stella Vander/vp, Isabelle Feuillebois/v, Hervé Aknin/v, Benoît Alziary/p, James McGaw/g, Bruno Ruder/k, Philippe Bussonnet/b, Claude Lamamy/v, Marcus Linon/v, Pierre-Michel Sivadier/v, Himiko Paganotti/v, Antoine Paganotti/v, Emmanuel Borghi/k|v
+Rïah Sahïltaahk|114.05|=Christian Vander/dvpk, Stella Vander/v, Isabelle Feuillebois/v, Hervé Aknin/v, Benoît Alziary/p, James McGaw/g, Jérémie Ternoy/k, Philippe Bussonnet/b|v
+Šlaǧ Tanƶ|114.2|=Christian Vander/dvpk, Stella Vander/v, Isabelle Feuillebois/v, Hervé Aknin/v, Benoît Alziary/p, James McGaw/g, Jérémie Ternoy/k, Philippe Bussonnet/b|v
+Zëss|119.0|=Christian Vander/v, Stella Vander/v, Hervé Aknin/v, Isabelle Feuillebois/v, Julie Vander/v, Laura Guarrato/v, Marcus Linon/v, Rudy Blas/g, Philippe Bussonnet/b, Morgan Ågren/d, Simon Goubert/k, Sylvie Fisichella/v, Lucie Svehlova/n, Sandrine Destefanis/v, Adam Klemens/x|v
+Kãrtëhl|122.3|=Christian Vander/dvp, Stella Vander/vp, Hervé Aknin/v, Isabelle Feuillebois/v, Sylvie Fisichella/v, Caroline Indjein/v, Laura Guarrato/v, Rudy Blas/g, Thierry Eliez/k, Simon Goubert/k, Jimmy Top/b, René Garber/vk|v
 >aphrodite
 666|71.05|=Demis Roussos/vbgt, Loukas Sideras/dv, Silver Koulouris/gp, Harris Halkitis/bspv, Michel Ripoche/ts, Irene Papas/v, John Forst/v, Yannis Tsarouchis/v, Daniel Koplowitz/v, Vangelis/kbfpv|v
 >cluster
@@ -635,6 +693,8 @@ Future Days|73.62||v
 Soon Over Babaluma|74.62||v
 Landed|75.21|+Olaf Kübler/s|v
 Flow Motion|76.46||v
+Saw Delight|77.04|=Holger Czukay/ev, Michael Karoli/gnv, Jaki Liebezeit/dv, Irmin Schmidt/kev, Rosko Gee/bv, Rebop Kwaku Baah/pv|v
+Out of Reach|77.8|=Jaki Liebezeit/d, Michael Karoli/gn, Irmin Schmidt/k, Rosko Gee/bvk, Rebop Kwaku Baah/pkv|v
 >trace
 Trace|74.3|=Rick van der Linden/k, Jaap van Eik/bg, Pierre van der Linden/dp|v
 Birds|75.4|=Rick van der Linden/kp, Jaap van Eik/bgv, Ian Mosley/dp, Darryl Way/n, Coen Hoedeman/x|v
@@ -756,6 +816,9 @@ Loud Hailer|116.2|=Jeff Beck/g, Carmen Vandenberg/g, Rosie Bones/v, Davide Solla
 Beck, Bogert & Appice|73.0|=Jeff Beck/gv, Tim Bogert/bv, Carmine Appice/dv, Jimmy Greenspoon/k, Duane Hitchings/k, Danny Hutton/v|v
 Rough and Ready|71.42||v
 Jeff Beck Group|72.04||v
+Beck-Ola|69.28|=Jeff Beck/g, Rod Stewart/v, Nicky Hopkins/k, Ronnie Wood/b, Tony Newman/d|v
+You Had It Coming|100.5|=Jeff Beck/g, Jennifer Batten/g, Imogen Heap/v, Aidan Love/e, Steve Alexander/d, Randy Hope-Taylor/b|v
+Jeff|103.48|=Jeff Beck/g, Tony Hymas/k, Saffron/v, Andy Wright/v, Ronni Ancona/v, Nancy Sorrell/v, Baylen Leonard/v, Me One/v, Steve Barney/d, Paul Kodish/d
 >dreamtheater
 Images and Words|91.88|+Jay Beckenstein/s|v
 Metropolis Pt. 2: Scenes from a Memory|99.2|+Theresa Thomason/v +Terry Brown/v +David Bottrill/v +Mary Canty/v +Shelia Slappy/v +Mary Smith/v +Jeanette Smith/v +Clarence Burke Jr./v +Carol Cyrus/v +Dale Scott/v|v
@@ -799,6 +862,10 @@ Kingdom Come|72.0|=Arthur Brown/v, Andy Dalby/gv, Phil Shutt/bv, Michael Harris/
 Journey|72.9|=Phil Shutt/bvp, Arthur Brown/ve, Victor Peraino/kev, Andy Dalby/vg|v
 >steamhammer
 Wailing Again|122.0|=Martin Pugh/g, Pete Sears/bkv, John Lingwood/d, Phil Colombatto/vx|v
+Steamhammer|69.0|=Kieran White/vx, Martin Pugh/g, Martin Quittenton/g, Steve Davy/b, Michael Rushton/d, Harold McNair/f, Pete Sears/k|v
+Mk II|69.7|=Kieran White/vgx, Steve Jolliffe/fskv, Martin Pugh/g, Steve Davy/b, Mick Bradley/dp|v
+Mountains|70.6|=Kieran White/vgx, Martin Pugh/g, Steve Davy/bvk, Mick Bradley/dp, Keith Nelson/x|v
+Speech|71.9|=Martin Pugh/gv, Louis Cennamo/bv, Mick Bradley/p, Garth Watt-Roy/v, Keith Relf/v|v
 >cressida
 Cressida|70.0|=Angus Cullen/v, John Heyworth/g, Peter Jennings/k, Kevin McCarthy/b, Iain Clark/d|v
 Asylum|71.0|=Angus Cullen/v, John Culley/g, Peter Jennings/k, Kevin McCarthy/b, Iain Clark/d, Harold McNair/f|v
@@ -829,6 +896,9 @@ Lueur|123.0|=Daniel Denis/kdp, Nicolas Dechêne/g, Kurt Budé/s, Nicolas Denis/b
 1313|77.62||v
 Heresie|79.29||v
 Ceux du dehors|80.25|+Jean-Luc Aimé/n +Jean Debefre/x +Thierry Zaboïtzeff/c +Ilona Chale/v|v
+Uzed|84.73|=Daniel Denis/dpk, Dirk Descheemaeker/s, Christian Genet/bpge, André Mergen/csv, Jean-Luc Plouvier/kp, Michel Delory/g, Marc Verbist/n|v
+Heatwave|86.59|=Daniel Denis/dpv, Dirk Descheemaeker/s, Christian Genet/b, Patrick Hanappier/n, Andy Kirk/kv, Jean-Luc Plouvier/kv, Michel Delory/g|v
+Clivages|109.5|=Michel Berckmans/sx, Kurt Budé/s, Pierre Chevalier/kp, Daniel Denis/dpe, Dimitri Evers/b, Andy Kirk/gp, Martin Lauwers/n, Nicolas Denis/d, Philippe Thuriot/x, Aurelia Boven/c|v
 >ange
 Les larmes du Dalaï Lama|92.0|=Christian Décamps/vkg, Robert Defer/gv, Jean-Pierre Guichard/dp, Jean-Michel Brézovar/gv, Francis Décamps/ke, Daniel Haas/b, Eric Toury/e|v
 Culinaire lingus|101.0|=Christian Décamps/vgk, Tristan Décamps/vk, Hassan Hajdi/g, Thierry Sidhoum/b, Hervé Rouyer/d, Caroline Crozat/v, Gilles Péquinot/ns, Tommy Emmanuel/g, Claude Demet/g, Dan Ar Braz/g, Norbert Krief/g, Serge Cuenot/g, Paul Personne/g, Jean-Pascal Boffo/g, Jan Akkerman/g|v
@@ -839,6 +909,24 @@ Cunégonde|125.0|=Tristan Décamps/vk, Hassan Hajdi/gv, Thierry Sidhoum/b, Beno�
 Par les fils de Mandrin|76.42||v
 Le bois travaille, même le dimanche|109.75||v
 Moyen Âge|112.12||v
+Caricatures|72.0|=Christian Décamps/kv, Jean-Michel Brézovar/gfv, Francis Décamps/kv, Daniel Haas/bg, Gérard Jelsch/dp|v
+Le cimetière des arlequins|73.0|=Jean-Michel Brézovar/gfv, Christian Décamps/kv, Francis Décamps/kv, Daniel Haas/bg, Gérard Jelsch/dp|v
+Au-delà du délire|74.0|=Jean-Michel Brézovar/gvf, Christian Décamps/kv, Francis Décamps/kv, Daniel Haas/bg, Eric Bibonne/v, Michel Lefloch/v, Gérard Jelsch/dp, Henri Loustau/n|v
+Émile Jacotey|75.0|=Guénolé Biger/dpg, Jean-Michel Brézovar/gvbx, Christian Décamps/vkp, Francis Décamps/kvt, Daniel Haas/bg, Émile Jacotey/v|v
+Guet-apens|78.0|=Christian Décamps/vgk, Claude Demet/gbfv, Francis Décamps/kv, Gérald Renard/bv, Jean-Pierre Guichard/dpx|v
+Vu d'un chien|80.0|=Christian Décamps/vgk, Francis Décamps/kv, Robert Defer/g, Didier Viseux/bv, Jean-Pierre Guichard/dp, Marc Fontana/s|v
+Moteur !|81.5|=Christian Décamps/vk, Francis Décamps/k, Robert Defer/g, Didier Viseux/bv, Jean-Pierre Guichard/d|v
+À propos de...|82.0|=Christian Décamps/v, Francis Décamps/k, Bernard Torelli/g, Serge Cuenot/g, Laurent Sigrist/b, Jean-Claude Potin/dp|v
+La gare de Troyes|83.0|=Christian Décamps/vk, Francis Décamps/kv, Serge Cuenot/g, Laurent Sigrist/b, Jean-Claude Potin/dp, Guy Boley/v, Tristan Gros/v, Marc Fontana/s, Guy Battarel/ke, Anne (Ange)/v, Maria (Ange)/v|v
+Fou !|84.0|=Christian Décamps/vk, Francis Décamps/kv, Serge Cuenot/g, Laurent Sigrist/b, Jean-Claude Potin/dpe, Fred Betin/e|v
+Egna|86.0|=Christian Décamps/vk, Francis Décamps/k, Serge Cuenot/g, Laurent Sigrist/b, Martine Kesselburg/v, Bernard Torelli/e
+Tout feu tout flamme... c'est pour de rire|87.29|=Christian Décamps/v, Francis Décamps/kv, Serge Cuenot/g, Laurent Sigrist/b, Francis Meyer/dpv, Jean-Michel Brézovar/g, Daniel Haas/b, Martine Kesselburg/v, Eva Santi/v|v
+Sève qui peut|89.0|=Christian Décamps/vgk, Francis Décamps/kv, Jean-Michel Brézovar/gv, Robert Defer/g, Daniel Haas/b, Jean-Pierre Guichard/dp, Bruno Nion/v|v
+La voiture à eau|99.36|=Christian Décamps/vgk, Tristan Décamps/kve, Hassan Hajdi/gv, Thierry Sidhoum/bvg, Hervé Rouyer/dp|v
+Souffleurs de vers|107.0|=Christian Décamps/vgkx, Caroline Crozat/v, Tristan Décamps/kvg, Hassan Hajdi/gv, Thierry Sidhoum/bv, Benoît Cazzulini/dp|v
 >artbears
 Winter Songs|78.92||v
 The World as It Is Today|80.67||v
+Hopes and Fears|78.15|=Fred Frith/gnkpb, Chris Cutler/dp, Dagmar Krause/v, Tim Hodgkinson/ks, Lindsay Cooper/sf, Georgie Born/bcv|v
+>delivery
+Fools Meeting|70.33|=Carol Grimes/vpw, Phil Miller/gw, Steve Miller/k, Roy Babbington/b, Pip Pyle/d, Lol Coxhill/s, Roddy Skeaping/n|v
