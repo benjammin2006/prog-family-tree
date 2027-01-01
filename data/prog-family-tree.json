@@ -12422,7 +12422,7 @@
        ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Bay of Kings",
@@ -47762,9 +47762,27 @@
        "roles": [
         "drums"
        ]
+      },
+      {
+       "name": "Agostino Marangolo",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Antonio Marangolo",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Giorgio Gaslini",
+       "roles": [
+        "other"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Cherry Five",
@@ -52250,7 +52268,79 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1166721672"
-     }
+     },
+     "performers": [
+      {
+       "name": "Richard Pinhas",
+       "roles": [
+        "guitar",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Antoine Paganotti",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "Olivier Manchion",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Bernard Paganotti",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Benoît Widemann",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Alain Bellaïche",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Maurice G. Dantec",
+       "roles": [
+        "lyrics",
+        "keyboards"
+       ]
+      },
+      {
+       "name": "David Korn",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Duncan Nilsson",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Alain Ranval",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Norman Spinrad",
+       "roles": [
+        "lyrics",
+        "vocals"
+       ]
+      }
+     ],
+     "performers_checked": false
     }
    ],
    "tours": []
@@ -53413,7 +53503,58 @@
      "type": "studio",
      "links": {
       "apple_music": "https://music.apple.com/album/1443621022"
-     }
+     },
+     "performers": [
+      {
+       "name": "Christian Décamps",
+       "roles": [
+        "vocals",
+        "keyboards",
+        "guitar"
+       ]
+      },
+      {
+       "name": "Robert Defer",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Jean-Pierre Guichard",
+       "roles": [
+        "drums",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Jean-Michel Brézovar",
+       "roles": [
+        "guitar",
+        "vocals"
+       ]
+      },
+      {
+       "name": "Francis Décamps",
+       "roles": [
+        "keyboards",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Daniel Haas",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Eric Toury",
+       "roles": [
+        "electronics"
+       ]
+      }
+     ],
+     "performers_checked": true
     },
     {
      "title": "La voiture à eau",
@@ -75694,15 +75835,96 @@
        ]
       },
       {
-       "name": "Randy George",
+       "name": "Kerry Livgren",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Eric Brenton",
+       "roles": [
+        "violin",
+        "flute or recorder"
+       ]
+      },
+      {
+       "name": "Chris Carmichael",
+       "roles": [
+        "violin",
+        "cello"
+       ]
+      },
+      {
+       "name": "David Henry",
+       "roles": [
+        "cello"
+       ]
+      },
+      {
+       "name": "Jim Hoke",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Katie Hagen",
+       "roles": [
+        "brass"
+       ]
+      },
+      {
+       "name": "Mark Leniger",
+       "roles": [
+        "saxophone or woodwind"
+       ]
+      },
+      {
+       "name": "Byron House",
        "roles": [
         "bass"
        ]
       },
       {
-       "name": "Kerry Livgren",
+       "name": "Glenn Caruba",
+       "roles": [
+        "percussion"
+       ]
+      },
+      {
+       "name": "Johnny Cox",
        "roles": [
         "guitar"
+       ]
+      },
+      {
+       "name": "Jerry Guidroz",
+       "roles": [
+        "percussion",
+        "electronics"
+       ]
+      },
+      {
+       "name": "Pamela Ward",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Rick Altizer",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Terry White",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gene Miller",
+       "roles": [
+        "vocals"
        ]
       }
      ],
@@ -84673,8 +84895,8 @@
        "roles": [
         "keyboards",
         "electronics",
-        "guitar",
-        "vocals"
+        "vocals",
+        "flute or recorder"
        ]
       },
       {
@@ -84688,23 +84910,23 @@
        "name": "Ian Bairnson",
        "roles": [
         "guitar"
-       ],
-       "touring_or_session": true
+       ]
       },
       {
        "name": "David Paton",
        "roles": [
         "bass",
+        "guitar",
         "vocals"
-       ],
-       "touring_or_session": true
+       ]
       },
       {
        "name": "Stuart Tosh",
        "roles": [
-        "drums"
-       ],
-       "touring_or_session": true
+        "drums",
+        "percussion",
+        "vocals"
+       ]
       },
       {
        "name": "Arthur Brown",
@@ -84715,7 +84937,8 @@
       {
        "name": "John Miles",
        "roles": [
-        "vocals"
+        "vocals",
+        "guitar"
        ]
       },
       {
@@ -84733,7 +84956,124 @@
       {
        "name": "Andrew Powell",
        "roles": [
+        "keyboards",
         "other"
+       ]
+      },
+      {
+       "name": "Joe Puerta",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Billy Lyall",
+       "roles": [
+        "keyboards",
+        "flute or recorder",
+        "percussion"
+       ]
+      },
+      {
+       "name": "Leonard Whiting",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Burleigh Drummond",
+       "roles": [
+        "drums"
+       ]
+      },
+      {
+       "name": "David Pack",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Christopher North",
+       "roles": [
+        "keyboards"
+       ]
+      },
+      {
+       "name": "Bob Howes",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Jack Harris",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Les Hurdle",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "David Katz",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Jack Rothstein",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Darryl Runswick",
+       "roles": [
+        "bass"
+       ]
+      },
+      {
+       "name": "Laurence Juber",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "Kevin Peek",
+       "roles": [
+        "guitar"
+       ]
+      },
+      {
+       "name": "David Snell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "John Leach",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Hugo D'Alton",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Jane Powell",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Smokey Parsons",
+       "roles": [
+        "vocals"
        ]
       }
      ],
@@ -85098,8 +85438,8 @@
        "roles": [
         "keyboards",
         "electronics",
-        "guitar",
-        "vocals"
+        "vocals",
+        "other"
        ]
       },
       {
@@ -85113,30 +85453,27 @@
        "name": "Ian Bairnson",
        "roles": [
         "guitar"
-       ],
-       "touring_or_session": true
+       ]
       },
       {
        "name": "David Paton",
        "roles": [
         "bass",
-        "vocals"
-       ],
-       "touring_or_session": true
+        "guitar"
+       ]
       },
       {
        "name": "Stuart Elliott",
        "roles": [
-        "drums"
-       ],
-       "touring_or_session": true
+        "drums",
+        "percussion"
+       ]
       },
       {
        "name": "Chris Rainbow",
        "roles": [
         "vocals"
-       ],
-       "touring_or_session": true
+       ]
       },
       {
        "name": "Elmer Gantry",
@@ -85148,6 +85485,18 @@
        "name": "Lenny Zakatek",
        "roles": [
         "vocals"
+       ]
+      },
+      {
+       "name": "Andrew Powell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Sandor Farcas",
+       "roles": [
+        "other"
        ]
       }
      ],
@@ -85361,7 +85710,6 @@
        "roles": [
         "keyboards",
         "electronics",
-        "guitar",
         "vocals"
        ]
       },
@@ -85375,44 +85723,30 @@
       {
        "name": "Ian Bairnson",
        "roles": [
-        "guitar"
-       ],
-       "touring_or_session": true
+        "guitar",
+        "keyboards",
+        "bass"
+       ]
       },
       {
        "name": "David Paton",
        "roles": [
-        "bass",
-        "vocals"
-       ],
-       "touring_or_session": true
+        "bass"
+       ]
       },
       {
        "name": "Stuart Elliott",
        "roles": [
-        "drums"
-       ],
-       "touring_or_session": true
-      },
-      {
-       "name": "Chris Rainbow",
-       "roles": [
-        "vocals"
-       ],
-       "touring_or_session": true
+        "drums",
+        "percussion"
+       ]
       },
       {
        "name": "Richard Cottle",
        "roles": [
         "keyboards",
+        "electronics",
         "saxophone or woodwind"
-       ],
-       "touring_or_session": true
-      },
-      {
-       "name": "Gary Brooker",
-       "roles": [
-        "vocals"
        ]
       },
       {
@@ -85422,13 +85756,67 @@
        ]
       },
       {
+       "name": "Chris Rainbow",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Gary Brooker",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
        "name": "Graham Dye",
        "roles": [
         "vocals"
        ]
+      },
+      {
+       "name": "Steve Dye",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Sally Woolfson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Lorna Woolfson",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Tony Richards",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Noel Rafferty",
+       "roles": [
+        "vocals"
+       ]
+      },
+      {
+       "name": "Andrew Powell",
+       "roles": [
+        "other"
+       ]
+      },
+      {
+       "name": "Christopher Warren-Green",
+       "roles": [
+        "violin"
+       ]
       }
      ],
-     "performers_checked": false
+     "performers_checked": true
     },
     {
      "title": "Gaudi",
@@ -86236,6 +86624,13 @@
        "roles": [
         "bass",
         "vocals"
+       ]
+      },
+      {
+       "name": "Roy Wood",
+       "roles": [
+        "bass",
+        "cello"
        ]
       }
      ],

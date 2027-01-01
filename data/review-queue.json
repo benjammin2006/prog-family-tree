@@ -1,45 +1,10 @@
 [
  {
-  "band": "hackett",
-  "year": "1983",
-  "album": "Highly Strung",
-  "why": [
-   "Did John Acock play synthesizers? The recording compendium lists him only as a producer. See docs/needs-review.md"
-  ],
-  "permalink": "https://en.wikipedia.org/w/index.php?oldid=1389041370",
-  "recorded": "February–November 1982",
-  "people": {
-   "Steve Hackett": "gvx",
-   "Chris Lawrence": "b",
-   "Nigel Warren-Green": "c",
-   "Nick Magnus": "k",
-   "John Acock": "k",
-   "Ian Mosley": "d"
-  },
-  "quotes": {
-   "Steve Hackett": "guitars, harmonica, vocals",
-   "Chris Lawrence": "Chris Lawrence – contrabass",
-   "Nigel Warren-Green": "Nigel Warren-Green – cello",
-   "Nick Magnus": "keyboards, vocoder, producer, engineering",
-   "John Acock": "John Acock - synthesisers, engineering",
-   "Ian Mosley": "Ian Mosley – drums"
-  },
-  "entry": {
-   "Steve Hackett": "gvbx",
-   "Nick Magnus": "k",
-   "Ian Mosley": "d",
-   "Chris Lawrence": "b",
-   "Nigel Warren-Green": "c"
-  }
- },
- {
   "band": "app",
   "year": "1976",
   "album": "Tales of Mystery and Imagination",
   "why": [
-   "only codex lists Bob Howes",
-   "Dennis Clarke is on the map with jonvangelis: same person?",
-   "Andrew Powell is down as x, but the page suggests k"
+   "Did Dennis Clarke play on the original LP? The sleeve and official track credits omit him. See docs/needs-review.md"
   ],
   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1390681500",
   "recorded": "July 1975 – January 1976",
@@ -104,16 +69,35 @@
    "Dennis Clarke": "Dennis Clarke – saxophone, clarinet"
   },
   "entry": {
-   "Alan Parsons": "kegv",
+   "Alan Parsons": "kevf",
    "Eric Woolfson": "kv",
    "Ian Bairnson": "g",
-   "David Paton": "bv",
-   "Stuart Tosh": "d",
+   "David Paton": "bgv",
+   "Stuart Tosh": "dpv",
    "Arthur Brown": "v",
-   "John Miles": "v",
+   "John Miles": "vg",
    "Terry Sylvester": "v",
    "Francis Monkman": "k",
-   "Andrew Powell": "x"
+   "Andrew Powell": "kx",
+   "Joe Puerta": "b",
+   "Billy Lyall": "kfp",
+   "Leonard Whiting": "v",
+   "Burleigh Drummond": "d",
+   "David Pack": "g",
+   "Christopher North": "k",
+   "Bob Howes": "x",
+   "Jack Harris": "v",
+   "Les Hurdle": "b",
+   "David Katz": "x",
+   "Jack Rothstein": "x",
+   "Darryl Runswick": "b",
+   "Laurence Juber": "g",
+   "Kevin Peek": "g",
+   "David Snell": "x",
+   "John Leach": "x",
+   "Hugo D'Alton": "x",
+   "Jane Powell": "v",
+   "Smokey Parsons": "v"
   }
  },
  {
@@ -121,8 +105,7 @@
   "year": "1980",
   "album": "The Turn of a Friendly Card",
   "why": [
-   "Dennis Clarke is on the map with jonvangelis: same person?",
-   "Elmer Gantry is on the map but not credited on the page"
+   "Who played saxophone on The Gold Bug? The band leaves the Paris player unnamed. See docs/needs-review.md"
   ],
   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1384511306",
   "recorded": "1979–1980",
@@ -149,70 +132,16 @@
    "Lenny Zakatek": "lead and backing vocals"
   },
   "entry": {
-   "Alan Parsons": "kegv",
+   "Alan Parsons": "kevx",
    "Eric Woolfson": "kv",
    "Ian Bairnson": "g",
-   "David Paton": "bv",
-   "Stuart Elliott": "d",
+   "David Paton": "bg",
+   "Stuart Elliott": "dp",
    "Chris Rainbow": "v",
    "Elmer Gantry": "v",
-   "Lenny Zakatek": "v"
-  }
- },
- {
-  "band": "app",
-  "year": "1985",
-  "album": "Stereotomy",
-  "why": [
-   "codex gave Sally Woolfson, which is not on the page",
-   "gemini gave Sally Woolfson, which is not on the page",
-   "readers disagree on what Noel Rafferty played: v or x",
-   "readers disagree on what Lora Woolfson played: v or x",
-   "Graham Dye is on the map but not credited on the page"
-  ],
-  "permalink": "https://en.wikipedia.org/w/index.php?oldid=1387612303",
-  "recorded": "October 1984 – August 1985",
-  "people": {
-   "Eric Woolfson": "kv",
-   "Alan Parsons": "e",
-   "Ian Bairnson": "gk",
-   "David Paton": "b",
-   "Stuart Elliott": "dp",
-   "Richard Cottle": "kes",
-   "Tony Richards": "e",
-   "Noel Rafferty": "",
-   "John Miles": "v",
-   "Chris Rainbow": "v",
-   "Gary Brooker": "v",
-   "Grahan Dye": "v",
-   "Lora Woolfson": ""
-  },
-  "quotes": {
-   "Eric Woolfson": "DX7 Rhodes, piano, additional vocals on 1, scientist voices on 1",
-   "Alan Parsons": "synth sequences on 3, scientist voices on 1",
-   "Ian Bairnson": "electric guitars, guitars synth, processed acoustic guitars",
-   "David Paton": "David Paton – bass",
-   "Stuart Elliott": "Stuart Elliott – drums and percussion",
-   "Richard Cottle": "synths, sequencers, keyboards, sax",
-   "Tony Richards": "scientist voices on 1, traffic FX on 3",
-   "Noel Rafferty": "Noel Rafferty – scientist voices",
-   "John Miles": "vocals on 1, 5, 9",
-   "Chris Rainbow": "vocals on 2",
-   "Gary Brooker": "vocals on 4",
-   "Grahan Dye": "vocals on 7",
-   "Lora Woolfson": "Sally and Lora Woolfson – voices on 8"
-  },
-  "entry": {
-   "Alan Parsons": "kegv",
-   "Eric Woolfson": "kv",
-   "Ian Bairnson": "g",
-   "David Paton": "bv",
-   "Stuart Elliott": "d",
-   "Chris Rainbow": "v",
-   "Richard Cottle": "ks",
-   "Gary Brooker": "v",
-   "John Miles": "v",
-   "Graham Dye": "v"
+   "Lenny Zakatek": "v",
+   "Andrew Powell": "x",
+   "Sandor Farcas": "x"
   }
  },
  {
@@ -220,12 +149,7 @@
   "year": "1973",
   "album": "ELO 2",
   "why": [
-   "only gemini lists Carl Wayne",
-   "Wilf Gibson is on the map with crimson: same person?",
-   "Wilfred Gibson is on the map but not credited on the page",
-   "Roy Wood was in the band at another time: did they play on this album?",
-   "Hugh McDowell was in the band at another time: did they play on this album?",
-   "Bill Hunt was in the band at another time: did they play on this album?"
+   "Did Bill Hunt or Hugh McDowell play on the original five tracks? See docs/needs-review.md"
   ],
   "permalink": "https://en.wikipedia.org/w/index.php?oldid=1378535013",
   "recorded": "May–October 1972",
@@ -262,38 +186,8 @@
    "Wilfred Gibson": "n",
    "Mike Edwards": "c",
    "Colin Walker": "c",
-   "Mike de Albuquerque": "bv"
-  }
- },
- {
-  "band": "goblin",
-  "year": "1975",
-  "album": "Profondo rosso",
-  "why": [
-   "Agostino Marangolo was in the band at another time: did they play on this album?"
-  ],
-  "permalink": "https://it.wikipedia.org/w/index.php?oldid=151353605",
-  "people": {
-   "Massimo Morante": "g",
-   "Fabio Pignatelli": "b",
-   "Claudio Simonetti": "k",
-   "Walter Martino": "d",
-   "Agostino Marangolo": "d",
-   "Antonio Marangolo": "k"
-  },
-  "quotes": {
-   "Massimo Morante": "chitarre in Profondo rosso",
-   "Fabio Pignatelli": "basso in Profondo rosso",
-   "Claudio Simonetti": "tastiere in Profondo rosso",
-   "Walter Martino": "batteria in Profondo rosso",
-   "Agostino Marangolo": "batteria in Death Dies",
-   "Antonio Marangolo": "pianoforte in Death Dies"
-  },
-  "entry": {
-   "Claudio Simonetti": "k",
-   "Massimo Morante": "g",
-   "Fabio Pignatelli": "b",
-   "Walter Martino": "d"
+   "Mike de Albuquerque": "bv",
+   "Roy Wood": "bc"
   }
  },
  {
@@ -301,15 +195,34 @@
   "year": "2003",
   "album": "Testimony",
   "why": [
-   "no Wikipedia page listing the performers"
-  ]
+   "Check the studio booklet for Aaron Marshall and the spelling of the trumpet player’s first name. See docs/needs-review.md"
+  ],
+  "entry": {
+   "Neal Morse": "vkgb",
+   "Mike Portnoy": "d",
+   "Kerry Livgren": "g",
+   "Eric Brenton": "nf",
+   "Chris Carmichael": "nc",
+   "David Henry": "c",
+   "Jim Hoke": "s",
+   "Katie Hagen": "t",
+   "Mark Leniger": "s",
+   "Byron House": "b",
+   "Glenn Caruba": "p",
+   "Johnny Cox": "g",
+   "Jerry Guidroz": "pe",
+   "Pamela Ward": "v",
+   "Rick Altizer": "v",
+   "Terry White": "v",
+   "Gene Miller": "v"
+  }
  },
  {
   "band": "hillage",
   "year": "1982",
   "album": "And Not Or",
   "why": [
-   "no Wikipedia page listing the performers"
+   "Did Allen and Howlett perform on the bonus LP or only write? Check the release date and album classification. See docs/needs-review.md"
   ]
  },
  {
@@ -317,15 +230,20 @@
   "year": "2000",
   "album": "Only Chaos Is Real",
   "why": [
-   "no Wikipedia page listing the performers"
-  ]
- },
- {
-  "band": "ange",
-  "year": "1992",
-  "album": "Les larmes du Dalaï Lama",
-  "why": [
-   "no Wikipedia page listing the performers"
-  ]
+   "Check the first pressing for the release year and whether Philippe Laurent played on the studio version or only the live disc. See docs/needs-review.md"
+  ],
+  "entry": {
+   "Richard Pinhas": "ge",
+   "Antoine Paganotti": "d",
+   "Olivier Manchion": "b",
+   "Bernard Paganotti": "b",
+   "Benoît Widemann": "k",
+   "Alain Bellaïche": "g",
+   "Maurice G. Dantec": "wk",
+   "David Korn": "v",
+   "Duncan Nilsson": "g",
+   "Alain Ranval": "g",
+   "Norman Spinrad": "wv"
+  }
  }
 ]
